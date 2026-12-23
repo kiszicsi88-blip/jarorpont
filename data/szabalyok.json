@@ -1,0 +1,32 @@
+{
+  "forras": "2012. évi II. törvény (Szabs. tv.) 11. §, 73. §, 99–100/A. §, 166–230. §, 2012. évi C. törvény (Btk.), 63/2012. (IV. 2.) Korm. rendelet, 410/2007. (XII. 29.) Korm. rendelet és birsag_tablazat.txt (2026-11-01)",
+  "generalis_savok": {
+    "helyszini_min": 6500,
+    "helyszini_max": 65000,
+    "helyszini_ismetelt_max": 90000,
+    "szabalysertesi_penzbirsag_min": 6500,
+    "szabalysertesi_penzbirsag_max": 200000,
+    "szabalysertesi_penzbirsag_elzarasos_max": 400000,
+    "megjegyzes": "A 63/2012. Korm. r. mellékleteiben nem szereplő szabálysértésekre generális helyszíni bírság (Szabs. tv. 99. § (2): 6 500–65 000 Ft, 6 hónapon belüli ismétlésnél 90 000 Ft-ig) vagy pénzbírság (Szabs. tv. 11. § (1): 6 500–200 000 Ft, szabálysértési elzárással is büntethető XXIII. fejezeti szabálysértéseknél 6 500–400 000 Ft) szabható ki."
+  },
+  "helyszini_birsag_szabs_tv_feltetelek": {
+    "jogalap": "2012. évi II. törvény (Szabs. tv.) 99. §, 100. § és 100/A. §",
+    "szemelyes_jelenlet_elismeres": "Szabs. tv. 99. § (1) és (3): Helyszíni intézkedés során a szabálysértés elkövetését elismerő személlyel szemben van helye helyszíni bírság kiszabásának; ha az elkövető a helyszíni bírság kiszabását aláírásával igazoltan tudomásul veszi, a helyszíni bírság ellen nincs helye jogorvoslatnak.",
+    "eljaras_megtagadas_eseten": "Szabs. tv. 100. § (2): Ha az elkövető a szabálysértés elkövetését nem ismeri el, vagy a helyszíni bírság tudomásulvételét (aláírását) megtagadja, szabálysértési eljárást kell lefolytatni.",
+    "tavolleteben_kiszabhato": "Szabs. tv. 100. § (1): Gépjárművel elkövetett szabálysértés miatt a helyszíni bírság a gépjárművezető távollétében is kiszabható (az üzemben tartó részére megküldve) – megjegyzés: nem preferált intézkedés.",
+    "szobeli_figyelmeztetes": "Szabs. tv. 100/A. §: Ha a szabálysértés az elkövetés körülményeire tekintettel csekély súlyú és a helyszíni bírság kiszabásától is el lehet tekinteni, a szabálysértés elkövetését elismerő személlyel szemben szóbeli figyelmeztetés alkalmazható."
+  },
+  "ismetelt_elkovetes_6_honapon_belul_helyszini_birsag": [
+    {"eset": "nem közlekedési, generális összegű bírság", "elozmeny": "csak generális lehet", "osszeg": "legfeljebb 90 000 Ft", "jogalap": "Szabs. tv. 99. § (2)"},
+    {"eset": "generális összegű közlekedési szabálysértés (Szabs. tv. XXVII. és XXVIII. fejezet)", "elozmeny": "csak generális lehet", "osszeg": "legfeljebb 65 000 Ft", "jogalap": "Szabs. tv. 99. § (2), birsag_tablazat.txt"},
+    {"eset": "kötelező mértékű (FIX) bírság", "elozmeny": "korábban 1 FIX bírság (6 hónapon belül XXVII–XXVIII. fejezet)", "osszeg": "2 x FIX (legfeljebb 90 000 Ft)", "jogalap": "Szabs. tv. 99. § (7) és (2)"},
+    {"eset": "kötelező mértékű (FIX) bírság", "elozmeny": "korábban 2 vagy több FIX bírság (6 hónapon belül XXVII–XXVIII. fejezet)", "osszeg": "3 x FIX (legfeljebb 90 000 Ft)", "jogalap": "Szabs. tv. 99. § (7) és (2)"},
+    {"eset": "több tényállás, azonos Szabs. tv.-i § (FIX + generális)", "elozmeny": "-", "osszeg": "FIX", "megjegyzes": "a másodlagos forrás (birsag_tablazat.txt) szerint FIX alkalmazandó"}
+  ],
+  "kozig_kuszobok_sebesseg_km_h": {
+    "50_ig": 15,
+    "50_felett_100_ig": 15,
+    "100_felett": 20,
+    "megjegyzes": "E küszöb alatti túllépés: Szabs. tv. 224. § generális bírság, pont nélkül; fölötte: közigazgatási bírság és pont (410/2007. Korm. r. 1. melléklet és 156/2009. Korm. r. 11/B. melléklet)"
+  }
+}

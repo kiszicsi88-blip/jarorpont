@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="JárőrPont ikon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <path d="M256 68 L404 128 V246 C404 344 340 416 256 446 C172 416 108 344 108 246 V128 Z"
+        fill="#1e3a8a" stroke="#93c5fd" stroke-width="18" stroke-linejoin="round"/>
+  <text x="256" y="294" text-anchor="middle" fill="#ffffff" font-size="148" font-weight="900" font-family="system-ui, Segoe UI, Roboto, sans-serif">JP</text>
+  <circle cx="378" cy="144" r="24" fill="#fbbf24"/>
+</svg>

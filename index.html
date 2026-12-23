@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a101d" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#1d4ed8" media="(prefers-color-scheme: light)">
+  <meta name="description" content="JárőrPont – Eljárási, taktikai és közlekedési bírság gyorskereső rendőri szolgálathoz.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="JárőrPont">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <title>JárőrPont – Eljárási és taktikai gyorskereső</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Karcsú, 1 soros rögzített fejléc -->
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="brand-wrap">
+          <span class="brand-badge" aria-hidden="true">JP</span>
+          <div class="brand-text">
+            <div class="brand-title-row">
+              <h1 class="app-title">JárőrPont</h1>
+              <span id="connection-badge" class="conn-dot online" title="Online kapcsolat" aria-label="Online kapcsolat"></span>
+            </div>
+            <div class="app-subtitle" id="header-data-date">Adatállapot: betöltés…</div>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button id="btn-open-info" type="button" class="icon-pill-btn" aria-label="Jogforrások és adatvédelem" title="Jogforrások és adatvédelem">
+            ℹ <span class="btn-hide-xs">Jogforrás</span>
+          </button>
+          <button id="theme-toggle-btn" type="button" class="icon-pill-btn theme-btn" aria-label="Téma váltása">
+            ⚙️ Rendszer
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 90 napos elavulási vagy betöltési figyelmeztetés (csak ha releváns) -->
+    <div id="staleness-banner" class="alert-strip" style="display: none;" role="alert"></div>
+    <div id="load-error-banner" class="alert-strip" style="display: none;" role="alert"></div>
+
+    <!-- Fő tartalom: 4 nézet -->
+    <main class="app-main">
+      <!-- 1. FÜL: INTÉZKEDÉS (CSEMPERÁCS + FÓKUSZÁLT RÉSZLETNÉZET / ASZTALI MASTER-DETAIL) -->
+      <section id="tab-intezkedes" class="tab-panel active" aria-label="Intézkedési irányítópult">
+        <div class="command-toolbar" id="tactical-toolbar">
+          <div class="search-input-wrap">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input
+              id="global-search-input"
+              type="search"
+              class="search-input"
+              placeholder="Keresés (igazoltatás, bilincs, ittas, 40. §)…"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="off"
+              spellcheck="false"
+            >
+            <button id="clear-global-search-btn" type="button" class="clear-btn" title="Keresés törlése" aria-label="Keresés törlése">
+              ✕
+            </button>
+          </div>
+          <div id="tactical-category-chips" class="h-scroll-strip" role="group" aria-label="Tematikus szűrők"></div>
+        </div>
+
+        <!-- Globális keresés közvetlen bírságoló találatai -->
+        <div id="global-fine-hits" class="global-fine-hits" style="display: none;"></div>
+
+        <!-- Master-Detail konténer (mobilon rács VAGY részletnézet, asztalin két oszlop) -->
+        <div class="master-detail-layout" id="tactical-layout">
+          <div class="master-pane" id="tactical-master-pane">
+            <div class="pane-meta-row">
+              <span id="tactical-results-meta" class="results-count"></span>
+              <span class="disclaimer-mini">Tájékoztató segédlet – nem hatósági döntés</span>
+            </div>
+            <div id="tactical-cards-container" class="tile-grid"></div>
+          </div>
+
+          <div class="detail-pane" id="tactical-detail-pane" aria-live="polite">
+            <div id="tactical-detail-content"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. FÜL: DÖNTÉSI SEGÉDEK (4 INTERAKTÍV VARÁZSLÓ) -->
+      <section id="tab-dontes" class="tab-panel" aria-label="Interaktív helyszíni döntési segédek" hidden>
+        <div class="wizard-layout">
+          <div class="wizard-sidebar">
+            <div class="section-label">Válassz terepi helyzetet</div>
+            <div id="wizard-selector-grid" class="wizard-selector-grid"></div>
+          </div>
+          <div id="wizard-stage-container" class="wizard-stage-container"></div>
+        </div>
+      </section>
+
+      <!-- 3. FÜL: BÍRSÁGOLÓ (HŐS KPI ÖSSZEFOGLALÓ + VÍZSZINTES KRESZ-TÁBLA SZALAG + MASTER-DETAIL) -->
+      <section id="tab-birsag" class="tab-panel" aria-label="Közlekedési bírság- és pontszám-segéd" hidden>
+        <div class="birsag-layout">
+          <!-- Bal / Felső kereső- és választó panel -->
+          <div class="birsag-controls-pane">
+            <div class="command-toolbar compact-toolbar">
+              <div class="search-input-wrap">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <input
+                  id="birsag-search-input"
+                  type="search"
+                  class="search-input"
+                  placeholder="KRESZ-hely (40. §) vagy kulcsszó…"
+                  autocomplete="off"
+                  autocorrect="off"
+                  autocapitalize="off"
+                  spellcheck="false"
+                >
+                <button id="birsag-clear-search-btn" type="button" class="clear-btn" title="Keresés törlése" aria-label="Keresés törlése">
+                  ✕
+                </button>
+              </div>
+              <div id="quick-chips-container" class="h-scroll-strip" role="group" aria-label="Gyakori bírságtételek"></div>
+            </div>
+
+            <!-- Vízszintesen görgethető KRESZ-jelzőtábla szalag (nem tolja le a képernyőt!) -->
+            <div class="sign-strip-box">
+              <div class="sign-strip-header">
+                <span class="section-label-inline">🛑 KRESZ-jelzőtáblák</span>
+                <button id="btn-toggle-sign-grid" type="button" class="mini-link-btn">Összes tábla ▾</button>
+              </div>
+              <div id="sign-picker-grid" class="sign-picker-strip" role="group" aria-label="KRESZ jelzőtáblák"></div>
+            </div>
+
+            <!-- Találati lista (összecsukható mobilon, mindig látható asztalin vagy kereséskor) -->
+            <details id="offense-list-details" class="offense-list-details" open>
+              <summary class="offense-list-summary">
+                <span id="results-count" class="results-count-inline">Találatok</span>
+                <span class="mini-pill">Lista ▾</span>
+              </summary>
+              <div id="offense-list" class="offense-list" role="listbox" aria-label="Bírságoló találati lista"></div>
+            </details>
+          </div>
+
+          <!-- Jobb / Fő eredmény panel: Hős-eredménykártya + Körülmények + Audit -->
+          <div class="birsag-result-pane">
+            <div id="audit-stepper-container" style="display: none;"></div>
+            <div id="result-card-container"></div>
+
+            <details id="questions-details" class="questions-section" aria-label="Elkövetés körülményei" open>
+              <summary class="section-heading">
+                <span class="section-heading-title">⚙️ Körülmények finomítása</span>
+                <span id="questions-status-badge" class="questions-badge">Lenyitható</span>
+              </summary>
+              <div id="contextual-questions-body" class="questions-body"></div>
+            </details>
+
+            <section id="audit-panel-container" class="audit-section" style="display: none;" aria-label="Fejlesztői és hibakereső audit felület"></section>
+
+            <div class="app-dev-footer">
+              <button id="btn-toggle-audit" type="button" class="audit-toggle-btn">
+                🔍 Fejlesztői / Hibakereső (Audit) felület
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. FÜL: KEDVENCEK -->
+      <section id="tab-kedvencek" class="tab-panel" aria-label="Mentett kedvencek" hidden>
+        <div class="fav-header-bar">
+          <div>
+            <h2 class="panel-title">Mentett kedvencek</h2>
+            <p class="panel-desc">Helyi könyvjelzők – kizárólag ezen az eszközön tárolva.</p>
+          </div>
+          <button id="btn-clear-favorites" type="button" class="danger-outline-btn">
+            🗑️ Összes törlése
+          </button>
+        </div>
+        <div id="favorites-container"></div>
+      </section>
+    </main>
+
+    <!-- Felugró Jogforrás és Adatvédelem ablak -->
+    <dialog id="info-dialog" class="info-dialog" aria-labelledby="info-dialog-title">
+      <div class="info-dialog-head">
+        <h2 id="info-dialog-title">Jogforrások, hatályosság és adatvédelem</h2>
+        <button id="btn-close-info" type="button" class="icon-pill-btn" aria-label="Ablak bezárása">✕</button>
+      </div>
+      <div class="info-dialog-body">
+        <div class="info-callout warning">
+          <strong>Tájékoztató segédlet – nem hatósági döntés!</strong> Minden intézkedés és jogalap megjelölése előtt győződj meg a jogszabályok aktuális hatályosságáról: <a href="https://njt.hu/" target="_blank" rel="noopener noreferrer">njt.hu</a>
+        </div>
+        <div class="info-callout">
+          <strong>Adatvédelem és offline tartalék:</strong> Bejelentkezés nélküli online webalkalmazás. Személyes adatot, rendszámot vagy naplót <strong>nem küld szerverre</strong>. Helyben csak a téma és a kedvencek tárolódnak. Térerővesztés esetén a háttér-gyorsítótárból működik tovább.
+        </div>
+        <div class="info-status-line">
+          <span>Kapcsolat: <strong id="dialog-conn-text">Online</strong></span>
+          <span>Adatállapot: <strong id="dialog-data-date">—</strong></span>
+        </div>
+        <h3 class="info-list-title">Felhasznált jogforrások</h3>
+        <ul id="legal-sources-list" class="sources-list"></ul>
+      </div>
+    </dialog>
+
+    <!-- Rögzített alsó, egykezes navigációs sáv -->
+    <nav class="bottom-nav" aria-label="Fő navigáció">
+      <button type="button" class="nav-btn active" data-tab="intezkedes" aria-current="page">
+        <span class="nav-icon" aria-hidden="true">🛡️</span>
+        <span class="nav-label">Intézkedés</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="dontes">
+        <span class="nav-icon" aria-hidden="true">🧭</span>
+        <span class="nav-label">Döntés</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="birsag">
+        <span class="nav-icon" aria-hidden="true">🚔</span>
+        <span class="nav-label">Bírságoló</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="kedvencek">
+        <span class="nav-icon" aria-hidden="true">★</span>
+        <span class="nav-label">Kedvencek <span id="nav-fav-count" class="nav-badge" style="display:none;">0</span></span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Alkalmazás modulok -->
+  <script src="js/birsag-engine.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/tactical.js"></script>
+  <script src="js/wizards.js"></script>
+  <script src="js/birsag-ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

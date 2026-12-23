@@ -1,0 +1,162 @@
+{
+  "megjegyzes": "A jogszabályi állapot ellenőrzése és frissítése: 2026-11-01 (njt.jog.gov.hu). A korábbi (2025-12-26) PDF-ek történeti összehasonlítási alapként megmaradtak.",
+  "forrasok": [
+    {
+      "azonosito": "63/2012. (IV. 2.) Korm. rendelet",
+      "tartalom": "Szabs. tv. XXVII–XXVIII. fejezeti közlekedési szabálysértések kötelező mértékű (FIX) helyszíni bírsága és pénzbírsága (1–9. melléklet)",
+      "fajl": "data/forras/63_2012_korm_rendelet_20261101.txt",
+      "archivum_fajl": "data/forras/63_2012_korm_rendelet.pdf",
+      "forras_url": "https://njt.jog.gov.hu/jogszabaly/2012-63-20-22",
+      "lekerdezes_datuma": "2026-11-01",
+      "allapot_a_fajlban": "Hatályos: 2024.08.01. –",
+      "ismert_kesobbi_modositas": "nincs (2026-11-01-én ellenőrizve)",
+      "jogforras_tipus": "elsodleges_jogforras",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "236/2000. (XII. 23.) Korm. rendelet",
+      "tartalom": "közúti közlekedési előéleti pontrendszer; 1. melléklet: szabálysértések pontjai, 1/A. melléklet: közigazgatási bírsággal sújtandó jogsértések pontjai",
+      "fajl": "data/forras/236_2000_korm_rendelet_20261101.txt",
+      "archivum_fajl": "data/forras/236_2000_korm_rendelet.pdf",
+      "forras_url": "https://njt.jog.gov.hu/jogszabaly/2000-236-20-22",
+      "lekerdezes_datuma": "2026-11-01",
+      "allapot_a_fajlban": "Hatályos: 2026.10.07. – (tartalmazza a 76/2026. (III. 26.) és 230/2026. (X. 6.) Korm. rendelet módosításait)",
+      "ismert_kesobbi_modositas": "nincs (2026-11-01-én ellenőrizve és átvezetve)",
+      "jogforras_tipus": "elsodleges_jogforras",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "410/2007. (XII. 29.) Korm. rendelet",
+      "tartalom": "közigazgatási bírsággal sújtandó közlekedési szabályszegések; üzemben tartói/üzemeltetői (C2) bírságok összegei (1–10. melléklet)",
+      "fajl": "data/forras/410_2007_korm_rendelet_20261101.txt",
+      "archivum_fajl": "data/forras/410_2007_korm_rendelet.pdf",
+      "forras_url": "https://njt.jog.gov.hu/jogszabaly/2007-410-20-22",
+      "lekerdezes_datuma": "2026-11-01",
+      "allapot_a_fajlban": "Hatályos: 2026.10.07. – (tartalmazza a 375/2025. (XI. 30.), 76/2026. (III. 26.) és 238/2026. (X. 6.) Korm. rendelet módosításait)",
+      "ismert_kesobbi_modositas": "nincs (2026-11-01-én ellenőrizve és átvezetve)",
+      "jogforras_tipus": "elsodleges_jogforras",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "156/2009. (VII. 29.) Korm. rendelet",
+      "tartalom": "a közúti árufuvarozáshoz, személyszállításhoz és a közúti közlekedéshez kapcsolódó egyes rendelkezések megsértése esetén kiszabható bírságok (BR. 11/A–11/H. melléklet: C1 járművezetői közigazgatási bírságok)",
+      "fajl": "data/forras/156_2009_korm_rendelet_20261101.txt",
+      "forras_url": "https://njt.jog.gov.hu/jogszabaly/2009-156-20-22",
+      "lekerdezes_datuma": "2026-11-01",
+      "allapot_a_fajlban": "Hatályos: 2026.07.15. – (tartalmazza a 375/2025. (XI. 30.) és 76/2026. (III. 26.) Korm. rendelet módosításait)",
+      "ismert_kesobbi_modositas": "nincs (2026-11-01-én ellenőrizve és átvezetve)",
+      "jogforras_tipus": "elsodleges_jogforras",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "375/2025. (XI. 30.) Korm. rendelet",
+      "tartalom": "a 410/2007. Korm. r. 6. és 9. mellékletének, valamint a 156/2009. Korm. r. 11/F. és 11/H. mellékletének 2026. január 1-jei módosítása",
+      "fajl": "data/forras/375_2025_korm_rendelet_20261101.txt",
+      "forras_url": "https://njt.jog.gov.hu/jogszabaly/2025-375-20-22.0",
+      "lekerdezes_datuma": "2026-11-01",
+      "allapot_a_fajlban": "Közlönyállapot (hatályba lépett: 2026-01-01) és hatályos állapot",
+      "ismert_kesobbi_modositas": "átvezetve",
+      "jogforras_tipus": "elsodleges_jogforras",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "76/2026. (III. 26.) Korm. rendelet",
+      "tartalom": "a KRESZ 48. § (14)–(16), a 236/2000. Korm. r. 1/A. melléklet, a 410/2007. Korm. r. 6. melléklet és a 156/2009. Korm. r. 11/F. melléklet 2026. április 12-i módosítása (tranzitút-hálózat)",
+      "fajl": "data/forras/76_2026_korm_rendelet_20261101.txt",
+      "forras_url": "https://njt.jog.gov.hu/jogszabaly/2026-76-20-22.0",
+      "lekerdezes_datuma": "2026-11-01",
+      "allapot_a_fajlban": "Közlönyállapot (hatályba lépett: 2026-04-12) és hatályos állapot",
+      "ismert_kesobbi_modositas": "átvezetve",
+      "jogforras_tipus": "elsodleges_jogforras",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "2012. évi II. törvény (Szabs. tv.)",
+      "tartalom": "a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről (99–101. §: helyszíni bírság; XXVII–XXVIII. fejezet: közlekedési szabálysértések)",
+      "fajl": "data/forras/2012_evi_II_tv_szabs_tv_20261101.txt",
+      "forras_url": "https://njt.jog.gov.hu/jogszabaly/2012-2-00-00",
+      "lekerdezes_datuma": "2026-11-01",
+      "allapot_a_fajlban": "Hatályos: 2026.10.01. –",
+      "ismert_kesobbi_modositas": "nincs",
+      "jogforras_tipus": "elsodleges_jogforras",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "1988. évi I. törvény (Kkt.)",
+      "tartalom": "a közúti közlekedésről (3/A. §: tranzitút-hálózat; 20. §: szubjektív közigazgatási bírságok; 21–21/B. §: objektív felelősségi közigazgatási bírságok)",
+      "fajl": "data/forras/1988_evi_I_tv_kkt_20261101.txt",
+      "forras_url": "https://njt.jog.gov.hu/jogszabaly/1988-1-00-00",
+      "lekerdezes_datuma": "2026-11-01",
+      "allapot_a_fajlban": "Hatályos: 2026.10.01. –",
+      "ismert_kesobbi_modositas": "nincs",
+      "jogforras_tipus": "elsodleges_jogforras",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "2000. évi CXXVIII. törvény (Kpt.)",
+      "tartalom": "a közúti közlekedési előéleti pontrendszerről (4. § (2)–(3): halmazati pontszámítás; 7. § (1): 18 pontos visszavonási küszöb)",
+      "fajl": "data/forras/2000_evi_CXXVIII_tv_kpt_20261101.txt",
+      "forras_url": "https://njt.jog.gov.hu/jogszabaly/2000-128-00-00",
+      "lekerdezes_datuma": "2026-11-01",
+      "allapot_a_fajlban": "Hatályos: 2026.10.01. –",
+      "ismert_kesobbi_modositas": "nincs",
+      "jogforras_tipus": "elsodleges_jogforras",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "1/1975. (II. 5.) KPM–BM együttes rendelet (KRESZ)",
+      "tartalom": "a közúti közlekedés szabályairól (teljes hatályos szöveg)",
+      "fajl": "data/forras/1_1975_kpm_bm_kresz_20261101.txt",
+      "forras_url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "lekerdezes_datuma": "2026-11-01",
+      "allapot_a_fajlban": "Hatályos: 2026.04.11. – (tartalmazza a 76/2026. (III. 26.) Korm. rendelet 48. § (14)–(16) módosításait)",
+      "ismert_kesobbi_modositas": "nincs",
+      "jogforras_tipus": "elsodleges_jogforras",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "2012. évi C. törvény (Btk.)",
+      "tartalom": "a Büntető Törvénykönyvről (közlekedési bűncselekmények: 234–240. §; közrendvédelmi és vagyon elleni elhatárolások: 166. §, 221–222. §, 310–312. §, 338–339. §, 347. §, 370–371. §, 380. §, 462. §)",
+      "fajl": "data/forras/2012_evi_C_tv_btk_20261101.txt",
+      "forras_url": "https://njt.jog.gov.hu/jogszabaly/2012-100-00-00",
+      "lekerdezes_datuma": "2026-11-01",
+      "allapot_a_fajlban": "Hatályos: 2026.11.01. – (teljes konszolidált szöveg, 1–465. §)",
+      "ismert_kesobbi_modositas": "nincs",
+      "jogforras_tipus": "elsodleges_jogforras",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "1994. évi XXXIV. törvény (Rtv.) és 30/2011. (IX. 22.) BM rendelet (Szolg. Szab.)",
+      "tartalom": "rendőri intézkedések alapelvei, igazoltatás, átvizsgálás, magánlakásba belépés (39. §), elfogás és előállítás (33. §), biztonsági intézkedés (37. §), kényszerítő eszközök (VI. fejezet), helyszínbiztosítás és talált tárgyak",
+      "fajl": "int_zked_si_zsebseg_dlet_m_veleti_v_ltozat.md",
+      "forras_url": "https://njt.jog.gov.hu/",
+      "lekerdezes_datuma": "2026-11-01",
+      "allapot_a_fajlban": "Műveleti zsebsegédlet alapján strukturálva – aktuális hatályosság az njt.hu-n ellenőrizendő",
+      "ismert_kesobbi_modositas": "ellenőrizendő az njt.hu-n",
+      "jogforras_tipus": "muveleti_segedlet",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "175/2003. (X. 28.) Korm. r., 326/2011. (XII. 28.) Korm. r. és Hketv. / 471/2017. Korm. r.",
+      "tartalom": "közbiztonságra különösen veszélyes eszközök (KKVE), okmányok és rendszámtábla helyszíni elvétele (32. §, 96–97. §), valamint hozzátartozók közötti erőszak miatti 72 órás ideiglenes megelőző távoltartás",
+      "fajl": "int_zked_si_zsebseg_dlet_m_veleti_v_ltozat.md",
+      "forras_url": "https://njt.jog.gov.hu/",
+      "lekerdezes_datuma": "2026-11-01",
+      "allapot_a_fajlban": "Műveleti zsebsegédlet alapján strukturálva – aktuális hatályosság az njt.hu-n ellenőrizendő",
+      "ismert_kesobbi_modositas": "ellenőrizendő az njt.hu-n",
+      "jogforras_tipus": "muveleti_segedlet",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "birsag_tablazat",
+      "tartalom": "összefoglaló bírságtáblázat KRESZ-hivatkozás szerint (harmadik fél által készített összeállítás, nem jogszabály)",
+      "fajl": "data/forras/birsag_tablazat.txt",
+      "allapot_a_fajlban": "2024-08-16 (FIX lap: 2024-08-01)",
+      "ismert_kesobbi_modositas": "A 2025–2026. évi jogszabályváltozások (272/2025., 375/2025., 76/2026. Korm. r.), valamint a Szabs. tv. és Btk. tényállások a tools/extract_fines.py szkriptben az elsődleges jogforrások alapján átvezetésre kerültek.",
+      "jogforras_tipus": "masodlagos_osszefoglalo",
+      "frissitendo": false,
+      "megjegyzes": "az eredeti .docx kiterjesztésű fájl valójában UTF-8 szöveg (pandoc-táblázat), ezért .txt-ként van itt"
+    }
+  ],
+  "hianyzo_forrasok_amik_kellenek": []
+}

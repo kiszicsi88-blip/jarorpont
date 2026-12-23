@@ -1,0 +1,462 @@
+{
+  "meta": {
+    "cim": "Rendőri Intézkedési Zsebsegédlet – JárőrPont adatbázis",
+    "forras": "int_zked_si_zsebseg_dlet_m_veleti_v_ltozat.md (összehangolva a 2026-11-01-i hatályos Szabs. tv. / Btk. adatokkal)",
+    "adat_allapot": "2026-11-01",
+    "figyelmeztetes": "Tájékoztató jellegű szakmai összefoglaló. Minden intézkedés előtt és jogalap megjelölésekor ellenőrizd a hatályos jogszabályokat az njt.hu oldalon!"
+  },
+  "kategoriak": [
+    { "id": "osszes", "nev": "Összes", "ikon": "📋" },
+    { "id": "alapok", "nev": "4 szakasz & Fellépés", "ikon": "🛡️" },
+    { "id": "taktika", "nev": "Taktika & Kommunikáció", "ikon": "🎯" },
+    { "id": "igazoltatas", "nev": "Igazoltatás & Átvizsgálás", "ikon": "🆔" },
+    { "id": "maganlakas", "nev": "Magánlakás", "ikon": "🏠" },
+    { "id": "helyszin", "nev": "Helyszín & Talált tárgy", "ikon": "🚧" },
+    { "id": "kozlekedes", "nev": "Közlekedés & Ittasság", "ikon": "🚔" },
+    { "id": "szabadsag", "nev": "Elfogás & Előállítás", "ikon": "⚖️" },
+    { "id": "kenyszer", "nev": "Kényszerítő eszközök", "ikon": "⚠️" },
+    { "id": "birsag_btk", "nev": "Bírság & Btk. elhatárolás", "ikon": "📚" }
+  ],
+  "kartyak": [
+    {
+      "id": "int-01-negy-szakasz",
+      "fejezet": "1. Gyors ellenőrzőlista",
+      "kategoria": "alapok",
+      "cim": "Az intézkedés 4 szakasza és a 6 objektív követelmény",
+      "rovid_leiras": "A jogszerű, szakszerű és biztonságos intézkedés teljes menete a felismeréstől a befejezésig.",
+      "jogalapok": ["Rtv. 13. §", "Rtv. 15. §", "Rtv. 20. § (2)", "Szolg. Szab. 5. §"],
+      "kulcsszavak": ["4 szakasz", "felismeres", "felkeszules", "megkezdes", "befejezes", "objektiv kovetelmeny", "aranyossag", "jogszeruseg", "panaszjog", "2:1", "eletvedelem"],
+      "figyelmeztetesek": [
+        "Az élet és a testi épség védelme minden más szempontot felülír!",
+        "Az arányosság (Rtv. 15. §) a legkisebb korlátozással járó alkalmas eszköz választását jelenti, de nem a biztonsági kockázat alulbecslését."
+      ],
+      "ellenorzolista": [
+        "1. Felismerés: Észlelés / bejelentés / ügyeleti küldés értékelése, intézkedési kötelezettség (Rtv. 13. §) és prioritás megállapítása.",
+        "2. Felkészülés: Kockázatfelmérés, 2:1 erőviszonyra törekvés, társbiztosítás / feladatmegosztás, fedezékek, kényszerítő eszközök átgondolása, szükség esetén erősítés kérése.",
+        "3. Megkezdés: Biztonság kialakítása → köszönés, megszólítás, tisztelgés → név, azonosítószám, intézkedés ténye és célja közlése.",
+        "4. Lefolytatás: Szükséges, arányos és jogszerű intézkedés végrehajtása.",
+        "5. Befejezés: Adatok rögzítése és nyilvántartási ellenőrzése → panaszjogról tájékoztatás (30 nap) → igazolások/elismervények átadása → jelentés/feljelentés."
+      ],
+      "tablazat": {
+        "cim": "A 6 objektív követelmény",
+        "oszlopok": ["Követelmény", "Tartalma"],
+        "sorok": [
+          ["1. Jogszerűség", "Hatályos jogszabályon alapul, hatáskörben történik."],
+          ["2. Szakszerűség", "Megfelelő taktika, szakmai tudás és fellépés."],
+          ["3. Arányosság (Rtv. 15. §)", "A legkisebb korlátozással, sérüléssel, kárral járó alkalmas eszköz választása."],
+          ["4. Eredményesség", "A törvényes cél elérése, a jogsértés megszüntetése."],
+          ["5. Objektivitás (Rtv. 13. § (2))", "Részrehajlás és hátrányos megkülönböztetés nélküli eljárás."],
+          ["6. Biztonságosság", "Ön- és társbiztosítás, az érintettek és kívülállók védelme."]
+        ]
+      },
+      "pontok": [],
+      "kapcsolodo_birsag": [],
+      "kapcsolodo_dontes": ["wiz-elfogas-eloallitas"]
+    },
+    {
+      "id": "int-02-fellepes-panasz",
+      "fejezet": "2. Fellépés és kommunikáció",
+      "kategoria": "alapok",
+      "cim": "Kötelező szolgálati fellépés és panaszjogi tájékoztatás",
+      "rovid_leiras": "Mit kell kötelezően közölni az intézkedés elején és végén (30 napos panaszjog).",
+      "jogalapok": ["Rtv. 20. § (2)", "Rtv. 92. §", "Szolg. Szab. 5. §"],
+      "kulcsszavak": ["koszones", "tisztelges", "nev", "azonositoszam", "igazolvany", "jelveny", "polgari ruha", "panasz", "panaszjog", "30 nap", "alapveto jogok biztosa", "ombudsman"],
+      "figyelmeztetesek": [
+        "Kivétel a megkezdés előtti közlés alól: ha ez az intézkedés eredményességét aránytalanul veszélyeztetné (pl. menekülő elfogása, támadás elhárítása), a közlést az intézkedés befejezésekor KÖTELEZŐ pótolni!"
+      ],
+      "ellenorzolista": [
+        "Napszaknak megfelelő köszönés és udvarias megszólítás.",
+        "Egyenruhában tisztelgés; polgári ruhában szolgálati igazolvány + jelvény felmutatása.",
+        "Név és azonosítószám közlése.",
+        "Az intézkedés tényének és céljának egyértelmű közlése.",
+        "Befejezéskor panasztételi tájékoztatás: benyújtható az intézkedő rendőri szervhez vagy alapjogsérelem esetén az alapvető jogok biztosához, 30 napon belül."
+      ],
+      "pontok": [
+        "Panasz benyújtási helye: az intézkedést foganatosító rendőri szerv, vagy alapjogsérelem esetén az alapvető jogok biztosa vizsgálatát követő elbírálás kérhető.",
+        "Panasztételi határidő: az intézkedést vagy kényszerítő eszköz alkalmazását követő 30 nap."
+      ],
+      "kapcsolodo_birsag": [],
+      "kapcsolodo_dontes": []
+    },
+    {
+      "id": "int-03-taktika-cooper",
+      "fejezet": "3. Taktikai alapelvek",
+      "kategoria": "taktika",
+      "cim": "Biztonsági háromszög, Cooper-skála és 7 kriminalisztikai kérdés",
+      "rovid_leiras": "Járőrpár feladatmegosztása, mentális készültségi szintek és jelentésírási alapkérdések.",
+      "jogalapok": ["Általános rendőri taktikai alapelvek"],
+      "kulcsszavak": ["biztonsagi haromszog", "jarorvezeto", "jarortars", "biztosito", "igazoltato allas", "cooper", "feher", "citromsarga", "narancssarga", "voros", "7 kerdes", "jelentes", "tenyallas"],
+      "figyelmeztetesek": [
+        "A biztosító járőrtárs folyamatosan figyelje az érintett kezeit és a környezetet, ne vonja el a figyelmét az adminisztráció!"
+      ],
+      "ellenorzolista": [
+        "Járőrvezető (intézkedő): kommunikál, lefolytatja az intézkedést, felel a jogszerűségért és arányosságért.",
+        "Járőrtárs (biztosító): igazoltató állás (lehetőség szerint az érintett jobb oldalán, ha nem balkezes), kezek és környezet figyelése, illetéktelenek távoltartása.",
+        "Jelentéshez ellenőrizd a 7 alapkérdést: Mi? Ki (kivel)? Hol? Mikor? Hogyan? Mivel? Miért?"
+      ],
+      "tablazat": {
+        "cim": "Cooper-skála (mentális készültségi szintek)",
+        "oszlopok": ["Szint", "Állapot és jellemző"],
+        "sorok": [
+          ["Fehér", "Nyugalmi, szolgálaton kívüli állapot."],
+          ["Citromsárga", "Alapkészültség – normál szolgálat, éber környezetfigyelés."],
+          ["Narancssárga", "Konkrét veszély / küldés – a támadás reális esélye fennáll."],
+          ["Vörös", "Közvetlen támadás – azonnali, betanult reakció szükséges."]
+        ]
+      },
+      "pontok": [
+        "A 7 kriminalisztikai alapkérdés (jelentéshez / tényálláshoz): Mi történt? • Ki (kivel) követte el? • Hol? • Mikor? • Hogyan (mi módon)? • Mivel (milyen eszközzel)? • Miért?"
+      ],
+      "kapcsolodo_birsag": [],
+      "kapcsolodo_dontes": ["wiz-kenyszerito"]
+    },
+    {
+      "id": "int-04-igazoltatas",
+      "fejezet": "4.1. Igazoltatás",
+      "kategoria": "igazoltatas",
+      "cim": "Igazoltatás és felkérésre történő igazoltatás",
+      "rovid_leiras": "Jogos célok, elfogadható okmányok, lakcímkártya-szabály, megtagadás és adatkiadási korlátok.",
+      "jogalapok": ["Rtv. 29. § (1)–(2a)", "Szolg. Szab. 25. § (1)", "Rtv. 24. § (4)", "Rtv. 24/A. §", "Btk. 304. §"],
+      "kulcsszavak": ["igazoltatas", "szemelyi", "utlevel", "dap", "digitalis okmany", "lakcimkartya", "lakcim", "megtagadas", "korozes", "felkeres", "maganszemely", "jegyellenor", "kozterulet-felugyelo", "mentos", "tuzolto", "polgaror", "adatkiadas"],
+      "figyelmeztetesek": [
+        "Megjelenés vagy ruházat önmagában NEM jogalap igazoltatásra!",
+        "Digitális okmány (DÁP – Rtv. 29. § (2)–(2a), Szolg. Szab. 25. § (1)): Az igazoltatott választása szerint DÁP digitális okmánnyal vagy adattároló kóddal is igazolhatja magát! Fizikai okmány csak akkor követelhető, ha neki felróható műszaki okból nem ellenőrizhető.",
+        "Lakcím: az érintett NEM utasítható a lakcímkártya átadására – választhat az okmány bemutatása és a szóbeli nyilatkozat között.",
+        "Magánszemély kérésére történő igazoltatásnál az adatokat TILOS a helyszínen átadni!",
+        "Megtagadásnál előállítás KIZÁRÓLAG a személyazonosság megállapításáig – további visszatartás jogellenes fogvatartás (Btk. 304. §)!"
+      ],
+      "ellenorzolista": [
+        "Jogos cél fennállása (közrend/közbiztonság, bűnmegelőzés/bűnüldözés, tartózkodás jogszerűsége, közlekedésrendészeti ellenőrzés, mások jogainak védelme).",
+        "Személyazonosság ellenőrzése: fizikai okmány (személyi, érvényes útlevél, hatósági igazolvány) VAGY az érintett választása szerint DÁP digitális okmány / adattároló kód.",
+        "Kötelező körözési és nyilvántartási ellenőrzés (személy + okmány).",
+        "Megtagadás esetén: feltartóztatás → fénykép/ujjnyomat/testi jegyek rögzítése → szükség esetén előállítás (Rtv. 33. § (2) a)) kizárólag a személyazonosság megállapításáig."
+      ],
+      "tablazat": {
+        "cim": "Felkérésre történő igazoltatás – adatkiadási szabályok",
+        "oszlopok": ["Ki kéri?", "Jogalap", "Adatkiadás a helyszínen?"],
+        "sorok": [
+          ["Magánszemély (jogos érdek valószínűsítésével)", "Rtv. 24. § (4)", "TILOS a helyszínen átadni! 8 napon belül a kapitányságtól kérheti."],
+          ["Hivatalos vagy közfeladatot ellátó személy (jegyellenőr, közterület-felügyelő, mentős, tűzoltó, polgárőr)", "Rtv. 24/A. §", "A személyazonosító adatokat KÖTELES átadni (minőség + szükségesség igazolása után). A lakcímet csak az igazoltatott beleegyezésével!"]
+        ]
+      },
+      "pontok": [],
+      "kapcsolodo_birsag": [
+        { "kulcs": "b263", "cimke": "Igazoltatás megtagadása (Szabs. tv. 207. §)" }
+      ],
+      "kapcsolodo_dontes": ["wiz-elfogas-eloallitas"]
+    },
+    {
+      "id": "int-05-atvizsgalas-kkve",
+      "fejezet": "4.2–4.3. Átvizsgálás és KKVE",
+      "kategoria": "igazoltatas",
+      "cim": "Ruházat-, csomag- és járműátvizsgálás, valamint KKVE",
+      "rovid_leiras": "Átvizsgálás jogalapja, nemi/szemérem garanciák, taktikai sorrend és a 8 cm-es kés / KKVE lista.",
+      "jogalapok": ["Rtv. 29. § (6)", "Rtv. 31. §", "175/2003. (X. 28.) Korm. r."],
+      "kulcsszavak": ["ruhazat", "csomag", "jarmu", "atvizsgalas", "azonos nemu", "bilincs", "simitas", "kkve", "kes", "8 cm", "rugoskes", "boxer", "gazspray", "sokkolo", "olmosbot", "ij", "csuszli", "szamszerij"],
+      "figyelmeztetesek": [
+        "Halaszthatatlan eset kivételével kizárólag AZONOS NEMŰ személy végezheti a ruházatátvizsgálást!",
+        "Nem lehet szeméremsértő: alsóruházat nem vetethető le, intim részek csak kézfejjel érinthetők.",
+        "Ha bilincselés is történik, a kötelező sorrend: 1. BILINCSELÉS → 2. ÁTVIZSGÁLÁS!",
+        "Egy veszélyes tárgy megtalálása után is folytatni kell az átvizsgálást (tű, penge veszélye)!"
+      ],
+      "ellenorzolista": [
+        "Jogalap ellenőrzése: személyi szabadságot korlátozó intézkedés (előzetes figyelmeztetés után) VAGY igazoltatásnál személyazonosság, veszélyelhárítás, bcs./szabs. gyanú miatt.",
+        "Ruházatnál simítás/gyűrögetés (nem ütögetés!), tű/penge figyelembevételével.",
+        "Járműnél: motor le → kulcs ki → utasok ki → haladási irány kintről befelé (körbejárás → csomagtér → utastér), kontroll mellett az érintett pakoljon ki.",
+        "Talált KKVE esetén intézkedés és elvétel (Szabs. tv. 198. §)."
+      ],
+      "pontok": [
+        "KKVE (175/2003. Korm. r.) – közterületen, nyilvános helyen és jármű belsejében főszabály szerint tilos:",
+        "• 8 cm-nél nagyobb pengéjű/szúróhosszú kés; mérettől függetlenül dobócsillag, rugóskés, íj, számszeríj, szigonypuska, csúzli.",
+        "• Ólmosbot, boxer, lánccal összekapcsolt bot/nehezék.",
+        "• Gázspray (jogszabályi kivételekkel), megtévesztésre alkalmas lőfegyverutánzat, elektromos sokkoló, illegális zárnyitó eszközök."
+      ],
+      "kapcsolodo_birsag": [
+        { "kulcs": "b261", "cimke": "KKVE szabályszegés (Szabs. tv. 198. §)" }
+      ],
+      "kapcsolodo_dontes": []
+    },
+    {
+      "id": "int-06-maganlakas",
+      "fejezet": "5. Intézkedés magánlakásban",
+      "kategoria": "maganlakas",
+      "cim": "Belépés magánlakásba és az Rtv. 39. § (1) a)–k) törvényi kivételei",
+      "rovid_leiras": "Mikor jogszerű a bebocsátás nélküli belépés (11 törvényi kivétel), és mi a különbség a birtoklás és a tulajdonjog között.",
+      "jogalapok": ["Rtv. 39. § (1) a)–k)", "Btk. 221. §"],
+      "kulcsszavak": ["maganlakas", "belepes", "bebocsatas", "hatarozat", "ongyilkossag", "segelyhivas", "kozveszely", "halaleset", "elovezetes", "maganlaksertes", "berleti vita", "birtoklas", "tulajdonjog"],
+      "figyelmeztetesek": [
+        "Főszabály: bebocsátás vagy hatósági határozat nélkül TILOS belépni!",
+        "A magánlaksértés (Btk. 221. §) a tényleges, zavartalan BIRTOKLÁST védi, nem a tulajdonjogot. Polgári jogi / bérleti vitát a rendőr NEM dönt el!"
+      ],
+      "ellenorzolista": [
+        "Ellenőrizd: van-e bebocsátás vagy hatósági határozat?",
+        "Hiányukban fennáll-e az Rtv. 39. § (1) a)–k) törvényi kivételeinek valamelyike?",
+        "Belépésnél biztosítás, kényszerítő eszközök átgondolása, szükség esetén erősítés."
+      ],
+      "pontok": [
+        "Bebocsátás nélkül is jogszerű a belépés (Rtv. 39. § (1) a)–k)):",
+        "a) Segélyhívás esetén vagy öngyilkosság megakadályozása céljából.",
+        "b) Bűncselekmény megakadályozása, megszakítása, büntetőeljárás terheltjének elfogása/előállítása.",
+        "c) Közveszély, élet/testi épség közvetlen veszélyének elhárítása, kimentés.",
+        "d) Rendkívüli vagy tisztázatlan haláleset.",
+        "e) Kötelező végrehajtási közreműködés / szakértői vizsgálat biztosítása.",
+        "f) Elővezetés végrehajtása.",
+        "g) Terhelt mozgását nyomon követő technikai eszköz telepítése, ellenőrzése, karbantartása, eltávolítása.",
+        "h) Felszólítás ellenére folytatott szabálysértés elkövetőjének előállítása.",
+        "i) Személyvédelmi és létesítménybiztosítási intézkedés végrehajtása.",
+        "j) Törvényben meghatározott egyéb okból szükséges előállítás.",
+        "k) A Bv. tv.-ben meghatározott esetek."
+      ],
+      "kapcsolodo_birsag": [
+        { "kulcs": "b245", "cimke": "Magánlaksértés (Szabs. tv. 166. §)" }
+      ],
+      "kapcsolodo_dontes": ["wiz-maganlakas"]
+    },
+    {
+      "id": "int-07-helyszin-talalt",
+      "fejezet": "6. Helyszínbiztosítás és talált tárgyak",
+      "kategoria": "helyszin",
+      "cim": "Helyszínbiztosítás 5 lépése és talált tárgyak kezelése",
+      "rovid_leiras": "Kordon, nyomvédelem, tanúk visszatartása, valamint mikor kötelező átvenni a talált tárgyat.",
+      "jogalapok": ["Szolg. Szab. 11. §", "Szolg. Szab. 20. §", "Szabs. tv. 216. §"],
+      "kulcsszavak": ["helyszinbiztositas", "kordon", "nyom", "gumikesztyu", "elsosegely", "mento", "szemlebizottsag", "talalt targy", "jegyzo", "jegyzokonyv", "lofegyver", "okmany", "rendszamtabla", "kabitoszer"],
+      "figyelmeztetesek": [
+        "Kordon / helyszínlezárás megszegése szabálysértés (Szabs. tv. 216. §)!",
+        "Minden elkerülhetetlen helyszíni változtatást pontosan fel kell jegyezni a szemlebizottság számára!"
+      ],
+      "ellenorzolista": [
+        "1. Életmentés, elsősegélynyújtás (mentő adatai és célkórház feljegyzése).",
+        "2. Elkövető elfogása (tettenérésnél), tanúk visszatartása és adatrögzítése.",
+        "3. Lezárás (kordon) és illetéktelenek eltávolítása.",
+        "4. Nyomok megőrzése (védőeszköz / gumikesztyű, elkerülhetetlen változtatások feljegyzése).",
+        "5. Jelentéstétel az elöljárónak és a szemlebizottság vezetőjének."
+      ],
+      "pontok": [
+        "Átlagos talált tárgy (Szolg. Szab. 20. §): a találót a helyi önkormányzat jegyzőjéhez kell irányítani (csak ha ez nem lehetséges, veszi át a rendőr elismervény ellenében).",
+        "KÖTELES átvenni (2 pld. jegyzőkönyvvel): lőfegyver, gáz- és riasztófegyver, légfegyver, lőszer, pirotechnika, kábítószer, pszichotróp anyag, KKVE, okmány, rendszámtábla."
+      ],
+      "kapcsolodo_birsag": [],
+      "kapcsolodo_dontes": []
+    },
+    {
+      "id": "int-08-kozlekedes-okmany",
+      "fejezet": "7.1–7.2. Közlekedésrendészet és okmányelvétel",
+      "kategoria": "kozlekedes",
+      "cim": "Jármű megállítása, okmányok és rendszámtábla helyszíni elvétele",
+      "rovid_leiras": "Megállítási jelzések, 1 méteres biztonsági zóna, menekülő jármű és a 326/2011. Korm. r. elvételi okai.",
+      "jogalapok": ["KRESZ 6. §", "326/2011. (XII. 28.) Korm. r. 32. §, 96. § (1)–(1a), 97. §", "Btk. 239/B. §", "Szabs. tv. 176. §"],
+      "kulcsszavak": ["megallitas", "jarmu", "villogo", "koves", "menekul", "vezetoi engedely", "jogositvany", "forgalmi", "rendszam", "elvetel", "felfuggesztes", "regisztracios matrica", "elismerveny", "muszaki", "gumi", "1,6 mm", "eltiltas", "engedely nelkuli"],
+      "figyelmeztetesek": [
+        "Minden okmány- vagy rendszámtábla-elvételről KÖTELEZŐ átvételi elismervényt adni a jogalap feltüntetésével!",
+        "Magyar okmányoknál (326/2011. Korm. r. 96. § (1a), 32. §): a rendőr a nyilvántartásban azonnal felfüggeszti a forgalomban való részvétel / vezetés jogosultságát, a fizikai okmányt pedig akkor veszi el, ha az rendelkezésre áll!",
+        "Ha a jármű nem áll meg: NEM szabad indokolatlan kockázatot vállalni vagy közúti veszélyeztetést okozni! Rendszám, típus, szín, irány, utasszám rögzítése → ügyelet értesítése.",
+        "Közvetlen balesetveszély (fék / kormány / 1,6 mm alatti gumi): forgalmi elvétele/felfüggesztése + TOVÁBBHALADÁS TILOS (96. § (3))!"
+      ],
+      "ellenorzolista": [
+        "Megállítás hátulról, min. 1 m biztonságos zóna a bal oldalon, megkülönböztető fényjelzés végig működik.",
+        "Állva: kar / piros tárcsa függőlegesen; éjjel piros/fehér fény körbeforgatása; síp. Menet közben: fényjelzés + kar/tárcsa/lámpa fel-le / hangszóró / felirat.",
+        "Jogosultság ellenőrzése: eltiltás hatálya alatt = Btk. 239/B. § (bcs.); engedély nélküli vezetés = Szabs. tv. 176. § (elzárással is büntethető, 400 000 Ft-ig; átadó felelőssége is vizsgálandó!).",
+        "Okmányelvételnél / nyilvántartási felfüggesztésnél átvételi elismervény kiállítása a pontos jogalappal."
+      ],
+      "tablazat": {
+        "cim": "Helyszíni elvétel / felfüggesztés esetei (326/2011. (XII. 28.) Korm. r.)",
+        "oszlopok": ["Mit kell elvenni / felfüggeszteni?", "Jogalap", "Esetek"],
+        "sorok": [
+          ["Vezetői engedély (vagy jogosultság felfüggesztése)", "32. §", "Ittas/bódult vezetés, közúti veszélyeztetés, súlyos/halálos baleset, eltiltás/szünetelés, hamis/körözött okmány gyanúja."],
+          ["Forgalmi engedély (magyarnál: nyilvántartási felfüggesztés + ha nála van, elvétel)", "96. § (1) és (1a)", "Engedély nélküli átalakítás (a), lejárt műszaki vagy berendelés elmulasztása (b), közvetlen balesetveszély (c – továbbhaladás tilos!), hamisítás gyanúja (d), rongálódás (e), súlyos baleseti sérülés (f – továbbhaladás tilos!), regisztrációs matrica hiánya (g). (KGFB hiánya NEM szerepel a 96. § (1)-ben!)"],
+          ["Forgalmi + rendszámtábla", "97. §", "Szabálytalan rendszám, érvénytelen külföldi jelzés, forgalomból kivont jármű, engedély nélküli személyszállítás/taxizás."]
+        ]
+      },
+      "pontok": [],
+      "kapcsolodo_birsag": [
+        { "kulcs": "b270", "cimke": "Eltiltás alatti vezetés (Btk. 239/B. §)" },
+        { "kulcs": "b003", "cimke": "Engedély nélküli vezetés (Szabs. tv. 176. §)" },
+        { "kulcs": "5. § (1) c)", "cimke": "Lejárt műszaki (5. § (1) c))" },
+        { "kulcs": "b277", "cimke": "KGFB hiánya (Szabs. tv. 224. §)" }
+      ],
+      "kapcsolodo_dontes": ["wiz-ittas-vezetes"]
+    },
+    {
+      "id": "int-09-ittas-vezetes",
+      "fejezet": "7.3. Ittas és bódult vezetés",
+      "kategoria": "kozlekedes",
+      "cim": "Ittasság és bódultság ellenőrzésének protokollja",
+      "rovid_leiras": "0,25 mg/l / 0,50 g/l Btk. határérték, kettős mérés, vér-/vizeletminta-vétel és kerékpáros szabály.",
+      "jogalapok": ["Rtv. 44. § (1) c)", "Rtv. 33. § (2) c)", "Btk. 236. §", "Btk. 240. § (3)", "KRESZ 4. §"],
+      "kulcsszavak": ["ittas", "alkohol", "szonda", "teszter", "hiteles", "legalkohol", "veralkohol", "0,25", "0,50", "vervetel", "vizelet", "bodult", "kerekpar", "30 perc", "45 perc"],
+      "figyelmeztetesek": [
+        "FONTOS ELHATÁROLÁS: A kézi alkoholteszter CSAK gyanú → az előállítás jogalapja Rtv. 33. § (2) c), NEM tettenéréses elfogás (33. § (1) a))!",
+        "Btk. határérték (gépi meghajtású jármű): 0,50 g/l véralkohol- vagy 0,25 mg/l légalkohol-koncentráció FELETT bűncselekmény (Btk. 236. §)!",
+        "Kerékpáros (KRESZ 4. §): baleseten kívül csak akkor ellenőrizhető, ha magatartása/tünetei alapján nincs biztonságos vezetésre képes állapotban."
+      ],
+      "ellenorzolista": [
+        "1. Helyszíni alkoholteszter (utolsó fogyasztás után min. 10 perccel).",
+        "2. Pozitív eredménynél hiteles légalkoholmérő → majd 30–45 perc múlva 2. mérés.",
+        "3. Vér- és vizeletminta-vétel (előállítás Rtv. 33. § (2) c)), ha: bódító szer gyanúja, egészségügyi akadály, megtagadás/vitatás, vagy 30 percen belül nincs hiteles mérés.",
+        "4. Vizeletminta hiányában KETTŐS vérvétel (30–45 perc különbséggel).",
+        "5. Vezetői engedély helyszíni elvétele (326/2011. Korm. r. 32. §) átvételi elismervénnyel."
+      ],
+      "pontok": [
+        "0,25 mg/l (0,50 g/l) alatt gépi járműnél közigazgatási bírság + 6 vagy 8 előéleti pont (156/2009. Korm. r. 11/D. mell.).",
+        "0,25 mg/l (0,50 g/l) felett gépi járműnél Btk. 236. § bűncselekmény – helyszíni/közigazgatási bírság nem szabható ki."
+      ],
+      "kapcsolodo_birsag": [
+        { "kulcs": "4. § (1) c)", "cimke": "Ittas vezetés kalkulátor (Bírságoló)" },
+        { "kulcs": "b266", "cimke": "Ittas vezetés Btk. 236. §" },
+        { "kulcs": "b267", "cimke": "Bódult vezetés Btk. 237. §" }
+      ],
+      "kapcsolodo_dontes": ["wiz-ittas-vezetes"]
+    },
+    {
+      "id": "int-10-elfogas-eloallitas",
+      "fejezet": "8.1–8.2. Elfogás és előállítás",
+      "kategoria": "szabadsag",
+      "cim": "Elfogás (kötelező) vs. Előállítás (mérlegelhető) – Rtv. 33. §",
+      "rovid_leiras": "Az Rtv. 33. § (1) a–g) és (2) a–g) pontjai, kötelező garanciák, igazolás és védelemhez való jog.",
+      "jogalapok": ["Rtv. 33. § (1)", "Rtv. 33. § (2)", "Btk. 304. §"],
+      "kulcsszavak": ["elfogas", "eloallitas", "tetten eres", "elfogatoparancs", "orizet", "letartoztatas", "szokes", "tavoltartas", "folytatott szabalysertes", "mintavetel", "igazolas", "vedelemhez valo jog"],
+      "figyelmeztetesek": [
+        "Előállításnál az ARÁNYOSSÁG kötelező!",
+        "Személyazonosság megállapítására irányuló előállításnál (33. § (2) a)) az adatok megállapítása után azonnal fel kell oldani – különben Btk. 304. § jogellenes fogvatartás!",
+        "Folytatott szabálysértésnél (33. § (2) f)) kötelező a hármas feltétel: jogsértés + célzott felszólítás + folytatás."
+      ],
+      "ellenorzolista": [
+        "Pontos jogalap azonosítása (33. § (1) a–f) elfogás VAGY 33. § (2) a–g) előállítás).",
+        "Előállítás / elfogás okának közlése az érintettel.",
+        "Bűncselekmény gyanújánál tájékoztatás a védelemhez való jogról.",
+        "Szükség esetén bilincselés (csak kockázat esetén!) → majd átvizsgálás.",
+        "Igazolás kiállítása a korlátozás időtartamáról."
+      ],
+      "tablazat": {
+        "cim": "Elfogás (kötelező) vs. Előállítás (mérlegelhető)",
+        "oszlopok": ["Elfogás – Rtv. 33. § (1) (KÖTELEZŐ)", "Előállítás – Rtv. 33. § (2) (MÉRLEGELHETŐ)"],
+        "sorok": [
+          ["a) Szándékos bűncselekményen tetten ért.", "a) Nem tudja vagy megtagadja magát igazolni (csak azonosításig!)."],
+          ["b) Elfogatóparancs (hazai, EU, nemzetközi) alatt áll.", "b) Bűncselekmény elkövetésével gyanúsítható."],
+          ["c) Őrizetét, letartóztatását, előzetes kényszergyógykezelését elrendelték.", "c) Vér-, vizelet- vagy egyéb mintavétel szükséges."],
+          ["d) Fogvatartásból megszökött, bűnügyi felügyelet/távoltartás szabályait megszegte.", "d) Szülői felügyelet/gyámság/gyermekotthon alól kivonja magát."],
+          ["e) Előállítását külön törvény (Be., Szabs. tv., Eü. tv., Bv. tv.) elrendelte.", "e) Pártfogó felügyelet szabályait megszegi."],
+          ["f) Az országban jogellenesen tartózkodik.", "f) Szabálysértést felszólítás után is folytatja, vagy bizonyítási eszköz megszerzése szükséges."],
+          ["g) Bv. tv. 38. § (5) alapján büntetés-végrehajtási őrizete szükséges.", "g) Ideiglenes megelőző távoltartás elrendelésének van helye."]
+        ]
+      },
+      "pontok": [],
+      "kapcsolodo_birsag": [
+        { "kulcs": "b246", "cimke": "Távoltartás megszegése (Szabs. tv. 168. §)" }
+      ],
+      "kapcsolodo_dontes": ["wiz-elfogas-eloallitas"]
+    },
+    {
+      "id": "int-11-hketv-bizt-iskola",
+      "fejezet": "8.3–8.4. Családi erőszak, biztonsági intézkedés, iskolakerülés",
+      "kategoria": "szabadsag",
+      "cim": "Hozzátartozók közötti erőszak, biztonsági intézkedés, iskolakerülés",
+      "rovid_leiras": "72 órás ideiglenes megelőző távoltartás, meghallgatási sorrend, Rtv. 37. § és 14 év alatti iskolakerülő.",
+      "jogalapok": ["Hketv.", "471/2017. Korm. r.", "Rtv. 37. §", "Rtv. 34/A. §"],
+      "kulcsszavak": ["hozzatartozo", "csaladi eroszak", "tavoltartas", "72 ora", "bantalmazott", "bantalmazo", "biztonsagi intezkedes", "onveszelyes", "kozveszelyes", "ongyilkos", "iskolakerulo", "gyermek", "14 ev"],
+      "figyelmeztetesek": [
+        "Hozzátartozók közötti erőszaknál a meghallgatás KÖTELEZŐEN elkülönítve, szigorú sorrendben történik: 1. bántalmazott → 2. bántalmazó → 3. tanúk!",
+        "14 év alatti gyermekkel szemben NINCS helyszíni bírság, és kényszerítő eszköz (jogos védelem kivételével) TILOS!"
+      ],
+      "ellenorzolista": [
+        "Hozzátartozók közötti erőszak: felek elkülönítése → 1. bántalmazott → 2. bántalmazó → 3. tanúk meghallgatása.",
+        "Ideiglenes megelőző távoltartás: 72 órára rendelhető el (távolmaradás a bántalmazottól és a közös ingatlantól); szükség esetén előállítás (Rtv. 33. § (2) g)).",
+        "Biztonsági intézkedés (Rtv. 37. §): ön- vagy közveszélyes állapot megszüntetése, orvosi vizsgálatra/kórházba/lakásra szállítás, öngyilkosság megakadályozása, terület lezárása.",
+        "Iskolakerülő (14 év alatt, Rtv. 34/A. §): igazolás (iskola/orvos/szülő) ellenőrzése → hiányában szülő értesítése + egyeztetés iskolával → átadás az iskola vezetőjének elismervény ellenében."
+      ],
+      "pontok": [],
+      "kapcsolodo_birsag": [
+        { "kulcs": "b246", "cimke": "Távoltartó határozat megszegése (Szabs. tv. 168. §)" }
+      ],
+      "kapcsolodo_dontes": ["wiz-elfogas-eloallitas"]
+    },
+    {
+      "id": "int-12-kenyszerito-eszkozok",
+      "fejezet": "9. Kényszerítő eszközök",
+      "kategoria": "kenyszer",
+      "cim": "Kényszerítő eszközök arányossága, fokozatossága és korlátai",
+      "rovid_leiras": "Magatartásformák mátrixa, kötelező figyelmeztetési sorrend, védett kör és lőfegyverhasználat.",
+      "jogalapok": ["Rtv. VI. fejezet", "Rtv. 47–49. §", "Rtv. 52–56. §", "Rtv. 61. § (1)–(2)"],
+      "kulcsszavak": ["kenyszerito eszkoz", "testi kenyszer", "bilincs", "vegyi", "gazspray", "sokkolo", "rendorbot", "bot", "kutya", "lofegyver", "figyelmezteto loves", "terhes", "gyermekkoru", "passziv", "aktiv", "tamado"],
+      "figyelmeztetesek": [
+        "VÉDETT KÖR: Testi kényszer és bilincs kivételével – jogos védelem esetét kivéve – TILOS láthatóan terhes nővel és gyermekkorúval szemben!",
+        "Bilincs (Rtv. 48. §): kizárólag személyi szabadságot korlátozó intézkedés keretében, konkrét kockázat (önkárosítás, támadás, szökés, ellenszegülés) esetén!",
+        "A támadás vagy ellenszegülés megszűnése után a vegyi eszköz / sokkoló / bot alkalmazását azonnal be kell fejezni! Sérülésnél azonnali segítségnyújtás / orvosi ellátás!"
+      ],
+      "ellenorzolista": [
+        "1. Felszólítás („a törvény nevében!”) – mellőzhető közvetlen veszély/késedelem esetén.",
+        "2. Figyelmeztetés kényszerítő eszköz alkalmazására.",
+        "3. Fokozatosság ellenőrzése: kisebb korlátozással járó eszköz elégtelen vagy eleve kilátástalan.",
+        "4. Lőfegyver megelőző sorrend (Rtv. 56. §): 1. felhívás → 2. más eszköz → 3. figyelmeztetés → 4. figyelmeztető lövés (kivéve közvetlen életveszély).",
+        "5. Alkalmazás után: sérült ellátása, panaszjogi tájékoztatás (30 nap), jelentés."
+      ],
+      "tablazat": {
+        "cim": "Magatartásformák és arányos válasz",
+        "oszlopok": ["Magatartás", "Jellemző", "Jellemzően arányos eszközök"],
+        "sorok": [
+          ["Együttműködő", "Utasításokat követi", "Szóbeli kommunikáció"],
+          ["Passzív ellenszegülő", "Nem engedelmeskedik, nincs fizikai ellenállás (NEM Btk. 310. §!)", "Felszólítás, figyelmeztetés, enyhe testi kényszer"],
+          ["Aktív ellenszegülő", "Fizikai erőkifejtéssel akadályozza az intézkedést", "Testi kényszer, bilincs (szem. szab. korl. mellett), szükség esetén vegyi eszköz / sokkoló / bot"],
+          ["Támadó", "Rátámad a rendőrre vagy segítőjére", "Vegyi eszköz, sokkoló, rendőrbot, kutya; lőfegyver csak Rtv. 54–56. § feltételeivel!"]
+        ]
+      },
+      "pontok": [
+        "Testi kényszer (Rtv. 47. §): megfogás, leszorítás, elvezetés. (Kartávolságon kívül tartás nem testi kényszer.)",
+        "Vegyi eszköz, sokkoló, bot (Rtv. 49. §): lehetőleg végtagra irányuljon.",
+        "Lőfegyver (Rtv. 52–56. §): csak szigorú törvényi esetekben (54. §); kívülállókat veszélyeztetni tilos, ha elkerülhető (55. §)."
+      ],
+      "kapcsolodo_birsag": [
+        { "kulcs": "b273", "cimke": "Hiv. személy elleni erőszak (Btk. 310. §)" }
+      ],
+      "kapcsolodo_dontes": ["wiz-kenyszerito"]
+    },
+    {
+      "id": "int-13-birsag-korrupcio-btk",
+      "fejezet": "10. Helyszíni bírság, korrupciómentesség és Btk. elhatárolás",
+      "kategoria": "birsag_btk",
+      "cim": "Helyszíni bírság szabályai, korrupciómentesség és kulcs Btk. tényállások",
+      "rovid_leiras": "Aláírás megtagadása, hatályos Szabs. tv. összegek (2026), vesztegetés elutasítása és gyors Btk. táblázat.",
+      "jogalapok": ["Szabs. tv. 27. §, 99–100/A. §", "Btk. 293–294. §", "Btk. 343. §", "Btk. 164., 176–178., 234–239., 304., 310., 339., 370. §"],
+      "kulcsszavak": ["helyszini birsag", "alairas", "feljelentes", "fiatalkoru", "vesztegetes", "korrupcio", "kozokirat", "lopas", "50 000", "testi sertes", "garazdasag", "hivatalos szemely", "fogvatartas", "kozuti veszelyeztetes", "cserbenhagyas", "kabitoszer"],
+      "figyelmeztetesek": [
+        "Ha az elkövető NEM írja alá a helyszíni bírságot: el kell állni tőle és FELJELENTÉST kell tenni (Szabs. tv. 100. § (2))!",
+        "Átadás utáni módosítás TILOS – közokirat-hamisítás veszélye (Btk. 343. §)!",
+        "Korrupciómentesség (Btk. 293–294. §): bármilyen pénz, ajándék vagy szívesség felajánlásakor határozott elutasítás, bizonyíték biztosítása és intézkedés aktív hivatali vesztegetés miatt!"
+      ],
+      "ellenorzolista": [
+        "Elfogadás és aláírás = elismerés, jogorvoslat nincs (Szabs. tv. 99. § (3)).",
+        "Összeg ellenőrzése a hatályos 2026-os szabályok szerint: generális helyszíni bírság 6 500–65 000 Ft (6 hónapon belüli ismétlésnél legfeljebb 90 000 Ft – Szabs. tv. 99. § (2), (7)); közlekedési FIX összegek a 63/2012. Korm. r. szerint.",
+        "Fiatalkorú (14–18 év, Szabs. tv. 27. § (2) c), (2a), (3)): helyszíni bírság legfeljebb 32 500 Ft (FIX bírságnál is!), pénzbírság max. 65 000 Ft (elzárásosnál 130 000 Ft), és CSAK vállalással + a törvényes képviselő jelenlétében szabható ki!",
+        "Bűncselekmény gyanúja esetén (lásd táblázat) helyszíni bírság TILOS → büntetőeljárási intézkedés!"
+      ],
+      "tablazat": {
+        "cim": "Gyors Btk. elhatárolási táblázat",
+        "oszlopok": ["Bűncselekmény", "Kulcsfeltétel"],
+        "sorok": [
+          ["Lopás (Btk. 370. §)", "50 000 Ft felett, VAGY 50 000 Ft alatt is, ha dolog elleni erőszakkal (pl. csipogó letépése) követik el. (Egyébként szabálysértés.)"],
+          ["Testi sértés (Btk. 164. §)", "8 napon belül: könnyű (főszabály szerint magánindítványos, 1 hónapos határidő); 8 napon túl: súlyos (hivatalból üldözendő)."],
+          ["Garázdaság (Btk. 339. §)", "Kihívóan közösségellenes, ERŐSZAKOS magatartás (a (2) bek. – csoportosan, fegyveresen stb. – ennek minősített esete). Erőszak NÉLKÜL csak előzetes kábítószer-fogyasztással összefüggésben bűncselekmény (Btk. 339. § (1a))!"],
+          ["Hiv. személy elleni erőszak (Btk. 310. §)", "Jogszerű eljárásban erőszak vagy fenyegetés (passzív ellenszegülés NEM az!)."],
+          ["Jogellenes fogvatartás (Btk. 304. §)", "Jogszerű ok nélküli vagy okának megszűnése utáni fogvatartás."],
+          ["Közúti veszélyeztetés (Btk. 234. §)", "KRESZ-szegéssel SZÁNDÉKOS közvetlen élet-/testi épség veszélyeztetés."],
+          ["Közúti baleset okozása (Btk. 235. §)", "KRESZ-szegéssel GONDATLANSÁGBÓL legalább súlyos testi sértés."],
+          ["Cserbenhagyás (Btk. 239. §)", "Baleset után megállás/meggyőződés nélküli távozás."],
+          ["Kábítószer (Btk. 176. §, 178. §)", "Kínálás/kereskedelem (176. §), birtoklás/fogyasztás (178. §). Ismeretlen gyanús anyagnál előállítás (Rtv. 33. § (2) b)), védőeszköz kötelező; rosszullétnél azonnal mentő!"]
+        ]
+      },
+      "pontok": [
+        "Megjegyzés a bírságösszegekről: A zsebsegédlet korábbi szövegében szereplő régi sávok (5 000–50 000 / 70 000 Ft; fiatalkorú 25 000 Ft) helyett az alkalmazás a hatályos Szabs. tv. összegeit mutatja (6 500–65 000 Ft, ismétlésnél max. 90 000 Ft; fiatalkorú helyszíni bírság max. 32 500 Ft – Szabs. tv. 27. § (2) c))."
+      ],
+      "kapcsolodo_birsag": [
+        { "kulcs": "b275", "cimke": "Lopás / Rongálás (Btk. 370–371. §)" },
+        { "kulcs": "b252", "cimke": "Szabálysértési lopás (Szabs. tv. 177. §)" },
+        { "kulcs": "b274", "cimke": "Garázdaság (Btk. 339. §)" },
+        { "kulcs": "b248", "cimke": "Szabs. garázdaság (Szabs. tv. 170. §)" },
+        { "kulcs": "b264", "cimke": "Közúti veszélyeztetés (Btk. 234. §)" },
+        { "kulcs": "b265", "cimke": "Közúti baleset okozása (Btk. 235. §)" },
+        { "kulcs": "b269", "cimke": "Cserbenhagyás (Btk. 239. §)" }
+      ],
+      "kapcsolodo_dontes": []
+    }
+  ]
+}

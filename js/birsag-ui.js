@@ -59,6 +59,13 @@
     { id: "q_mot", label: "Lejárt műszaki", key: "5. § (1) c)", query: "5. § (1) c)" },
     { id: "q_kgfb", label: "KGFB hiánya", key: "b277", query: "kgfb" },
     {
+      id: "q_roller",
+      label: "🛴 Motoros roller (2027)",
+      key: "b280",
+      query: "",
+      filterGroup: "roller"
+    },
+    {
       id: "q_szabs_kozrend",
       label: "Közrendvédelmi (Szabs. tv.)",
       key: "b248",
@@ -94,6 +101,7 @@
     { id: "s_no_stop", kresz: "15. § (1) a)", label: "Megállni tilos", signType: "no_stopping", text: "" },
     { id: "s_no_park", kresz: "15. § (1) b)", label: "Várakozni tilos", signType: "no_parking", text: "" },
     { id: "s_dis_p", kresz: "17. § (1) e)", label: "Mozgáskorlátozott P", signType: "disabled_p", text: "P♿" },
+    { id: "s_no_scooter", kresz: "14. § (1) v/1)", label: "Rollerrel tilos (2027)", signType: "no_scooter", text: "" },
     { id: "s_res_zone", kresz: "39/A. § (2)", label: "Lakó-pihenő övezet", signType: "residential", text: "20" }
   ];
 
@@ -107,6 +115,10 @@
     if ((kresz && kresz.szakasz === "4" && kresz.bekezdes === "1" && kresz.pont === "c") || id === "b266" || id === "b267") {
       linkek.push({ tipus: "kartya", id: "int-09-ittas-vezetes", cimke: "Ittas/bódult vezetés protokoll" });
       linkek.push({ tipus: "dontes", id: "wiz-ittas-vezetes", cimke: "Ittas vezetés döntési segéd" });
+    }
+    if (id === "b280" || id === "b281" || id === "b282" || id === "b283") {
+      linkek.push({ tipus: "kartya", id: "int-14-motoros-roller", cimke: "Motoros rollerek ellenőrzése (682/2026.)" });
+      linkek.push({ tipus: "dontes", id: "wiz-motoros-roller", cimke: "Motoros roller döntési segéd" });
     }
     if (id === "b003" || id === "b270" || id === "b277" || id === "b027" || (kresz && kresz.szakasz === "5" && kresz.bekezdes === "1" && (kresz.pont === "c" || kresz.pont === "f"))) {
       linkek.push({ tipus: "kartya", id: "int-08-kozlekedes-okmany", cimke: "Okmány- és rendszámelvétel (326/2011.)" });
@@ -215,6 +227,9 @@
     if (signType === "zone") {
       return '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><circle cx="24" cy="21" r="12" fill="#ffffff" stroke="#dc2626" stroke-width="3.5"/><text x="24" y="25" text-anchor="middle" fill="#0f172a" font-size="9.5" font-weight="900">' + t + '</text><text x="24" y="41" text-anchor="middle" fill="#0f172a" font-size="7.5" font-weight="800">ZÓNA</text></svg>';
     }
+    if (signType === "no_scooter") {
+      return '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="#ffffff" stroke="#dc2626" stroke-width="5"/><circle cx="16" cy="32" r="3" fill="#0f172a"/><circle cx="32" cy="32" r="3" fill="#0f172a"/><path d="M16 32 L29 32 L26 17 L22 17" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    }
     if (signType === "disabled_p") {
       return '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="5" fill="#1d4ed8" stroke="#ffffff" stroke-width="2"/><text x="24" y="30" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="900">' + (t || "P♿") + "</text></svg>";
     }
@@ -255,6 +270,7 @@
       if (pt === "h") return renderKreszSignSvg("prohib_text", "VÁM");
       if (pt === "n") return renderKreszSignSvg("both_ways", "");
       if (pt === "r") return renderKreszSignSvg("prohib_text", "TGK");
+      if (pt === "v/1") return renderKreszSignSvg("no_scooter", "");
       if (pt === "i" || pt === "j" || pt === "k" || pt === "l" || pt === "m") return renderKreszSignSvg("prohib_text", "t/m");
       if (pt === "z") return renderKreszSignSvg("no_entry", "");
       if (pt === "z/1") return renderKreszSignSvg("zone", "30");
@@ -269,6 +285,7 @@
     if (sz === "17" && bek === "1" && pt === "e") return renderKreszSignSvg("disabled_p", "P♿");
     if (sz === "26") return renderKreszSignSvg("prohib_text", String(state.korulmenyek.megengedett_sebesseg_kmh || 50));
     if (sz === "34") return renderKreszSignSvg("no_overtake", "");
+    if (sz === "54/A" || sz === "54/B" || sz === "54/C") return renderKreszSignSvg("no_scooter", "");
     if (sz === "39/A") return renderKreszSignSvg("residential", "20");
     return "";
   }
@@ -461,6 +478,10 @@
       matches = db.fines_rows.filter(function (r) {
         return r.csoport === "Szabs. tv. (Közrendvédelmi / vagyon elleni)";
       });
+    } else if (state.filterGroup === "roller" && !state.query.trim()) {
+      matches = db.fines_rows.filter(function (r) {
+        return r.csoport === "Motoros roller (682/2026. Korm. r.)" || r.id === "b277" || r.id === "b003";
+      });
     } else if (state.filterGroup === "btk" && !state.query.trim()) {
       matches = db.fines_rows.filter(function (r) {
         return r.csatorna === "buncselekmeny";
@@ -478,6 +499,8 @@
     if (countEl) {
       if (state.filterGroup === "szabs_kozrend" && !state.query.trim()) {
         countEl.textContent = "Közrendvédelmi / vagyon elleni Szabs. tv. tényállások: " + matches.length + " db";
+      } else if (state.filterGroup === "roller" && !state.query.trim()) {
+        countEl.textContent = "Motoros roller tételek (682/2026. + KGFB / Jogsi): " + matches.length + " db";
       } else if (state.filterGroup === "btk" && !state.query.trim()) {
         countEl.textContent = "Btk. bűncselekményi tényállások és elhatárolások: " + matches.length + " db";
       } else if (state.onlyNonKresz && !state.query.trim()) {

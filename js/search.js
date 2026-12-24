@@ -23,7 +23,11 @@
     pénz: ["vesztegetes", "korrupcio", "birsag"],
     penz: ["vesztegetes", "korrupcio", "birsag"],
     forgalmi: ["forgalmi engedely", "muszaki", "kgfb", "326/2011"],
-    rendszam: ["rendszamtabla", "326/2011", "talalt targy"]
+    rendszam: ["rendszamtabla", "326/2011", "talalt targy"],
+    roller: ["motoros roller", "54/a", "54/b", "54/c", "682/2026", "kgfb"],
+    eroller: ["motoros roller", "54/a", "54/b", "54/c", "682/2026"],
+    berroller: ["motoros roller", "20 km/h", "54/a", "682/2026"],
+    sisak: ["bukosisak", "motoros roller", "54/a", "54/b"]
   };
 
   function ekezetNelkul(szoveg) {

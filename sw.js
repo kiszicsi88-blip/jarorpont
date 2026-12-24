@@ -7,7 +7,7 @@
  * 2. Térerővesztés vagy szerverhiba esetén zökkenőmentesen a legutóbb elmentett
  *    gyorsítótárból szolgálja ki az alkalmazást.
  */
-const CACHE_VERZIO = "jarorpont-v10-2026-12-24";
+const CACHE_VERZIO = "jarorpont-v12-2026-12-24";
 
 const ALAP_FAJLOK = [
   "./",

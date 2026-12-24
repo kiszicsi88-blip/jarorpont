@@ -5,160 +5,204 @@
  * - Szemantikus színkódolás, nagy (min. 48px) kesztyűbarát érintőgombok, 0 vízszintes túlcsordulás
  */
 
-/* === 1. Téma változók: Nappali (alapértelmezett világos) === */
+/* === 1. Téma változók: Nappali (Hivatalos világos) === */
 :root {
   color-scheme: light dark;
-  --bg: #eef2f7;
+  --bg: #f1f3f5;
   --surface: #ffffff;
-  --surface-alt: #f6f8fb;
+  --surface-alt: #f7f8fa;
   --surface-elevated: #ffffff;
-  --border: #d5dfec;
-  --border-strong: #9fb0c7;
-  --text: #0f172a;
-  --text-muted: #4b5c74;
+  --border: #d4d9e0;
+  --border-strong: #9aa4b2;
+  --text: #111827;
+  --text-muted: #4b5563;
 
-  --primary: #1d4ed8;
-  --primary-hover: #1e40af;
-  --primary-bg: #e0ecff;
-  --primary-text: #163a94;
+  --primary: #1e3a5f;
+  --primary-hover: #162d4a;
+  --primary-bg: #e5ecf4;
+  --primary-text: #162d4a;
+  --on-primary: #ffffff;
 
-  --success: #15803d;
-  --success-bg: #dcfce7;
-  --warning: #b45309;
-  --warning-bg: #fef3c7;
-  --danger: #b91c1c;
-  --danger-bg: #fee2e2;
-  --info: #0369a1;
-  --info-bg: #e0f2fe;
-  --purple: #6d28d9;
-  --purple-bg: #ede9fe;
-  --star: #d97706;
+  --success: #166534;
+  --success-bg: #e6f4ea;
+  --warning: #9a5b13;
+  --warning-bg: #fef6e4;
+  --danger: #991b1b;
+  --danger-bg: #fdecec;
+  --info: #1e4e79;
+  --info-bg: #e8f0f7;
+  --purple: #4c3a7a;
+  --purple-bg: #efecf7;
+  --star: #b45309;
 
-  /* Taktikai sáv-színek */
-  --tone-blue: #1d4ed8;
-  --tone-amber: #d97706;
-  --tone-purple: #7c3aed;
-  --tone-red: #dc2626;
+  /* Taktikai sáv-színek (visszafogott szolgálati tónusok) */
+  --tone-blue: #1e3a5f;
+  --tone-amber: #b45309;
+  --tone-purple: #52437b;
+  --tone-red: #991b1b;
 
-  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
-  --shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
-  --radius: 14px;
-  --radius-sm: 10px;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow: 0 3px 10px rgba(15, 23, 42, 0.07);
+  --radius: 10px;
+  --radius-sm: 7px;
   --header-h: 56px;
-  --nav-h: 66px;
+  --nav-h: 64px;
 }
 
-/* === 2. Téma: Éjszakai taktikai sötét (rendszerkövető vagy kézi dark) === */
+/* === 2. Téma: Hivatalos Grafit sötét (rendszerkövető vagy kézi dark – nulla neon!) === */
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]):not([data-theme="stealth"]) {
-    --bg: #090f1c;
-    --surface: #111a2d;
-    --surface-alt: #18243d;
-    --surface-elevated: #1c2a46;
-    --border: #253452;
-    --border-strong: #3b4f75;
-    --text: #e6edf7;
-    --text-muted: #93a4be;
+  :root:not([data-theme="light"]):not([data-theme="stealth"]):not([data-theme="black"]) {
+    --bg: #111315;
+    --surface: #181b1f;
+    --surface-alt: #20242a;
+    --surface-elevated: #262b32;
+    --border: #2c323a;
+    --border-strong: #434b56;
+    --text: #e5e7eb;
+    --text-muted: #9ca3af;
 
-    --primary: #3b82f6;
-    --primary-hover: #60a5fa;
-    --primary-bg: #172d59;
-    --primary-text: #bfdbfe;
+    --primary: #5f83ad;
+    --primary-hover: #7598c2;
+    --primary-bg: #1f2a38;
+    --primary-text: #c7d8ec;
+    --on-primary: #ffffff;
 
-    --success: #4ade80;
-    --success-bg: #073824;
-    --warning: #fbbf24;
-    --warning-bg: #3b2104;
-    --danger: #f87171;
-    --danger-bg: #3d0f14;
-    --info: #38bdf8;
-    --info-bg: #0b3350;
-    --purple: #c4b5fd;
-    --purple-bg: #291454;
-    --star: #fbbf24;
+    --success: #5aa87c;
+    --success-bg: #14261d;
+    --warning: #d99b38;
+    --warning-bg: #2a2011;
+    --danger: #d96666;
+    --danger-bg: #2c1515;
+    --info: #78a2cc;
+    --info-bg: #1a2634;
+    --purple: #9e8ec4;
+    --purple-bg: #221e2e;
+    --star: #d99b38;
 
-    --tone-blue: #3b82f6;
-    --tone-amber: #f59e0b;
-    --tone-purple: #a78bfa;
-    --tone-red: #ef4444;
+    --tone-blue: #5f83ad;
+    --tone-amber: #c2872b;
+    --tone-purple: #8576a8;
+    --tone-red: #b84a4a;
 
-    --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.35);
-    --shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
   }
 }
 
 :root[data-theme="dark"] {
-  --bg: #090f1c;
-  --surface: #111a2d;
-  --surface-alt: #18243d;
-  --surface-elevated: #1c2a46;
-  --border: #253452;
-  --border-strong: #3b4f75;
-  --text: #e6edf7;
-  --text-muted: #93a4be;
+  color-scheme: dark;
+  --bg: #111315;
+  --surface: #181b1f;
+  --surface-alt: #20242a;
+  --surface-elevated: #262b32;
+  --border: #2c323a;
+  --border-strong: #434b56;
+  --text: #e5e7eb;
+  --text-muted: #9ca3af;
 
-  --primary: #3b82f6;
-  --primary-hover: #60a5fa;
-  --primary-bg: #172d59;
-  --primary-text: #bfdbfe;
+  --primary: #5f83ad;
+  --primary-hover: #7598c2;
+  --primary-bg: #1f2a38;
+  --primary-text: #c7d8ec;
+  --on-primary: #ffffff;
 
-  --success: #4ade80;
-  --success-bg: #073824;
-  --warning: #fbbf24;
-  --warning-bg: #3b2104;
-  --danger: #f87171;
-  --danger-bg: #3d0f14;
-  --info: #38bdf8;
-  --info-bg: #0b3350;
-  --purple: #c4b5fd;
-  --purple-bg: #291454;
-  --star: #fbbf24;
+  --success: #5aa87c;
+  --success-bg: #14261d;
+  --warning: #d99b38;
+  --warning-bg: #2a2011;
+  --danger: #d96666;
+  --danger-bg: #2c1515;
+  --info: #78a2cc;
+  --info-bg: #1a2634;
+  --purple: #9e8ec4;
+  --purple-bg: #221e2e;
+  --star: #d99b38;
 
-  --tone-blue: #3b82f6;
-  --tone-amber: #f59e0b;
-  --tone-purple: #a78bfa;
-  --tone-red: #ef4444;
+  --tone-blue: #5f83ad;
+  --tone-amber: #c2872b;
+  --tone-purple: #8576a8;
+  --tone-red: #b84a4a;
 
-  --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.35);
-  --shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
 }
 
-/* === 3. Téma: Vörös / Borostyán éjjeli mód (Stealth OLED – sötétadaptáció-kímélő) === */
+/* === 3. Téma: Teljesen fekete (AMOLED monokróm – nulla játékhangulat) === */
+:root[data-theme="black"] {
+  color-scheme: dark;
+  --bg: #000000;
+  --surface: #09090b;
+  --surface-alt: #121215;
+  --surface-elevated: #18181b;
+  --border: #242429;
+  --border-strong: #3f3f46;
+  --text: #f4f4f5;
+  --text-muted: #a1a1aa;
+
+  --primary: #e4e4e7;
+  --primary-hover: #ffffff;
+  --primary-bg: #1c1c20;
+  --primary-text: #ffffff;
+  --on-primary: #000000;
+
+  --success: #86c99e;
+  --success-bg: #0c1a11;
+  --warning: #e0a846;
+  --warning-bg: #1f1606;
+  --danger: #e05a5a;
+  --danger-bg: #240c0c;
+  --info: #d4d4d8;
+  --info-bg: #18181b;
+  --purple: #c4c4cc;
+  --purple-bg: #18181c;
+  --star: #e0a846;
+
+  --tone-blue: #71717a;
+  --tone-amber: #a1a1aa;
+  --tone-purple: #52525b;
+  --tone-red: #b91c1c;
+
+  --shadow-sm: none;
+  --shadow: 0 0 0 1px #242429;
+}
+
+/* === 4. Téma: Vörös / Borostyán éjjeli mód (Stealth OLED – sötétadaptáció-kímélő) === */
 :root[data-theme="stealth"] {
   color-scheme: dark;
   --bg: #000000;
-  --surface: #0e0907;
-  --surface-alt: #180f0b;
-  --surface-elevated: #21140e;
-  --border: #3a1f14;
-  --border-strong: #69341d;
-  --text: #f2c499;
-  --text-muted: #a67855;
+  --surface: #0d0806;
+  --surface-alt: #170e0a;
+  --surface-elevated: #20130d;
+  --border: #381e13;
+  --border-strong: #63311b;
+  --text: #efc094;
+  --text-muted: #a07352;
 
-  --primary: #e85d04;
-  --primary-hover: #f48c06;
-  --primary-bg: #2e1307;
-  --primary-text: #ffb76b;
+  --primary: #d95a0b;
+  --primary-hover: #ea7317;
+  --primary-bg: #2a1207;
+  --primary-text: #f7b267;
+  --on-primary: #ffffff;
 
-  --success: #d9a036;
-  --success-bg: #241a06;
-  --warning: #f59e0b;
-  --warning-bg: #2d1803;
-  --danger: #ff4d4d;
-  --danger-bg: #330808;
-  --info: #f48c06;
-  --info-bg: #291405;
-  --purple: #e07a5f;
-  --purple-bg: #29110d;
-  --star: #ffb703;
+  --success: #cfa03a;
+  --success-bg: #211806;
+  --warning: #e69517;
+  --warning-bg: #291603;
+  --danger: #e84848;
+  --danger-bg: #2e0808;
+  --info: #e68a2e;
+  --info-bg: #261305;
+  --purple: #d4755b;
+  --purple-bg: #26100c;
+  --star: #f2aa1d;
 
-  --tone-blue: #d97706;
-  --tone-amber: #f59e0b;
-  --tone-purple: #ea580c;
-  --tone-red: #dc2626;
+  --tone-blue: #b86214;
+  --tone-amber: #d98216;
+  --tone-purple: #a34d24;
+  --tone-red: #c42b2b;
 
   --shadow-sm: none;
-  --shadow: 0 0 0 1px #3a1f14;
+  --shadow: 0 0 0 1px #381e13;
 }
 
 /* === Alapok === */
@@ -237,9 +281,9 @@ a {
   justify-content: center;
   width: 36px;
   height: 36px;
-  border-radius: 10px;
+  border-radius: var(--radius-sm);
   background: var(--primary);
-  color: #ffffff;
+  color: var(--on-primary);
   font-weight: 900;
   font-size: 0.92rem;
   letter-spacing: 0.04em;
@@ -454,7 +498,7 @@ a {
 .chip-btn.active {
   background: var(--primary);
   border-color: var(--primary);
-  color: #ffffff;
+  color: var(--on-primary);
 }
 
 .pane-meta-row {
@@ -1635,7 +1679,7 @@ a {
   font-weight: 700;
 }
 
-.seg-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+.seg-btn.active { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
 .seg-btn.danger-active { background: var(--danger); border-color: var(--danger); color: #ffffff; }
 
 .speed-calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
@@ -1921,7 +1965,7 @@ a {
 .bug-cat-btn.active {
   background: var(--primary);
   border-color: var(--primary);
-  color: #ffffff;
+  color: var(--on-primary);
 }
 
 .bug-rating-row {
@@ -2008,7 +2052,7 @@ a {
   border-radius: var(--radius-sm);
   border: 1.5px solid var(--primary);
   background: var(--primary);
-  color: #ffffff;
+  color: var(--on-primary);
   font-size: 0.88rem;
   font-weight: 900;
 }
@@ -2070,10 +2114,282 @@ a {
 
 .nav-badge {
   background: var(--primary);
-  color: #ffffff;
+  color: var(--on-primary);
   font-size: 0.66rem;
   padding: 1px 6px;
   border-radius: 999px;
+}
+
+/* === Megjelenés (Téma + Felületstílus) választó ablak === */
+.appearance-section {
+  margin-bottom: 14px;
+}
+
+.appearance-section:last-child {
+  margin-bottom: 0;
+}
+
+.appearance-section-title {
+  margin: 0 0 8px;
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.theme-choice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+@media (max-width: 420px) {
+  .theme-choice-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.theme-choice-btn,
+.style-choice-btn {
+  width: 100%;
+  text-align: left;
+  padding: 10px 11px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface-alt);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.theme-choice-btn.active,
+.style-choice-btn.active {
+  border-color: var(--primary);
+  background: var(--primary-bg);
+  color: var(--primary-text);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.theme-swatch {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  border: 1.5px solid var(--border-strong);
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.swatch-black { background: linear-gradient(135deg, #000000 55%, #e4e4e7 55%); }
+.swatch-dark { background: linear-gradient(135deg, #111315 55%, #5f83ad 55%); }
+.swatch-stealth { background: linear-gradient(135deg, #000000 55%, #d95a0b 55%); }
+.swatch-light { background: linear-gradient(135deg, #ffffff 55%, #1e3a5f 55%); }
+.swatch-system { background: linear-gradient(135deg, #ffffff 50%, #181b1f 50%); }
+
+.choice-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.choice-title {
+  font-size: 0.86rem;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.choice-desc {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  line-height: 1.25;
+}
+
+.theme-choice-btn.active .choice-desc,
+.style-choice-btn.active .choice-desc {
+  color: var(--text);
+  opacity: 0.9;
+}
+
+.style-choice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+/* =====================================================================
+ * ALTERNATÍV FELÜLETSTÍLUS 1: HIVATALOS TERMINÁL (MDT – data-style="mdt")
+ * - Éles, szögletes keretek, 0 árnyék, 1 soros kompakt parancsnoki lista
+ * - Műszaki/monospace kódszámok, szürkeárnyalatos díszítő ikonok (0 játékhangulat!)
+ * ===================================================================== */
+:root[data-style="mdt"] {
+  --radius: 3px;
+  --radius-sm: 2px;
+  --shadow-sm: none;
+  --shadow: none;
+}
+
+:root[data-style="mdt"] .app-header,
+:root[data-style="mdt"] .bottom-nav {
+  box-shadow: none;
+}
+
+:root[data-style="mdt"] .brand-badge {
+  border-radius: 2px;
+  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+  letter-spacing: 0.08em;
+}
+
+:root[data-style="mdt"] .chip-btn,
+:root[data-style="mdt"] .nature-badge,
+:root[data-style="mdt"] .mini-pill,
+:root[data-style="mdt"] .questions-badge {
+  border-radius: 2px;
+}
+
+:root[data-style="mdt"] .nav-icon {
+  filter: grayscale(1) contrast(1.15);
+  opacity: 0.82;
+  font-size: 0.96rem;
+}
+
+:root[data-style="mdt"] .nav-btn {
+  border-radius: 0;
+  border-top: 2px solid transparent;
+  background: transparent;
+}
+
+:root[data-style="mdt"] .nav-btn.active {
+  background: var(--surface-alt);
+  border-top-color: var(--primary);
+  color: var(--text);
+}
+
+:root[data-style="mdt"] .tile-grid {
+  grid-template-columns: 1fr !important;
+  gap: 4px;
+}
+
+:root[data-style="mdt"] .tactical-tile {
+  min-height: 54px;
+  padding: 9px 11px 9px 13px;
+  border-radius: 2px;
+  border-left-width: 4px;
+  gap: 4px;
+  box-shadow: none;
+}
+
+:root[data-style="mdt"] .tile-title {
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+:root[data-style="mdt"] .tile-law-pill,
+:root[data-style="mdt"] .tile-steps-pill,
+:root[data-style="mdt"] .law-badge {
+  border-radius: 2px;
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+}
+
+:root[data-style="mdt"] .hero-kpi-value,
+:root[data-style="mdt"] .path-amount,
+:root[data-style="mdt"] .result-law-title,
+:root[data-style="mdt"] .offense-law-ref,
+:root[data-style="mdt"] .sign-tile-ref {
+  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+:root[data-style="mdt"] .result-card,
+:root[data-style="mdt"] .detail-card,
+:root[data-style="mdt"] .wizard-stage-card {
+  border-width: 1px;
+  border-top-width: 3px;
+  box-shadow: none;
+}
+
+:root[data-style="mdt"] .wizard-selector-grid {
+  grid-template-columns: 1fr;
+  gap: 5px;
+}
+
+:root[data-style="mdt"] .wizard-tile-btn {
+  min-height: 52px;
+  padding: 8px 11px;
+  box-shadow: none;
+}
+
+/* =====================================================================
+ * ALTERNATÍV FELÜLETSTÍLUS 2: JOGTÁR / KÉZIKÖNYV (data-style="dok")
+ * - Hivatalos szabályzat / NJT kézikönyv hangulat
+ * - 1 oszlopos szerkesztett lista elválasztóvonalakkal, nyugodt tipográfia
+ * ===================================================================== */
+:root[data-style="dok"] {
+  --radius: 6px;
+  --radius-sm: 4px;
+  --shadow-sm: none;
+  --shadow: none;
+}
+
+:root[data-style="dok"] .tile-grid {
+  grid-template-columns: 1fr !important;
+  gap: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+:root[data-style="dok"] .tactical-tile {
+  min-height: 64px;
+  border: none;
+  border-left: 3px solid var(--border-strong);
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  padding: 11px 14px;
+  background: transparent;
+  box-shadow: none;
+}
+
+:root[data-style="dok"] .tactical-tile:last-child {
+  border-bottom: none;
+}
+
+:root[data-style="dok"] .tactical-tile.selected-tile {
+  background: var(--surface-alt);
+  border-left-color: var(--primary);
+}
+
+:root[data-style="dok"] .detail-title,
+:root[data-style="dok"] .result-tenyallas,
+:root[data-style="dok"] .wizard-question {
+  font-family: Georgia, "Times New Roman", Cambria, serif;
+  font-weight: 700;
+  letter-spacing: 0.005em;
+}
+
+:root[data-style="dok"] .tile-law-pill,
+:root[data-style="dok"] .tile-steps-pill {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+:root[data-style="dok"] .nav-icon {
+  display: none;
+}
+
+:root[data-style="dok"] .nav-label {
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+:root[data-style="dok"] .nav-btn {
+  min-height: 46px;
 }
 
 /* === ASZTALI PARANCSNOKI NÉZET (Master–Detail, >= 960px) === */

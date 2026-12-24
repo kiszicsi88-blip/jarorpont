@@ -1304,6 +1304,120 @@ a {
   flex-shrink: 0;
 }
 
+/* STOP-tábla kiemelt 2-opciós elhatárolási figyelmeztetés */
+.stop-decision-callout {
+  background: var(--warning-bg);
+  border: 2px solid var(--warning);
+  border-radius: var(--radius-sm);
+  padding: 11px 12px;
+  margin-bottom: 12px;
+}
+
+.stop-decision-title {
+  font-size: 0.88rem;
+  font-weight: 900;
+  color: var(--warning);
+  margin-bottom: 4px;
+}
+
+.stop-decision-desc {
+  margin: 0 0 9px;
+  font-size: 0.8rem;
+  line-height: 1.32;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.stop-option-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 520px) {
+  .stop-option-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stop-opt-btn {
+  width: 100%;
+  text-align: left;
+  padding: 9px 10px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stop-opt-btn.active {
+  border-color: var(--primary);
+  background: var(--primary-bg);
+  box-shadow: 0 0 0 2px var(--primary-bg);
+}
+
+.stop-opt-btn.danger-opt {
+  border-color: var(--danger);
+}
+
+.stop-opt-btn.danger-opt.active {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: #ffffff;
+}
+
+.stop-opt-title {
+  font-size: 0.84rem;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.stop-opt-sub {
+  font-size: 0.75rem;
+  opacity: 0.92;
+  line-height: 1.2;
+}
+
+.stop-opt-meta {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--primary-text);
+  margin-top: 2px;
+}
+
+.stop-opt-btn.danger-opt .stop-opt-meta {
+  color: var(--danger);
+}
+
+.stop-opt-btn.danger-opt.active .stop-opt-meta,
+.stop-opt-btn.danger-opt.active .stop-opt-sub {
+  color: #ffffff;
+}
+
+.stop-rail-btn {
+  width: 100%;
+  text-align: left;
+  padding: 7px 10px;
+  min-height: 38px;
+  border-radius: 8px;
+  border: 1px dashed var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.stop-rail-btn.active {
+  border-style: solid;
+  border-color: var(--danger);
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
 /* Hős KPI-rács (Összeg + Pont azonnal leolvasható) */
 .hero-kpi-grid {
   display: grid;
@@ -1683,7 +1797,13 @@ a {
   background: var(--surface);
   color: var(--text);
   padding: 0;
+  overflow: hidden;
   box-shadow: var(--shadow);
+}
+
+.info-dialog[open] {
+  display: flex;
+  flex-direction: column;
 }
 
 .info-dialog::backdrop {
@@ -1698,6 +1818,7 @@ a {
   gap: 10px;
   padding: 12px 14px;
   border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
 }
 
 .info-dialog-head h2 {
@@ -1709,7 +1830,8 @@ a {
 .info-dialog-body {
   padding: 14px;
   overflow-y: auto;
-  max-height: calc(85vh - 64px);
+  flex: 1 1 auto;
+  min-height: 0;
 }
 
 .info-callout {
@@ -1748,6 +1870,163 @@ a {
   gap: 5px;
   font-size: 0.78rem;
   color: var(--text-muted);
+}
+
+/* === Hibabejelentő gomb és ablak === */
+.info-bug-cta {
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 12px;
+  margin-bottom: 12px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--warning);
+  background: var(--warning-bg);
+  color: var(--warning);
+  font-size: 0.86rem;
+  font-weight: 900;
+  text-align: center;
+}
+
+.info-callout.danger-callout {
+  background: var(--danger-bg);
+  border-color: var(--danger);
+  color: var(--danger);
+  font-weight: 700;
+}
+
+.bug-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bug-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.bug-cat-btn {
+  min-height: 40px;
+  padding: 6px 8px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface-alt);
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-align: left;
+}
+
+.bug-cat-btn.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.bug-rating-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.bug-rating-btn {
+  min-height: 40px;
+  padding: 6px 4px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface-alt);
+  color: var(--text);
+  font-size: 0.84rem;
+  font-weight: 900;
+  text-align: center;
+}
+
+.bug-rating-btn.active {
+  background: var(--warning-bg);
+  border-color: var(--warning);
+  color: var(--warning);
+}
+
+.bug-textarea {
+  min-height: 96px;
+  resize: vertical;
+  font-family: inherit;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.bug-status-box {
+  padding: 9px 11px;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 800;
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface-alt);
+}
+
+.bug-status-box.success {
+  background: var(--success-bg);
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.bug-status-box.warning {
+  background: var(--warning-bg);
+  border-color: var(--warning);
+  color: var(--warning);
+}
+
+.bug-status-box.danger {
+  background: var(--danger-bg);
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.bug-status-box.info {
+  background: var(--primary-bg);
+  border-color: var(--primary);
+  color: var(--primary-text);
+}
+
+.bug-actions-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+@media (max-width: 480px) {
+  .bug-actions-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.bug-primary-btn {
+  min-height: 46px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--primary);
+  background: var(--primary);
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 900;
+}
+
+.bug-primary-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.bug-secondary-btn {
+  min-height: 46px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface-alt);
+  color: var(--text);
+  font-size: 0.84rem;
+  font-weight: 800;
 }
 
 /* === Rögzített alsó navigáció === */

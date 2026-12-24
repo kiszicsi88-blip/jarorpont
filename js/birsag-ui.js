@@ -25,6 +25,7 @@
     onlyNonKresz: false,
     filterGroup: null,
     selectedOffenseKey: "14. § (1) d)",
+    fromStopSign: false,
     korulmenyek: {
       elkovetes_ideje: maiDatumIso(),
       megengedett_sebesseg_kmh: 50,
@@ -77,7 +78,7 @@
   // KRESZ jelzőtáblák vizuális választója (vektoros SVG)
   var KRESZ_SIGN_TILES = [
     { id: "s_yield", kresz: "28. § (2) b)", label: "Elsőbbségadás kötelező", signType: "yield", text: "" },
-    { id: "s_stop", kresz: "12. § (1) b)", label: "Állj! Elsőbbségadás köt.", signType: "stop", text: "STOP" },
+    { id: "s_stop", kresz: "12. § (1) b)", label: "Állj! STOP (2 eset!)", signType: "stop", text: "STOP" },
     { id: "s_no_entry", kresz: "14. § (1) z)", label: "Behajtani tilos", signType: "no_entry", text: "" },
     { id: "s_mand_dir", kresz: "13. § (1) a)", label: "Kötelező haladási irány", signType: "mand_dir", text: "↑" },
     { id: "s_speed", kresz: "14. § (1) d)", label: "Sebességkorlátozás", signType: "prohib_text", text: "50" },
@@ -236,7 +237,10 @@
     var pt = k.pont;
 
     if (sz === "12" && bek === "1" && pt === "b") return renderKreszSignSvg("stop", "STOP");
-    if (sz === "28" && bek === "2" && pt === "b") return renderKreszSignSvg("yield", "");
+    if (sz === "28" && bek === "2" && pt === "b") {
+      return state.fromStopSign ? renderKreszSignSvg("stop", "STOP") : renderKreszSignSvg("yield", "");
+    }
+    if (sz === "39" && bek === "3" && pt === "h") return renderKreszSignSvg("stop", "STOP");
     if (sz === "13" && bek === "1") {
       if (pt === "b") return renderKreszSignSvg("mand_dir", "↘");
       if (pt === "c") return renderKreszSignSvg("mand_dir", "↻");
@@ -302,8 +306,10 @@
       if (row.kresz && row.kresz.szakasz === "33" && row.kresz.bekezdes === "2") return "turnaround_33_2";
       if (row.kresz && row.kresz.szakasz === "25" && row.kresz.bekezdes === "1") return "halmazat_25_1";
       if ((row.kresz && row.kresz.szakasz === "4" && row.kresz.bekezdes === "1" && row.kresz.pont === "c") || row.id === "b007" || row.id === "b266") return "drunk_4_1_c";
+      if (row.id === "b038" || row.id === "b129" || row.id === "b175") return "stop_sign_elhatarolas";
       if (row.id === "b278") return "rend_megzavarasa_219";
     }
+    if (/12\.\s*§\s*\(1\)\s*b|28\.\s*§\s*\(2\)\s*b|39\.\s*§\s*\(3\)\s*h/i.test(k)) return "stop_sign_elhatarolas";
     if (/26\.\s*§|14\.\s*§\s*\(1\)\s*d/i.test(k)) return "speeding";
     if (/48\.\s*§\s*\(4\)/i.test(k)) return "seatbelt_48_4";
     if (/5\.\s*§\s*\(1\)\s*c/i.test(k)) return "expired_mot_5_1_c";
@@ -344,6 +350,7 @@
         state.activeQuickId = qb.id;
         state.onlyNonKresz = Boolean(qb.onlyNonKresz);
         state.filterGroup = qb.filterGroup || null;
+        state.fromStopSign = false;
         state.query = qb.query;
         state.selectedOffenseKey = qb.key;
         var inputEl = document.getElementById("birsag-search-input");
@@ -360,9 +367,12 @@
     var html = "";
     for (var i = 0; i < KRESZ_SIGN_TILES.length; i++) {
       var tile = KRESZ_SIGN_TILES[i];
-      var isAct = state.selectedOffenseKey === tile.kresz || state.query === tile.kresz;
+      var isAct =
+        state.selectedOffenseKey === tile.kresz ||
+        state.query === tile.kresz ||
+        (tile.id === "s_stop" && state.fromStopSign && (state.selectedOffenseKey === "b038" || state.selectedOffenseKey === "b129" || state.selectedOffenseKey === "b175"));
       html +=
-        '<button type="button" class="sign-tile-btn' + (isAct ? " active" : "") + '" data-sign-kresz="' + escapeHtml(tile.kresz) + '">' +
+        '<button type="button" class="sign-tile-btn' + (isAct ? " active" : "") + '" data-sign-id="' + escapeHtml(tile.id) + '" data-sign-kresz="' + escapeHtml(tile.kresz) + '">' +
         '<span class="sign-tile-icon">' + renderKreszSignSvg(tile.signType, tile.text) + "</span>" +
         '<span class="sign-tile-ref">' + escapeHtml(tile.kresz) + "</span>" +
         '<span class="sign-tile-label">' + escapeHtml(tile.label) + "</span>" +
@@ -373,9 +383,11 @@
     for (var j = 0; j < btns.length; j++) {
       btns[j].addEventListener("click", function (ev) {
         var kreszRef = ev.currentTarget.getAttribute("data-sign-kresz");
+        var signId = ev.currentTarget.getAttribute("data-sign-id");
         state.activeQuickId = null;
         state.onlyNonKresz = false;
         state.filterGroup = null;
+        state.fromStopSign = signId === "s_stop";
         state.query = kreszRef;
         state.selectedOffenseKey = kreszRef;
         var inputEl = document.getElementById("birsag-search-input");
@@ -383,6 +395,60 @@
         renderAll();
       });
     }
+  }
+
+  // STOP-tábla (és elsőbbségadás) elhatárolási választó: b038 <-> b129 <-> b175
+  function switchStopOffense(targetRowId) {
+    var targetRow = db && db.fines_by_id ? db.fines_by_id[targetRowId] : null;
+    if (!targetRow) return;
+    state.activeQuickId = null;
+    state.onlyNonKresz = false;
+    state.filterGroup = null;
+    state.fromStopSign = true;
+    state.selectedOffenseKey = targetRowId;
+    var formattedRef = formatRowKreszKey(targetRow);
+    state.query = formattedRef;
+    var inputEl = document.getElementById("birsag-search-input");
+    if (inputEl) inputEl.value = formattedRef;
+    renderAll();
+  }
+
+  function renderStopDecisionCallout(rowId) {
+    var isB038 = rowId === "b038";
+    var isB129 = rowId === "b129";
+    var isB175 = rowId === "b175";
+    var titleText = isB175
+      ? "⚠️ STOP-tábla elhatárolás: Vasúti átjáró vs. útkereszteződés"
+      : isB129 && !state.fromStopSign
+      ? "⚠️ STOP / Elsőbbségadás elhatárolás – sérült elsőbbségi jog?"
+      : "⚠️ FIGYELEM: STOP-táblánál 2 szabálysértési opció van!";
+    var descText = isB038
+      ? "Jelenleg az enyhébb eset van kiválasztva (csak nem állt meg, 0 pont). Ha volt keresztirányú forgalom és ELSŐBBSÉGI JOG SÉRÜLT, válts a másik opcióra!"
+      : isB129
+      ? "Jelenleg az elsőbbségsértés van kiválasztva (FIX 32 500 Ft, 6 pont). Ha csak nem állt meg a STOP-vonalnál és nem volt keresztirányú forgalom, az enyhébb eset irányadó!"
+      : "Jelenleg a vasúti átjáró előtti STOP-tábla van kiválasztva (közig. 50 000 Ft, 8 pont). Sima útkereszteződésben az alábbi 2 szabálysértés közül válassz!";
+
+    return (
+      '<div class="stop-decision-callout" role="region" aria-label="STOP-tábla elhatárolási figyelmeztetés">' +
+      '<div class="stop-decision-title">' + escapeHtml(titleText) + "</div>" +
+      '<p class="stop-decision-desc">' + escapeHtml(descText) + "</p>" +
+      '<div class="stop-option-grid">' +
+      '<button type="button" class="stop-opt-btn' + (isB038 ? " active" : "") + '" data-switch-stop="b038" aria-pressed="' + (isB038 ? "true" : "false") + '">' +
+      '<span class="stop-opt-title">1. Nem sérült elsőbbségi jog</span>' +
+      '<span class="stop-opt-sub">Csak nem állt meg a STOP-vonalnál</span>' +
+      '<span class="stop-opt-meta">KRESZ 12. § (1) b) • Szabs. tv. 224. § • 6 500–65 000 Ft • 0 pont</span>' +
+      "</button>" +
+      '<button type="button" class="stop-opt-btn danger-opt' + (isB129 ? " active" : "") + '" data-switch-stop="b129" aria-pressed="' + (isB129 ? "true" : "false") + '">' +
+      '<span class="stop-opt-title">2. SÉRÜLT elsőbbségi jog!</span>' +
+      '<span class="stop-opt-sub">Keresztirányú járműnek nem adott elsőbbséget</span>' +
+      '<span class="stop-opt-meta">KRESZ 28. § (2) b) • Szabs. tv. 218. § • FIX 32 500 Ft • 6 pont (1002)</span>' +
+      "</button>" +
+      "</div>" +
+      '<button type="button" class="stop-rail-btn' + (isB175 ? " active" : "") + '" data-switch-stop="b175" aria-pressed="' + (isB175 ? "true" : "false") + '">' +
+      "🚆 Vasúti átjáró előtti STOP-tábla? → KRESZ 39. § (3) h) • Közig. 50 000 Ft • 8 pont (17)" +
+      "</button>" +
+      "</div>"
+    );
   }
 
   function renderOffenseList() {
@@ -557,6 +623,14 @@
         renderSegBtn("halmazatban", false, "Önállóan (0 pont)", !kor.halmazatban) +
         renderSegBtn("halmazatban", true, "Halmazatban (1 pont – 1514)", Boolean(kor.halmazatban)) +
         "</div></div>";
+    } else if (special === "stop_sign_elhatarolas") {
+      var activeStopId = row ? row.id : "b038";
+      html +=
+        '<div class="field-group"><label class="field-label">STOP-tábla – sérült elsőbbségi jog? (2 különböző szabálysértés!):</label><div class="seg-group">' +
+        '<button type="button" class="seg-btn' + (activeStopId === "b038" ? " active" : "") + '" data-switch-stop="b038">Nem sérült (12. § (1) b) – 0 pont)</button>' +
+        '<button type="button" class="seg-btn' + (activeStopId === "b129" ? " danger-active" : "") + '" data-switch-stop="b129">IGEN – Sérült (28. § (2) b) – FIX 32 500 Ft / 6 pont)</button>' +
+        '<button type="button" class="seg-btn' + (activeStopId === "b175" ? " danger-active" : "") + '" data-switch-stop="b175">Vasúti átjárónál (39. § (3) h) – 50 000 Ft / 8 pont)</button>' +
+        "</div></div>";
     } else if (special === "rend_megzavarasa_219") {
       html +=
         '<div class="field-group"><label class="field-label">Könnyű testi sértés (8 napon belül gyógyuló) bekövetkezett?</label><div class="seg-group">' +
@@ -594,6 +668,13 @@
       '<input id="input-elkovetes-datuma" type="date" class="field-input" value="' + escapeHtml(kor.elkovetes_ideje) + '"></div>';
 
     container.innerHTML = html;
+
+    var stopQBtns = container.querySelectorAll("button[data-switch-stop]");
+    for (var sq = 0; sq < stopQBtns.length; sq++) {
+      stopQBtns[sq].addEventListener("click", function (ev) {
+        switchStopOffense(ev.currentTarget.getAttribute("data-switch-stop"));
+      });
+    }
 
     var segBtns = container.querySelectorAll("button[data-field]");
     for (var i = 0; i < segBtns.length; i++) {
@@ -722,6 +803,12 @@
       "</div>" +
       (signSvgHtml ? '<div class="result-sign-icon" title="KRESZ jelzőtábla">' + signSvgHtml + "</div>" : "") +
       "</div>";
+
+    // STOP-tábla kiemelt 2-opciós elhatárolási figyelmeztetés közvetlenül a Hős KPI felett
+    var activeRowId = (res && res.sor_id) ? res.sor_id : (row ? row.id : "");
+    if (activeRowId === "b038" || activeRowId === "b129" || activeRowId === "b175") {
+      html += renderStopDecisionCallout(activeRowId);
+    }
 
     var pontVal =
       res.pont && res.pont.pont !== null && res.pont.pont !== undefined && res.pont.pont > 0
@@ -853,6 +940,13 @@
       "</div></section>";
 
     cardEl.innerHTML = html;
+
+    var stopCardBtns = cardEl.querySelectorAll("button[data-switch-stop]");
+    for (var sc = 0; sc < stopCardBtns.length; sc++) {
+      stopCardBtns[sc].addEventListener("click", function (ev) {
+        switchStopOffense(ev.currentTarget.getAttribute("data-switch-stop"));
+      });
+    }
 
     var favBtn = document.getElementById("btn-fav-fine");
     if (favBtn) {
@@ -1140,11 +1234,18 @@
     return root.BirsagEngine.searchOffenses(query, { limit: limit || 5 }, db);
   }
 
+  function aktivKontextus() {
+    var row = getSelectedRowInfo();
+    if (!row) return state.selectedOffenseKey || "";
+    return "#" + row.id + " (" + row.jogforras + ")";
+  }
+
   root.JarorBirsagUI = {
     init: init,
     megnyitTetelt: megnyitTetelt,
     tetelById: tetelById,
     keres: keres,
-    renderResultCard: renderResultCard
+    renderResultCard: renderResultCard,
+    aktivKontextus: aktivKontextus
   };
 })(window);

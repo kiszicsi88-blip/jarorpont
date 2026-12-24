@@ -406,6 +406,35 @@
       });
     }
 
+    // Beépített hibabejelentő inicializálása automatikus kontextussal
+    if (root.JarorFeedback) {
+      root.JarorFeedback.init({
+        getContext: function () {
+          var fulNevek = {
+            intezkedes: "Intézkedés",
+            dontes: "Döntés",
+            birsag: "Bírságoló",
+            kedvencek: "Kedvencek"
+          };
+          var fulCim = fulNevek[aktivFul] || aktivFul;
+          var reszlet = "";
+          if (aktivFul === "birsag" && root.JarorBirsagUI && root.JarorBirsagUI.aktivKontextus) {
+            reszlet = root.JarorBirsagUI.aktivKontextus();
+          } else if (aktivFul === "intezkedes" && root.JarorTactical && root.JarorTactical.aktivKontextus) {
+            reszlet = root.JarorTactical.aktivKontextus();
+          } else if (aktivFul === "dontes") {
+            var aktWiz = document.querySelector(".wizard-tile-btn.active .wizard-tile-head");
+            if (aktWiz) reszlet = aktWiz.textContent.trim();
+          }
+          var adatEl = document.getElementById("dialog-data-date");
+          return {
+            cimke: reszlet ? fulCim + " – " + reszlet : fulCim,
+            adatallapot: adatEl ? adatEl.textContent.trim() : "2026-11-01"
+          };
+        }
+      });
+    }
+
     var clearFavBtn = document.getElementById("btn-clear-favorites");
     if (clearFavBtn) {
       clearFavBtn.addEventListener("click", function () {

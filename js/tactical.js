@@ -463,10 +463,17 @@
 
   window.addEventListener("resize", frissitLayoutAllapot);
 
+  function aktivKontextus() {
+    var k = kartyaById(allapot.aktivKartyaId);
+    if (!k) return "";
+    return k.cim + " (" + k.id + ")";
+  }
+
   root.JarorTactical = {
     init: init,
     render: render,
     ugrikKartyara: ugrikKartyara,
-    kartyaById: kartyaById
+    kartyaById: kartyaById,
+    aktivKontextus: aktivKontextus
   };
 })(window);

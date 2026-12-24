@@ -7,7 +7,7 @@
  * 2. Térerővesztés vagy szerverhiba esetén zökkenőmentesen a legutóbb elmentett
  *    gyorsítótárból szolgálja ki az alkalmazást.
  */
-const CACHE_VERZIO = "jarorpont-v5-2026-12-23";
+const CACHE_VERZIO = "jarorpont-v9-2026-12-24";
 
 const ALAP_FAJLOK = [
   "./",
@@ -22,6 +22,7 @@ const ALAP_FAJLOK = [
   "./js/tactical.js",
   "./js/wizards.js",
   "./js/birsag-ui.js",
+  "./js/feedback.js",
   "./js/app.js",
   "./data/intezkedesek.json",
   "./data/dontesek.json",

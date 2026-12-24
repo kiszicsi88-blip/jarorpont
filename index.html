@@ -32,6 +32,9 @@
         </div>
 
         <div class="header-actions">
+          <button id="btn-open-bug" type="button" class="icon-pill-btn bug-pill-btn" aria-label="Hiba bejelentése" title="Hiba vagy jogszabályi eltérés bejelentése">
+            🐞 <span class="btn-hide-xs">Hiba</span>
+          </button>
           <button id="btn-open-info" type="button" class="icon-pill-btn" aria-label="Jogforrások és adatvédelem" title="Jogforrások és adatvédelem">
             ℹ <span class="btn-hide-xs">Jogforrás</span>
           </button>
@@ -200,8 +203,76 @@
           <span>Kapcsolat: <strong id="dialog-conn-text">Online</strong></span>
           <span>Adatállapot: <strong id="dialog-data-date">—</strong></span>
         </div>
+        <button id="btn-info-open-bug" type="button" class="info-bug-cta">
+          🐞 Hiba vagy jogszabályi eltérés bejelentése
+        </button>
         <h3 class="info-list-title">Felhasznált jogforrások</h3>
         <ul id="legal-sources-list" class="sources-list"></ul>
+      </div>
+    </dialog>
+
+    <!-- Felugró Hibabejelentő ablak -->
+    <dialog id="bug-dialog" class="info-dialog bug-dialog" aria-labelledby="bug-dialog-title">
+      <div class="info-dialog-head">
+        <h2 id="bug-dialog-title">🐞 Hiba vagy jogszabályi eltérés bejelentése</h2>
+        <button id="btn-close-bug" type="button" class="icon-pill-btn" aria-label="Ablak bezárása">✕</button>
+      </div>
+      <div class="info-dialog-body">
+        <div class="info-callout danger-callout">
+          <strong>ADATVÉDELEM:</strong> Ne írj bele személyes adatot (nevet, rendszámot, lakcímet, ügyiratszámot, okmányszámot)! Kizárólag a program vagy jogszabály hibáját írd le.
+        </div>
+
+        <form id="bug-report-form" class="bug-form" novalidate>
+          <input id="bug-botcheck" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none;">
+
+          <div class="field-group">
+            <label class="field-label">Hiba típusa:</label>
+            <div class="bug-cat-grid" role="group" aria-label="Hiba típusa">
+              <button type="button" class="bug-cat-btn active" data-bug-cat="Jogszabály / bírságösszeg" aria-pressed="true">⚖️ Jogszabály / bírság</button>
+              <button type="button" class="bug-cat-btn" data-bug-cat="KRESZ-tábla / hiányzó opció" aria-pressed="false">🛑 Tábla / hiányzó opció</button>
+              <button type="button" class="bug-cat-btn" data-bug-cat="Felület / működési hiba" aria-pressed="false">📱 Felület / működés</button>
+              <button type="button" class="bug-cat-btn" data-bug-cat="Ötlet / kiegészítés" aria-pressed="false">💡 Ötlet / javaslat</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="bug-context-input">Érintett képernyő / tétel (automatikusan kitöltve):</label>
+            <input id="bug-context-input" type="text" class="field-input" maxlength="160" placeholder="pl. Bírságoló – STOP tábla (#b038)">
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="bug-desc-input">Mi a hiba? (kötelező):</label>
+            <textarea id="bug-desc-input" class="field-input bug-textarea" rows="4" maxlength="1500" required placeholder="Írd le röviden, mi hibás vagy hiányzik (pl. rossz §-szám, bírságösszeg, pontszám, gombhiba)…"></textarea>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="bug-correction-input">Helyes érték / jogszabályhely (opcionális):</label>
+            <input id="bug-correction-input" type="text" class="field-input" maxlength="300" placeholder="pl. Szabs. tv. 224. § helyett 218. §, 6 pont">
+          </div>
+
+          <div class="field-group">
+            <label class="field-label">JárőrPont értékelése (1–5):</label>
+            <div class="bug-rating-row" role="group" aria-label="JárőrPont értékelése 1-től 5-ig">
+              <button type="button" class="bug-rating-btn" data-bug-rating="1" aria-pressed="false">1 ★</button>
+              <button type="button" class="bug-rating-btn" data-bug-rating="2" aria-pressed="false">2 ★</button>
+              <button type="button" class="bug-rating-btn" data-bug-rating="3" aria-pressed="false">3 ★</button>
+              <button type="button" class="bug-rating-btn" data-bug-rating="4" aria-pressed="false">4 ★</button>
+              <button type="button" class="bug-rating-btn active" data-bug-rating="5" aria-pressed="true">5 ★</button>
+            </div>
+          </div>
+
+          <div id="bug-config-hint" class="info-callout" style="display:none; margin-bottom:0;"></div>
+          <div id="bug-status-box" class="bug-status-box" style="display:none;" role="status" aria-live="polite"></div>
+
+          <div class="bug-actions-row">
+            <button id="btn-bug-submit" type="submit" class="bug-primary-btn">
+              📤 Hibabejelentés küldése
+            </button>
+            <button id="btn-bug-copy" type="button" class="bug-secondary-btn">
+              📋 Jelentés másolása
+            </button>
+          </div>
+        </form>
       </div>
     </dialog>
 
@@ -232,6 +303,7 @@
   <script src="js/tactical.js"></script>
   <script src="js/wizards.js"></script>
   <script src="js/birsag-ui.js"></script>
+  <script src="js/feedback.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

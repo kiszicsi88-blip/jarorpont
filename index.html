@@ -38,8 +38,8 @@
           <button id="btn-open-info" type="button" class="icon-pill-btn" aria-label="Jogforrások és adatvédelem" title="Jogforrások és adatvédelem">
             ℹ <span class="btn-hide-xs">Jogforrás</span>
           </button>
-          <button id="theme-toggle-btn" type="button" class="icon-pill-btn theme-btn" aria-label="Téma váltása">
-            ⚙️ Rendszer
+          <button id="theme-toggle-btn" type="button" class="icon-pill-btn theme-btn" aria-label="Megjelenés és téma választása" title="Színvilág és felületstílus váltása">
+            ◐ <span class="btn-hide-xs">Kinézet</span>
           </button>
         </div>
       </div>
@@ -273,6 +273,80 @@
             </button>
           </div>
         </form>
+      </div>
+    </dialog>
+
+    <!-- Felugró Megjelenés (Színvilág + Felületstílus) választó ablak -->
+    <dialog id="appearance-dialog" class="info-dialog" aria-labelledby="appearance-dialog-title">
+      <div class="info-dialog-head">
+        <h2 id="appearance-dialog-title">◐ Megjelenés és felületstílus</h2>
+        <button id="btn-close-appearance" type="button" class="icon-pill-btn" aria-label="Ablak bezárása">✕</button>
+      </div>
+      <div class="info-dialog-body">
+        <div class="appearance-section">
+          <h3 class="appearance-section-title">1. Színvilág (téma)</h3>
+          <div class="theme-choice-grid" role="group" aria-label="Színvilág választása">
+            <button type="button" class="theme-choice-btn" data-set-theme="black" aria-pressed="false">
+              <span class="theme-swatch swatch-black" aria-hidden="true"></span>
+              <span class="choice-text">
+                <span class="choice-title">Teljesen fekete</span>
+                <span class="choice-desc">Tiszta AMOLED fekete, monokróm</span>
+              </span>
+            </button>
+            <button type="button" class="theme-choice-btn" data-set-theme="dark" aria-pressed="false">
+              <span class="theme-swatch swatch-dark" aria-hidden="true"></span>
+              <span class="choice-text">
+                <span class="choice-title">Grafit sötét</span>
+                <span class="choice-desc">Komoly matt szürke, nulla neon</span>
+              </span>
+            </button>
+            <button type="button" class="theme-choice-btn" data-set-theme="stealth" aria-pressed="false">
+              <span class="theme-swatch swatch-stealth" aria-hidden="true"></span>
+              <span class="choice-text">
+                <span class="choice-title">Éjjeli (vörös/borostyán)</span>
+                <span class="choice-desc">Éjszakai szemkímélő mód</span>
+              </span>
+            </button>
+            <button type="button" class="theme-choice-btn" data-set-theme="light" aria-pressed="false">
+              <span class="theme-swatch swatch-light" aria-hidden="true"></span>
+              <span class="choice-text">
+                <span class="choice-title">Nappali (hivatalos)</span>
+                <span class="choice-desc">Magas kontrasztú világos</span>
+              </span>
+            </button>
+            <button type="button" class="theme-choice-btn" data-set-theme="system" aria-pressed="false">
+              <span class="theme-swatch swatch-system" aria-hidden="true"></span>
+              <span class="choice-text">
+                <span class="choice-title">Rendszer követése</span>
+                <span class="choice-desc">Telefon / gép módja szerint</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="appearance-section">
+          <h3 class="appearance-section-title">2. Felület stílusa (teljesen más elrendezés)</h3>
+          <div class="style-choice-list" role="group" aria-label="Felület stílusa">
+            <button type="button" class="style-choice-btn" data-set-style="mdt" aria-pressed="false">
+              <span class="choice-text">
+                <span class="choice-title">Hivatalos Terminál (MDT)</span>
+                <span class="choice-desc">Szögletes keretek, 1 soros feszes lista, műszaki betűk, nulla játékhangulat</span>
+              </span>
+            </button>
+            <button type="button" class="style-choice-btn" data-set-style="dok" aria-pressed="false">
+              <span class="choice-text">
+                <span class="choice-title">Jogtár / Kézikönyv</span>
+                <span class="choice-desc">Letisztult szerkesztett lista elválasztóvonalakkal, emoji nélkül, szabályzat-stílus</span>
+              </span>
+            </button>
+            <button type="button" class="style-choice-btn" data-set-style="standard" aria-pressed="false">
+              <span class="choice-text">
+                <span class="choice-title">Kártyás (Standard)</span>
+                <span class="choice-desc">Klasszikus 2 oszlopos csemperács és kártyák</span>
+              </span>
+            </button>
+          </div>
+        </div>
       </div>
     </dialog>
 

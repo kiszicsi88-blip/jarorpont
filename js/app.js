@@ -9,9 +9,11 @@
   "use strict";
 
   var TEMA_KULCS = "jarorpont_tema";
+  var STILUS_KULCS = "jarorpont_stilus";
   var KEDVENC_KULCS = "jarorpont_kedvencek";
 
   var memoriaTema = null;
+  var memoriaStilus = "standard";
   var kedvencek = { kartya: [], birsag: [] };
   var aktivFul = "intezkedes";
 
@@ -23,11 +25,11 @@
       .replace(/"/g, "&quot;");
   }
 
-  /* --- Témakezelés: Rendszer → Éjszakai (dark) → Vörös éjjeli (stealth) → Nappali (light) --- */
+  /* --- Téma- és felületstílus-kezelés (black | dark | stealth | light | system) + (standard | mdt | dok) --- */
   function olvasTema() {
     try {
       var v = window.localStorage.getItem(TEMA_KULCS);
-      if (v === "light" || v === "dark" || v === "stealth") {
+      if (v === "light" || v === "dark" || v === "stealth" || v === "black") {
         memoriaTema = v;
         return v;
       }
@@ -36,7 +38,10 @@
   }
 
   function mentTema(temaVagyNull) {
-    memoriaTema = (temaVagyNull === "light" || temaVagyNull === "dark" || temaVagyNull === "stealth") ? temaVagyNull : null;
+    memoriaTema =
+      temaVagyNull === "light" || temaVagyNull === "dark" || temaVagyNull === "stealth" || temaVagyNull === "black"
+        ? temaVagyNull
+        : null;
     try {
       if (memoriaTema) {
         window.localStorage.setItem(TEMA_KULCS, memoriaTema);
@@ -46,47 +51,68 @@
     } catch (e) {}
   }
 
-  function rendszerTema() {
-    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
-      return "dark";
+  function olvasStilus() {
+    try {
+      var s = window.localStorage.getItem(STILUS_KULCS);
+      if (s === "standard" || s === "mdt" || s === "dok") {
+        memoriaStilus = s;
+        return s;
+      }
+    } catch (e) {}
+    return memoriaStilus;
+  }
+
+  function mentStilus(stilus) {
+    memoriaStilus = stilus === "mdt" || stilus === "dok" ? stilus : "standard";
+    try {
+      window.localStorage.setItem(STILUS_KULCS, memoriaStilus);
+    } catch (e) {}
+  }
+
+  function alkalmazStilus() {
+    var stilus = olvasStilus();
+    var rootEl = document.documentElement;
+    if (stilus === "mdt" || stilus === "dok") {
+      rootEl.setAttribute("data-style", stilus);
+    } else {
+      rootEl.removeAttribute("data-style");
     }
-    return "light";
+    var styleBtns = document.querySelectorAll("button[data-set-style]");
+    for (var i = 0; i < styleBtns.length; i++) {
+      var akt = styleBtns[i].getAttribute("data-set-style") === stilus;
+      styleBtns[i].classList.toggle("active", akt);
+      styleBtns[i].setAttribute("aria-pressed", akt ? "true" : "false");
+    }
   }
 
   function alkalmazTema() {
     var mentett = olvasTema();
     var rootEl = document.documentElement;
-    if (mentett === "light" || mentett === "dark" || mentett === "stealth") {
+    if (mentett === "light" || mentett === "dark" || mentett === "stealth" || mentett === "black") {
       rootEl.setAttribute("data-theme", mentett);
     } else {
       rootEl.removeAttribute("data-theme");
     }
+    var aktivKulcs = mentett || "system";
+    var feliratMap = {
+      black: "Fekete",
+      dark: "Grafit",
+      stealth: "Éjjeli",
+      light: "Nappali",
+      system: "Kinézet"
+    };
     var btn = document.getElementById("theme-toggle-btn");
     if (btn) {
-      var ikon = "⚙️";
-      var felirat = "Rendszer";
-      if (mentett === "dark") {
-        ikon = "🌙";
-        felirat = "Éjszakai";
-      } else if (mentett === "stealth") {
-        ikon = "🔴";
-        felirat = "Éjjeli";
-      } else if (mentett === "light") {
-        ikon = "☀️";
-        felirat = "Nappali";
-      } else {
-        ikon = rendszerTema() === "dark" ? "🌙" : "☀️";
-      }
-      btn.textContent = ikon + " " + felirat;
-      btn.setAttribute("aria-label", "Téma váltása (jelenlegi: " + felirat + ")");
+      var nev = feliratMap[aktivKulcs] || "Kinézet";
+      btn.innerHTML = '◐ <span class="btn-hide-xs">' + escapeHtml(nev) + "</span>";
+      btn.setAttribute("aria-label", "Megjelenés váltása (jelenlegi: " + nev + ")");
     }
-  }
-
-  function valtTema() {
-    var mentett = olvasTema();
-    var kovetkezo = !mentett ? "dark" : mentett === "dark" ? "stealth" : mentett === "stealth" ? "light" : null;
-    mentTema(kovetkezo);
-    alkalmazTema();
+    var themeBtns = document.querySelectorAll("button[data-set-theme]");
+    for (var i = 0; i < themeBtns.length; i++) {
+      var akt = themeBtns[i].getAttribute("data-set-theme") === aktivKulcs;
+      themeBtns[i].classList.toggle("active", akt);
+      themeBtns[i].setAttribute("aria-pressed", akt ? "true" : "false");
+    }
   }
 
   /* --- Helyi kedvencek (könyvjelzők) kezelése --- */
@@ -367,6 +393,7 @@
 
   function init() {
     alkalmazTema();
+    alkalmazStilus();
     betoltKedvencek();
     frissitKapcsolatJelzo();
     regisztralServiceWorker();
@@ -379,8 +406,46 @@
       if (mq.addEventListener) mq.addEventListener("change", alkalmazTema);
     }
 
+    // Megjelenés (Színvilág + Felületstílus) felugró választó ablak
+    var appearanceDialog = document.getElementById("appearance-dialog");
     var themeBtn = document.getElementById("theme-toggle-btn");
-    if (themeBtn) themeBtn.addEventListener("click", valtTema);
+    var closeAppearanceBtn = document.getElementById("btn-close-appearance");
+    if (themeBtn && appearanceDialog) {
+      themeBtn.addEventListener("click", function () {
+        alkalmazTema();
+        alkalmazStilus();
+        if (typeof appearanceDialog.showModal === "function") appearanceDialog.showModal();
+        else appearanceDialog.setAttribute("open", "");
+      });
+    }
+    if (closeAppearanceBtn && appearanceDialog) {
+      closeAppearanceBtn.addEventListener("click", function () {
+        if (typeof appearanceDialog.close === "function") appearanceDialog.close();
+        else appearanceDialog.removeAttribute("open");
+      });
+    }
+    if (appearanceDialog) {
+      appearanceDialog.addEventListener("click", function (ev) {
+        if (ev.target === appearanceDialog && typeof appearanceDialog.close === "function") {
+          appearanceDialog.close();
+        }
+      });
+    }
+    var themeChoiceBtns = document.querySelectorAll("button[data-set-theme]");
+    for (var tc = 0; tc < themeChoiceBtns.length; tc++) {
+      themeChoiceBtns[tc].addEventListener("click", function (ev) {
+        var val = ev.currentTarget.getAttribute("data-set-theme");
+        mentTema(val === "system" ? null : val);
+        alkalmazTema();
+      });
+    }
+    var styleChoiceBtns = document.querySelectorAll("button[data-set-style]");
+    for (var sc = 0; sc < styleChoiceBtns.length; sc++) {
+      styleChoiceBtns[sc].addEventListener("click", function (ev) {
+        mentStilus(ev.currentTarget.getAttribute("data-set-style"));
+        alkalmazStilus();
+      });
+    }
 
     // Jogforrás & Adatvédelem felugró ablak
     var infoDialog = document.getElementById("info-dialog");

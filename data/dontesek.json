@@ -175,7 +175,7 @@
           "osszegzes": "Pozitív kézi alkoholteszter csak gyanú – a helyes jogalap az előállítás (33. § (2) c)), NEM a tettenéréses elfogás!",
           "teendok": [
             "Hiteles légalkoholmérés (30–45 perc múlva 2. mérés), vagy vér- és vizeletminta-vételre szállítás.",
-            "Vezetői engedély helyszíni elvétele (326/2011. Korm. r. 32. §) elismervénnyel.",
+            "Btk. 236. § / 237. § gyanúja esetén: vezetési jogosultság azonnali nyilvántartási felfüggesztése és (ha nála van) a vezetői engedély helyszíni elvétele elismervénnyel (326/2011. Korm. r. 32. § a), 34. §).",
             "Igazolás kiállítása az előállítás időtartamáról."
           ],
           "kapcsolodo_kartya": "int-09-ittas-vezetes",
@@ -463,13 +463,13 @@
           "jogalapok": [
             "Rtv. 33. § (2) c)",
             "Rtv. 44. § (1) c)",
-            "326/2011. Korm. r. 32. §"
+            "326/2011. Korm. r. 32. § a)"
           ],
           "osszegzes": "Megtagadás, vitatás, egészségügyi akadály vagy 30 percen belüli hiteles mérés hiánya esetén mintavételre kell előállítani.",
           "teendok": [
             "Előállítás jogalapja: Rtv. 33. § (2) c) (igazolás kiállítása kötelező).",
             "Vér- és vizeletminta-vétel orvosi közreműködéssel. Vizeletminta hiányában KETTŐS vérvétel (30–45 perc különbséggel)!",
-            "Vezetői engedély helyszíni elvétele átvételi elismervénnyel (326/2011. Korm. r. 32. §)."
+            "Ha Btk. 236. § vagy 237. § gyanúja megalapozott: vezetési jogosultság azonnali nyilvántartási felfüggesztése + (ha nála van) a vezetői engedély elvétele elismervénnyel (326/2011. Korm. r. 32. § a), 34. §)."
           ],
           "kapcsolodo_kartya": "int-09-ittas-vezetes",
           "kapcsolodo_birsag": "4. § (1) c)"
@@ -479,13 +479,12 @@
           "cim": "KÖZIGAZGATÁSI BÍRSÁG ÉS ELŐÉLETI PONT (0,25 mg/l-ig)",
           "jogalapok": [
             "156/2009. Korm. r. 11/D. mell.",
-            "236/2000. Korm. r. 2301 / 2302",
-            "326/2011. Korm. r. 32. §"
+            "236/2000. Korm. r. 2301 / 2302"
           ],
           "osszegzes": "0,25 mg/l (0,50 g/l) határértékig gépi járműnél közigazgatási bírság: ≤0,15 mg/l → 50 000 Ft (6 pont, kód: 2301); 0,16–0,25 mg/l → 156 000 Ft (8 pont, kód: 2302).",
           "teendok": [
             "Nyisd meg a Bírságolót a pontos összeg, pontkód és ellenőrzendő feltételek megtekintéséhez.",
-            "Továbbhaladás megakadályozása; vezetői engedély elvételének ellenőrzése (326/2011. Korm. r. 32. §)."
+            "Továbbhaladás megakadályozása! FONTOS: ≤ 0,25 mg/l közigazgatási ittas vezetésnél NEM valósul meg Btk. 236. §, ezért a 326/2011. Korm. r. 32. § a) alapján a vezetői engedély NEM vehető el (kivéve ha 32. § b)–c) eltiltás/hamisítás áll fenn)."
           ],
           "kapcsolodo_kartya": "int-09-ittas-vezetes",
           "kapcsolodo_birsag": "4. § (1) c)"
@@ -496,13 +495,13 @@
           "jogalapok": [
             "Btk. 236. §",
             "Btk. 240. § (3)",
-            "326/2011. Korm. r. 32. §",
+            "326/2011. Korm. r. 32. § a), 34. §",
             "Rtv. 33. § (2) b)–c)"
           ],
           "osszegzes": "0,25 mg/l légalkohol (0,50 g/l véralkohol) felett gépi meghajtású járműnél BŰNCSELEKMÉNY! Bírság NEM szabható ki.",
           "teendok": [
             "2. hiteles mérés (30–45 perc múlva) vagy vér-/vizeletminta-vétel biztosítása.",
-            "Vezetői engedély KÖTELEZŐ helyszíni elvétele átvételi elismervénnyel (326/2011. Korm. r. 32. §).",
+            "Vezetési jogosultság azonnali nyilvántartási felfüggesztése és (ha nála van) a vezetői engedély KÖTELEZŐ helyszíni elvétele átvételi elismervénnyel (326/2011. Korm. r. 32. § a), 34. §).",
             "Büntetőeljárási intézkedés, tájékoztatás a védelemhez való jogról, igazolás az előállításról."
           ],
           "kapcsolodo_kartya": "int-09-ittas-vezetes",
@@ -514,12 +513,12 @@
           "jogalapok": [
             "Btk. 237. §",
             "Rtv. 33. § (2) c)",
-            "326/2011. Korm. r. 32. §"
+            "326/2011. Korm. r. 32. § a), 34. §"
           ],
           "osszegzes": "Szeszes italon kívüli bódító szer gyanúja esetén előállítás vér- és vizeletminta-vételre kötelező.",
           "teendok": [
             "Előállítás Rtv. 33. § (2) c) alapján; vizeletminta hiányában kettős vérvétel (30–45 perc különbséggel).",
-            "Vezetői engedély helyszíni elvétele átvételi elismervénnyel.",
+            "Vezetési jogosultság azonnali nyilvántartási felfüggesztése és (ha nála van) a vezetői engedély helyszíni elvétele átvételi elismervénnyel (326/2011. Korm. r. 32. § a), 34. §).",
             "Gyanús anyag/rosszullét esetén védőeszköz használata, illetve azonnali mentőhívás!"
           ],
           "kapcsolodo_kartya": "int-09-ittas-vezetes",

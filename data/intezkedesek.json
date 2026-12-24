@@ -484,7 +484,7 @@
       "rovid_leiras": "Megállítási jelzések, 1 méteres biztonsági zóna, menekülő jármű és a 326/2011. Korm. r. elvételi okai.",
       "jogalapok": [
         "KRESZ 6. §",
-        "326/2011. (XII. 28.) Korm. r. 32. §, 96. § (1)–(1a), 97. §",
+        "326/2011. (XII. 28.) Korm. r. 32–35. §, 96. § (1)–(1a), 97. §",
         "Btk. 239/B. §",
         "Szabs. tv. 176. §"
       ],
@@ -529,9 +529,9 @@
         ],
         "sorok": [
           [
-            "Vezetői engedély (vagy jogosultság felfüggesztése)",
-            "32. §",
-            "Ittas/bódult vezetés, közúti veszélyeztetés, súlyos/halálos baleset, eltiltás/szünetelés, hamis/körözött okmány gyanúja."
+            "Vezetésre jogosító okmány (azonnali nyilvántartási felfüggesztés + ha nála van, helyszíni elvétel)",
+            "32. § a)–c), 33–35. §",
+            "a) CSAK e 4 Btk. gyanúja: közúti veszélyeztetés (Btk. 234. §), maradandó fogyatékosságot / halált / 2+ halált / halálos tömegszerencsétlenséget okozó baleset (Btk. 235. § (2) – sima 8 napon túli súlyos sérülés [235. § (1)] és cserbenhagyás [239. §] NEM!), ittas vezetés (Btk. 236. § – >0,25 mg/l!), bódult vezetés (Btk. 237. §). b) Járművezetéstől eltiltás vagy végleges szünetelés. c) Hamis / meghamisított / visszaéléssel használt okmány gyanúja (33. §: körözött, ki nem adott / másé, javítás/törlés/eltérő anyag). Elvételkor kötelező elismervény jogalappal (34. §); minden vezetésre jogosító okmányra vonatkozik (35. §)."
           ],
           [
             "Forgalmi engedély (magyarnál: nyilvántartási felfüggesztés + ha nála van, elvétel)",
@@ -545,7 +545,9 @@
           ]
         ]
       },
-      "pontok": [],
+      "pontok": [
+        "GYAKORI HIBA (326/2011. Korm. r. 32. § a)): Alapeseti súlyos testi sértésnél (Btk. 235. § (1)), cserbenhagyásnál (Btk. 239. §) és ≤ 0,25 mg/l közigazgatási ittas vezetésnél a 32. § a) alapján NEM vehető el a vezetői engedély!"
+      ],
       "kapcsolodo_birsag": [
         {
           "kulcs": "b270",
@@ -608,7 +610,7 @@
         "2. Pozitív eredménynél hiteles légalkoholmérő → majd 30–45 perc múlva 2. mérés.",
         "3. Vér- és vizeletminta-vétel (előállítás Rtv. 33. § (2) c)), ha: bódító szer gyanúja, egészségügyi akadály, megtagadás/vitatás, vagy 30 percen belül nincs hiteles mérés.",
         "4. Vizeletminta hiányában KETTŐS vérvétel (30–45 perc különbséggel).",
-        "5. Vezetői engedély helyszíni elvétele (326/2011. Korm. r. 32. §) átvételi elismervénnyel."
+        "5. CSAK Btk. 236. § (> 0,25 mg/l) vagy Btk. 237. § (bódult) gyanúja esetén: vezetési jogosultság azonnali nyilvántartási felfüggesztése + ha nála van, a vezetői engedély helyszíni elvétele elismervénnyel (326/2011. Korm. r. 32. § a), 34. §). (≤ 0,25 mg/l közigazgatási ittas vezetésnél a 32. § a) alapján NEM vehető el!)"
       ],
       "pontok": [
         "0,25 mg/l (0,50 g/l) alatt gépi járműnél közigazgatási bírság + 6 vagy 8 előéleti pont (156/2009. Korm. r. 11/D. mell.).",

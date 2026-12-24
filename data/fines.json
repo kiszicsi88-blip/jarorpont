@@ -3,7 +3,9 @@
     "forras": "data/forras/birsag_tablazat.txt + elsődleges jogforrások (63/2012., 236/2000., 410/2007., 156/2009., 375/2025., 76/2026. Korm. r.)",
     "allapot": "2026-12-23 (NJT jogforrás-audit alapján pontosítva)",
     "figyelmeztetes": "A 2025–2026. évi módosítások (272/2025., 375/2025., 76/2026. Korm. r.) átvezetve: lásd data/legal_sources.json és docs/valtozasok.md",
-    "sorok_szama": 279
+    "sorok_szama": 279,
+    "adatallapot": "2026-12-24",
+    "frissites_datuma": "2026-12-24"
   },
   "sorok": [
     {
@@ -7972,7 +7974,8 @@
       "pont": null,
       "figyelmeztetesek": [
         "Helyszíni bírság (Szabs. tv. 224. §, 99. § (2)): 6 500–65 000 Ft; szabálysértési pénzbírság: 6 500–200 000 Ft (Szabs. tv. 11. § (1)). Előéleti pont nem jár (0 pont).",
-        "FONTOS (326/2011. Korm. r. 96. § (1)): A forgalmi engedély helyszíni elvételének KGFB-re vonatkozó korábbi pontját (96. § (1) b) ba)) az 5/2013. Korm. r. hatályon kívül helyezte, így KGFB hiánya önmagában NEM szerepel a 96. § (1) szerinti helyszíni elvételi okok között! (M betűjelű ideiglenes rendszámnál lásd külön: b232 – FIX 24 000 / 46 800 Ft; KRESZ 5. § (1) f) tétel: b027.)"
+        "FONTOS (326/2011. Korm. r. 96. § (1)): A forgalmi engedély helyszíni elvételének KGFB-re vonatkozó korábbi pontját (96. § (1) b) ba)) az 5/2013. Korm. r. hatályon kívül helyezte, így KGFB hiánya önmagában NEM szerepel a 96. § (1) szerinti helyszíni elvételi okok között! (M betűjelű ideiglenes rendszámnál lásd külön: b232 – FIX 24 000 / 46 800 Ft; KRESZ 5. § (1) f) tétel: b027.)",
+        "MOTOROS ROLLER KGFB (2009. évi LXII. tv. – Gfbt. 3. § 10. a), 2024.07.16. óta HATÁLYOS!): Kötelező a KGFB minden olyan motoros rollerre, amelynek a legnagyobb tervezési sebessége > 25 km/h (minden nagy teljesítményű roller!), VAGY saját tömege > 25 kg ÉS legnagyobb tervezési sebessége > 14 km/h."
       ]
     },
     {
@@ -8029,6 +8032,136 @@
       "figyelmeztetesek": [
         "BŰNCSELEKMÉNY (Btk. 232. § – szándékos alapesetben bűntett: 3 évig terjedő szabadságvesztés, előkészülete is büntetendő a (3) bek. szerint; gondatlan alakzata a (4) bek. szerint vétség: 1 évig terjedő szabadságvesztés): Helyszíni bírság NEM szabható ki! Büntetőeljárási intézkedés (előállítás, helyszínbiztosítás) szükséges.",
         "ELHATÁROLÁS A KÖZÚTI VESZÉLYEZTETÉSTŐL (Btk. 234. §): Mivel a Btk. 240. § (2) alapján a gyalogosokra és utasokra vonatkozó szabályok nem minősülnek közlekedési szabálynak, ha UTAS (pl. menet közben belekap a kormányba, behúzza a kéziféket, rálép a pedálra) vagy GYALOGOS / KÍVÜLÁLLÓ (pl. követ/tárgyat dob a haladó autóra, útakadályt tesz az útra, STOP-táblát elfordít/kidönt, lézerrel elvakítja vagy megüti a vezetőt) veszélyezteti a közlekedést, az NEM Btk. 234. §, hanem Btk. 232. §!"
+      ]
+    },
+    {
+      "id": "b280",
+      "jogforras": "54/A. §",
+      "kresz": {
+        "szakasz": "54/A",
+        "bekezdes": null,
+        "pont": null
+      },
+      "csoport": "Motoros roller (682/2026. Korm. r.)",
+      "szulo_cim": "Kis teljesítményű motoros roller (≤ 25 km/h)",
+      "tenyallas": "Kis teljesítményű motoros roller (sík úton önerejéből ≤ 25 km/h) közlekedési szabályainak megszegése: 14 éves korhatár, 18 év alatt becsatolt kerékpáros/motoros bukósisak hiánya, 25 km/h (digitális bérrollernél 20 km/h) túllépése vagy kerékpáros szabály megsértése",
+      "minosites": "Szabs. tv. 224. §",
+      "minosites_atvett_elozo_sorbol": false,
+      "csatorna": "szabalysertesi_generalis",
+      "szabs_tv": {
+        "helyszini_fix": null,
+        "helyszini_min": 6500,
+        "helyszini_max": 65000,
+        "penzbirsag_fix": null,
+        "penzbirsag_min": 6500,
+        "penzbirsag_max": 200000
+      },
+      "kozig": {
+        "jarmuvezeto_helyszini": null,
+        "uzemelteto_objektiv": null
+      },
+      "pont": null,
+      "figyelmeztetesek": [
+        "IDŐBELI HATÁLY (682/2026. (XII. 4.) Korm. r. 7. §): A motoros rollerekre vonatkozó új KRESZ-szabályok 2027. január 1-jén lépnek hatályba! (A KGFB-kötelezettség viszont már 2024.07.16. óta hatályos – lásd #b277.)",
+        "ZÉRÓ TOLERANCIA + BTK. (KRESZ 54/A. § (2) és 1. sz. függ. II. r/4.): A kis teljesítményű motoros roller is GÉPI MEGHAJTÁSÚ JÁRMŰ – szeszes ital egyáltalán nem lehet a vezető szervezetében! Ittas vezetésnél lásd: KRESZ 4. § (1) c), 0,25 mg/l légalkohol (> 0,50 g/l véralkohol) felett Btk. 236. § bűncselekmény!",
+        "BÉRROLLER (KRESZ 54/A. § (5)): Digitális platformon díj ellenében bérelt motoros rollerrel legfeljebb 20 km/h sebességgel szabad közlekedni. KGFB kis teljesítményűnél csak > 25 kg saját tömeg ÉS > 14 km/h tervezési sebesség esetén kötelező (#b277)."
+      ]
+    },
+    {
+      "id": "b281",
+      "jogforras": "54/B. §",
+      "kresz": {
+        "szakasz": "54/B",
+        "bekezdes": null,
+        "pont": null
+      },
+      "csoport": "Motoros roller (682/2026. Korm. r.)",
+      "szulo_cim": "Nagy teljesítményű motoros roller (> 25 km/h)",
+      "tenyallas": "Nagy teljesítményű motoros roller (sík úton önerejéből > 25 km/h) közlekedési szabályainak megszegése: 16 éves korhatár megsértése, becsatolt motorkerékpár-bukósisak hiánya (minden életkorban kötelező!) vagy kétkerekű segédmotoros kerékpár szabályainak megszegése (pl. járdán haladás)",
+      "minosites": "Szabs. tv. 224. §",
+      "minosites_atvett_elozo_sorbol": false,
+      "csatorna": "szabalysertesi_generalis",
+      "szabs_tv": {
+        "helyszini_fix": null,
+        "helyszini_min": 6500,
+        "helyszini_max": 65000,
+        "penzbirsag_fix": null,
+        "penzbirsag_min": 6500,
+        "penzbirsag_max": 200000
+      },
+      "kozig": {
+        "jarmuvezeto_helyszini": null,
+        "uzemelteto_objektiv": null
+      },
+      "pont": null,
+      "figyelmeztetesek": [
+        "IDŐBELI HATÁLY (682/2026. (XII. 4.) Korm. r. 7. §): A motoros rollerekre vonatkozó új KRESZ-szabályok 2027. január 1-jén lépnek hatályba! (A KGFB-kötelezettség viszont már 2024.07.16. óta hatályos – lásd #b277.)",
+        "VEZETŐI ENGEDÉLY KÖTELEZŐ (326/2011. Korm. r. 5. § (3c), 2. és 4. melléklet): Nagy teljesítményű motoros roller M kategóriával vagy belföldön BÁRMELY nemzetközi kategóriával (pl. B, AM, A1) vezethető – lejárt egészségügyi alkalmassággal is! Ha egyáltalán nincs jogosítványa → engedély nélküli vezetés: Szabs. tv. 176. § (#b003, elzárással is büntethető, 400 000 Ft pénzbírság-maximum; eltiltás alatt: Btk. 239/B. § #b270)!",
+        "KGFB MINDEN ESETBEN KÖTELEZŐ (Gfbt. 3. § 10. a)): Mivel > 25 km/h sebességre képes, kötelező felelősségbiztosítás nélkül nem vehet részt a forgalomban (hiánya: KRESZ 5. § (1) f) / Szabs. tv. 224. § – #b277). Bukósisakból itt csak becsatolt MOTORKERÉKPÁR-bukósisak fogadható el!"
+      ]
+    },
+    {
+      "id": "b282",
+      "jogforras": "54/C. §",
+      "kresz": {
+        "szakasz": "54/C",
+        "bekezdes": null,
+        "pont": null
+      },
+      "csoport": "Motoros roller (682/2026. Korm. r.)",
+      "szulo_cim": "Motoros roller – utasszállítás és vontatás tilalma",
+      "tenyallas": "Motoros rollerrel személy (utas) szállítása, illetve kerékpár-utánfutó vagy egyéb vontatmány vontatása (mindkét rollerkategóriában szigorúan tilos)",
+      "minosites": "Szabs. tv. 224. §",
+      "minosites_atvett_elozo_sorbol": false,
+      "csatorna": "szabalysertesi_generalis",
+      "szabs_tv": {
+        "helyszini_fix": null,
+        "helyszini_min": 6500,
+        "helyszini_max": 65000,
+        "penzbirsag_fix": null,
+        "penzbirsag_min": 6500,
+        "penzbirsag_max": 200000
+      },
+      "kozig": {
+        "jarmuvezeto_helyszini": null,
+        "uzemelteto_objektiv": null
+      },
+      "pont": null,
+      "figyelmeztetesek": [
+        "IDŐBELI HATÁLY (682/2026. (XII. 4.) Korm. r. 7. §): A motoros rollerekre vonatkozó új KRESZ-szabályok 2027. január 1-jén lépnek hatályba! (A KGFB-kötelezettség viszont már 2024.07.16. óta hatályos – lásd #b277.)",
+        "KRESZ 54/C. §: Kis és nagy teljesítményű motoros rollerrel egyaránt tilos utast szállítani (pl. ketten egy rolleren) és bármilyen utánfutót vagy vontatmányt vontatni."
+      ]
+    },
+    {
+      "id": "b283",
+      "jogforras": "14. § (1) v/1)",
+      "kresz": {
+        "szakasz": "14",
+        "bekezdes": "1",
+        "pont": "v/1"
+      },
+      "csoport": "Motoros roller (682/2026. Korm. r.)",
+      "szulo_cim": "Motoros rollerrel behajtani tilos (49/a. ábra)",
+      "tenyallas": "\"Motoros rollerrel behajtani tilos\" (KRESZ 14. § (1) v/1., 49/a. ábra) tiltó jelzőtábla megszegése",
+      "minosites": "Szabs. tv. 224. §",
+      "minosites_atvett_elozo_sorbol": false,
+      "csatorna": "szabalysertesi_generalis",
+      "szabs_tv": {
+        "helyszini_fix": null,
+        "helyszini_min": 6500,
+        "helyszini_max": 65000,
+        "penzbirsag_fix": null,
+        "penzbirsag_min": 6500,
+        "penzbirsag_max": 200000
+      },
+      "kozig": {
+        "jarmuvezeto_helyszini": null,
+        "uzemelteto_objektiv": null
+      },
+      "pont": null,
+      "figyelmeztetesek": [
+        "IDŐBELI HATÁLY (682/2026. (XII. 4.) Korm. r. 7. §): A motoros rollerekre vonatkozó új KRESZ-szabályok 2027. január 1-jén lépnek hatályba! (A KGFB-kötelezettség viszont már 2024.07.16. óta hatályos – lásd #b277.)",
+        "ÚJ KRESZ-JELZŐTÁBLA (682/2026. (XII. 4.) Korm. r. 1. § (2)): A 49/a. ábra szerinti \"Motoros rollerrel behajtani tilos\" tábla mind a kis, mind a nagy teljesítményű motoros rollerekre vonatkozik."
       ]
     }
   ]

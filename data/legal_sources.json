@@ -2,6 +2,28 @@
   "megjegyzes": "A jogszabályi állapot ellenőrzése és frissítése: 2026-11-01 (njt.jog.gov.hu). A korábbi (2025-12-26) PDF-ek történeti összehasonlítási alapként megmaradtak.",
   "forrasok": [
     {
+      "azonosito": "682/2026. (XII. 4.) Korm. rendelet",
+      "tartalom": "a KRESZ (14. §, 54/A–54/C. §, 1. sz. függelék II. r/4–r/6.) és a 326/2011. Korm. r. (5. § (3c), 2. és 4. melléklet) motoros rollerekre vonatkozó módosítása",
+      "fajl": "njt.hu/jogszabaly/2026-682-20-22",
+      "forras_url": "https://njt.hu/jogszabaly/2026-682-20-22",
+      "lekerdezes_datuma": "2026-12-24",
+      "allapot_a_fajlban": "Kihirdetve: 2026.12.04. – Hatályba lépés: 2027.01.01.",
+      "ismert_kesobbi_modositas": "nincs (2026-12-24-én ellenőrizve)",
+      "jogforras_tipus": "elsodleges_jogforras",
+      "frissitendo": false
+    },
+    {
+      "azonosito": "2009. évi LXII. törvény (Gfbt.)",
+      "tartalom": "a kötelező gépjármű-felelősségbiztosításról (3. § 10. pont a): KGFB-kötelezettség > 25 km/h vagy > 25 kg és > 14 km/h motoros rollerekre / mikromobilitási eszközökre)",
+      "fajl": "njt.hu/jogszabaly/2009-62-00-00",
+      "forras_url": "https://njt.hu/jogszabaly/2009-62-00-00",
+      "lekerdezes_datuma": "2026-12-24",
+      "allapot_a_fajlban": "Hatályos (rolleres KGFB-szabály: 2024.07.16-tól)",
+      "ismert_kesobbi_modositas": "nincs (2026-12-24-én ellenőrizve)",
+      "jogforras_tipus": "elsodleges_jogforras",
+      "frissitendo": false
+    },
+    {
       "azonosito": "63/2012. (IV. 2.) Korm. rendelet",
       "tartalom": "Szabs. tv. XXVII–XXVIII. fejezeti közlekedési szabálysértések kötelező mértékű (FIX) helyszíni bírsága és pénzbírsága (1–9. melléklet)",
       "fajl": "data/forras/63_2012_korm_rendelet_20261101.txt",

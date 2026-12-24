@@ -16,24 +16,60 @@
           "kerdes": "Fennáll az alábbi KÖTELEZŐ elfogási okok valamelyike?",
           "segito": "Az Rtv. 33. § (1) bekezdése szerinti esetekben a rendőr köteles elfogni az érintettet.",
           "opciok": [
-            { "cimke": "Szándékos bűncselekményen tetten ért személy", "kovetkezo": "res_elfogas_a" },
-            { "cimke": "Elfogatóparancs (hazai / EU / nemzetközi) alatt áll", "kovetkezo": "res_elfogas_b" },
-            { "cimke": "Őrizet / letartóztatás / szökés / távoltartás-szegés", "kovetkezo": "res_elfogas_cd" },
-            { "cimke": "Jogellenes országban tartózkodás, külön törvény szerinti előállítás vagy Bv. tv. őrizet (e–g)", "kovetkezo": "res_elfogas_ef" },
-            { "cimke": "Egyik sem → tovább az előállítási okokra", "kovetkezo": "eloallitas_ok" }
+            {
+              "cimke": "Szándékos bűncselekményen tetten ért személy",
+              "kovetkezo": "res_elfogas_a"
+            },
+            {
+              "cimke": "Elfogatóparancs (hazai / EU / nemzetközi) alatt áll",
+              "kovetkezo": "res_elfogas_b"
+            },
+            {
+              "cimke": "Őrizet / letartóztatás / szökés / távoltartás-szegés",
+              "kovetkezo": "res_elfogas_cd"
+            },
+            {
+              "cimke": "Jogellenes országban tartózkodás, külön törvény szerinti előállítás vagy Bv. tv. őrizet (e–g)",
+              "kovetkezo": "res_elfogas_ef"
+            },
+            {
+              "cimke": "Egyik sem → tovább az előállítási okokra",
+              "kovetkezo": "eloallitas_ok"
+            }
           ]
         },
         "eloallitas_ok": {
           "kerdes": "Melyik mérlegelhető előállítási ok merül fel (Rtv. 33. § (2))?",
           "segito": "Előállításnál az arányosság elve kötelező – csak akkor alkalmazd, ha a cél enyhébb eszközzel nem érhető el!",
           "opciok": [
-            { "cimke": "Nem tudja vagy megtagadja magát igazolni", "kovetkezo": "res_elo_a" },
-            { "cimke": "Bűncselekmény gyanúja (nem tettenérés, pl. gyanús anyag)", "kovetkezo": "res_elo_b" },
-            { "cimke": "Vér-, vizelet- vagy egyéb mintavétel szükséges (pl. alkoholteszter pozitív)", "kovetkezo": "res_elo_c" },
-            { "cimke": "Szabálysértést felszólítás után is folytatja / bizonyítási eszköz kell", "kovetkezo": "res_elo_f" },
-            { "cimke": "Ideiglenes megelőző távoltartás (hozzátartozók közötti erőszak)", "kovetkezo": "res_elo_g" },
-            { "cimke": "Szülői felügyelet / gyermekotthon / pártfogó felügyelet megszegése", "kovetkezo": "res_elo_de" },
-            { "cimke": "Egyik ok sem áll fenn", "kovetkezo": "res_tilos" }
+            {
+              "cimke": "Nem tudja vagy megtagadja magát igazolni",
+              "kovetkezo": "res_elo_a"
+            },
+            {
+              "cimke": "Bűncselekmény gyanúja (nem tettenérés, pl. gyanús anyag)",
+              "kovetkezo": "res_elo_b"
+            },
+            {
+              "cimke": "Vér-, vizelet- vagy egyéb mintavétel szükséges (pl. alkoholteszter pozitív)",
+              "kovetkezo": "res_elo_c"
+            },
+            {
+              "cimke": "Szabálysértést felszólítás után is folytatja / bizonyítási eszköz kell",
+              "kovetkezo": "res_elo_f"
+            },
+            {
+              "cimke": "Ideiglenes megelőző távoltartás (hozzátartozók közötti erőszak)",
+              "kovetkezo": "res_elo_g"
+            },
+            {
+              "cimke": "Szülői felügyelet / gyermekotthon / pártfogó felügyelet megszegése",
+              "kovetkezo": "res_elo_de"
+            },
+            {
+              "cimke": "Egyik ok sem áll fenn",
+              "kovetkezo": "res_tilos"
+            }
           ]
         }
       },
@@ -41,7 +77,10 @@
         "res_elfogas_a": {
           "tipus": "danger",
           "cim": "KÖTELEZŐ ELFOGÁS – Rtv. 33. § (1) a)",
-          "jogalapok": ["Rtv. 33. § (1) a)", "Rtv. 20. § (2)"],
+          "jogalapok": [
+            "Rtv. 33. § (1) a)",
+            "Rtv. 20. § (2)"
+          ],
           "osszegzes": "Szándékos bűncselekményen tetten ért személy elfogása kötelező.",
           "teendok": [
             "Biztonság kialakítása; konkrét kockázat (szökés, támadás, ellenszegülés) esetén bilincselés → majd átvizsgálás.",
@@ -54,7 +93,9 @@
         "res_elfogas_b": {
           "tipus": "danger",
           "cim": "KÖTELEZŐ ELFOGÁS – Rtv. 33. § (1) b)",
-          "jogalapok": ["Rtv. 33. § (1) b)"],
+          "jogalapok": [
+            "Rtv. 33. § (1) b)"
+          ],
           "osszegzes": "Hazai, európai vagy nemzetközi elfogatóparancs hatálya alatt álló személy elfogása kötelező.",
           "teendok": [
             "Körözési adat egyeztetése az ügyelettel (érvényesség ellenőrzése).",
@@ -66,7 +107,10 @@
         "res_elfogas_cd": {
           "tipus": "danger",
           "cim": "KÖTELEZŐ ELFOGÁS – Rtv. 33. § (1) c) vagy d)",
-          "jogalapok": ["Rtv. 33. § (1) c)", "Rtv. 33. § (1) d)"],
+          "jogalapok": [
+            "Rtv. 33. § (1) c)",
+            "Rtv. 33. § (1) d)"
+          ],
           "osszegzes": "Elrendelt őrizet/letartóztatás/kényszergyógykezelés (c) vagy fogvatartásból szökés, bűnügyi felügyelet/távoltartás megszegése (d) miatt az elfogás kötelező.",
           "teendok": [
             "Magas szökési/ellenállási kockázat mérlegelése; bilincselés → ruházatátvizsgálás.",
@@ -78,7 +122,11 @@
         "res_elfogas_ef": {
           "tipus": "danger",
           "cim": "KÖTELEZŐ ELFOGÁS – Rtv. 33. § (1) e), f) vagy g)",
-          "jogalapok": ["Rtv. 33. § (1) e)", "Rtv. 33. § (1) f)", "Rtv. 33. § (1) g)"],
+          "jogalapok": [
+            "Rtv. 33. § (1) e)",
+            "Rtv. 33. § (1) f)",
+            "Rtv. 33. § (1) g)"
+          ],
           "osszegzes": "Külön törvény szerinti elrendelés (e), jogellenes magyarországi tartózkodás (f) vagy a Bv. tv. 38. § (5) szerinti büntetés-végrehajtási őrizet (g) esetén az elfogás kötelező.",
           "teendok": [
             "Jogalap és elrendelő határozat/nyilvántartási adat ellenőrzése.",
@@ -89,7 +137,11 @@
         "res_elo_a": {
           "tipus": "warning",
           "cim": "ELŐÁLLÍTÁS – Rtv. 33. § (2) a) (Csak azonosításig!)",
-          "jogalapok": ["Rtv. 33. § (2) a)", "Rtv. 29. §", "Btk. 304. §"],
+          "jogalapok": [
+            "Rtv. 33. § (2) a)",
+            "Rtv. 29. §",
+            "Btk. 304. §"
+          ],
           "osszegzes": "Személyazonosság megállapításának megtagadása vagy sikertelensége miatt előállítható, de KIZÁRÓLAG a személyazonosság megállapításáig!",
           "teendok": [
             "Előtte helyszíni feltartóztatás és nyilvántartási azonosítás megkísérlése.",
@@ -102,7 +154,9 @@
         "res_elo_b": {
           "tipus": "warning",
           "cim": "ELŐÁLLÍTÁS – Rtv. 33. § (2) b)",
-          "jogalapok": ["Rtv. 33. § (2) b)"],
+          "jogalapok": [
+            "Rtv. 33. § (2) b)"
+          ],
           "osszegzes": "Bűncselekmény elkövetésével gyanúsítható személy előállítása.",
           "teendok": [
             "Előállítás okának közlése és KÖTELEZŐ tájékoztatás a védelemhez való jogról.",
@@ -114,7 +168,10 @@
         "res_elo_c": {
           "tipus": "warning",
           "cim": "ELŐÁLLÍTÁS MINTAVÉTELRE – Rtv. 33. § (2) c)",
-          "jogalapok": ["Rtv. 33. § (2) c)", "Rtv. 44. § (1) c)"],
+          "jogalapok": [
+            "Rtv. 33. § (2) c)",
+            "Rtv. 44. § (1) c)"
+          ],
           "osszegzes": "Pozitív kézi alkoholteszter csak gyanú – a helyes jogalap az előállítás (33. § (2) c)), NEM a tettenéréses elfogás!",
           "teendok": [
             "Hiteles légalkoholmérés (30–45 perc múlva 2. mérés), vagy vér- és vizeletminta-vételre szállítás.",
@@ -127,7 +184,9 @@
         "res_elo_f": {
           "tipus": "warning",
           "cim": "ELŐÁLLÍTÁS – Rtv. 33. § (2) f)",
-          "jogalapok": ["Rtv. 33. § (2) f)"],
+          "jogalapok": [
+            "Rtv. 33. § (2) f)"
+          ],
           "osszegzes": "Csak akkor jogszerű, ha a hármas feltétel teljesül: jogsértés + célzott felszólítás + folytatás (vagy bizonyítási eszköz megszerzése szükséges).",
           "teendok": [
             "Győződj meg róla, hogy megtörtént a világos, célzott felszólítás a jogsértés abbahagyására!",
@@ -138,7 +197,11 @@
         "res_elo_g": {
           "tipus": "warning",
           "cim": "ELŐÁLLÍTÁS – Rtv. 33. § (2) g) (72 órás távoltartás)",
-          "jogalapok": ["Rtv. 33. § (2) g)", "Hketv.", "471/2017. Korm. r."],
+          "jogalapok": [
+            "Rtv. 33. § (2) g)",
+            "Hketv.",
+            "471/2017. Korm. r."
+          ],
           "osszegzes": "Hozzátartozók közötti erőszaknál ideiglenes megelőző távoltartás (72 óra) elrendeléséhez.",
           "teendok": [
             "Kötelező, elkülönített meghallgatási sorrend: 1. bántalmazott → 2. bántalmazó → 3. tanúk!",
@@ -149,7 +212,10 @@
         "res_elo_de": {
           "tipus": "warning",
           "cim": "ELŐÁLLÍTÁS – Rtv. 33. § (2) d) vagy e)",
-          "jogalapok": ["Rtv. 33. § (2) d)", "Rtv. 33. § (2) e)"],
+          "jogalapok": [
+            "Rtv. 33. § (2) d)",
+            "Rtv. 33. § (2) e)"
+          ],
           "osszegzes": "Szülői felügyelet / gyámság / gyermekotthon alól kivonás (d) vagy pártfogó felügyelet szabályainak megszegése (e).",
           "teendok": [
             "14 év alatti gyermeknél kényszerítő eszköz (jogos védelem kivételével) TILOS!",
@@ -160,7 +226,10 @@
         "res_tilos": {
           "tipus": "success",
           "cim": "NEM ÁLL FENN JOGALAP SZABADSÁGKORLÁTOZÁSRA",
-          "jogalapok": ["Rtv. 33. §", "Btk. 304. §"],
+          "jogalapok": [
+            "Rtv. 33. §",
+            "Btk. 304. §"
+          ],
           "osszegzes": "Törvényes elfogási vagy előállítási ok nélkül az érintett visszatartása jogellenes (Btk. 304. § jogellenes fogvatartás kockázata)!",
           "teendok": [
             "Alkalmazz enyhébb, személyi szabadságot nem korlátozó intézkedést (pl. igazoltatás, figyelmeztetés, feljelentés).",
@@ -181,20 +250,44 @@
           "kerdes": "Van a jogosulttól bebocsátás vagy érvényes hatósági határozat?",
           "segito": "A főszabály szerint bebocsátás vagy hatósági határozat nélkül nem lehet belépni.",
           "opciok": [
-            { "cimke": "Igen, van bebocsátás vagy hatósági határozat", "kovetkezo": "res_engedelyezett" },
-            { "cimke": "Nincs – vizsgáljuk a törvényi kivételeket (Rtv. 39. §)", "kovetkezo": "kivetelek" },
-            { "cimke": "Bérleti / tulajdonjogi vita (ki lakhat ott?)", "kovetkezo": "res_polgari" }
+            {
+              "cimke": "Igen, van bebocsátás vagy hatósági határozat",
+              "kovetkezo": "res_engedelyezett"
+            },
+            {
+              "cimke": "Nincs – vizsgáljuk a törvényi kivételeket (Rtv. 39. §)",
+              "kovetkezo": "kivetelek"
+            },
+            {
+              "cimke": "Bérleti / tulajdonjogi vita (ki lakhat ott?)",
+              "kovetkezo": "res_polgari"
+            }
           ]
         },
         "kivetelek": {
           "kerdes": "Fennáll az Rtv. 39. § (1) a)–k) törvényi kivételeinek valamelyike?",
           "segito": "Csak az alábbi, törvényben nevesített esetekben jogszerű a bebocsátás nélküli belépés.",
           "opciok": [
-            { "cimke": "Segélyhívás / öngyilkosság megakadályozása / közvetlen élet- vagy testi épség veszély (a, c)", "kovetkezo": "res_kivetel_elet" },
-            { "cimke": "Bűncselekmény megakadályozása, megszakítása, terhelt elfogása/előállítása (b)", "kovetkezo": "res_kivetel_bcs" },
-            { "cimke": "Haláleset, végrehajtás/elővezetés, nyomkövető, személyvédelem, egyéb törvényi előállítás / Bv. tv. (d–g, i–k)", "kovetkezo": "res_kivetel_hatosagi" },
-            { "cimke": "Felszólítás ellenére folytatott szabálysértés elkövetőjének előállítása (h)", "kovetkezo": "res_kivetel_szabs" },
-            { "cimke": "Egyik kivétel sem áll fenn", "kovetkezo": "res_tilos_belepes" }
+            {
+              "cimke": "Segélyhívás / öngyilkosság megakadályozása / közvetlen élet- vagy testi épség veszély (a, c)",
+              "kovetkezo": "res_kivetel_elet"
+            },
+            {
+              "cimke": "Bűncselekmény megakadályozása, megszakítása, terhelt elfogása/előállítása (b)",
+              "kovetkezo": "res_kivetel_bcs"
+            },
+            {
+              "cimke": "Haláleset, végrehajtás/elővezetés, nyomkövető, személyvédelem, egyéb törvényi előállítás / Bv. tv. (d–g, i–k)",
+              "kovetkezo": "res_kivetel_hatosagi"
+            },
+            {
+              "cimke": "Felszólítás ellenére folytatott szabálysértés elkövetőjének előállítása (h)",
+              "kovetkezo": "res_kivetel_szabs"
+            },
+            {
+              "cimke": "Egyik kivétel sem áll fenn",
+              "kovetkezo": "res_tilos_belepes"
+            }
           ]
         }
       },
@@ -202,7 +295,9 @@
         "res_engedelyezett": {
           "tipus": "success",
           "cim": "BELÉPÉS JOGSZERŰ (Bebocsátással / Határozattal)",
-          "jogalapok": ["Rtv. 39. §"],
+          "jogalapok": [
+            "Rtv. 39. §"
+          ],
           "osszegzes": "A jogosult bebocsátása vagy hatósági határozat alapján a belépés jogszerű.",
           "teendok": [
             "Kötelező fellépés (köszönés, név, azonosítószám, cél közlése).",
@@ -214,7 +309,10 @@
         "res_kivetel_elet": {
           "tipus": "danger",
           "cim": "BELÉPÉS JOGSZERŰ – Életmentés / Közveszély (Rtv. 39. §)",
-          "jogalapok": ["Rtv. 39. §", "Rtv. 37. §"],
+          "jogalapok": [
+            "Rtv. 39. §",
+            "Rtv. 37. §"
+          ],
           "osszegzes": "Segélyhívás, öngyilkosság megakadályozása vagy közvetlen élet-/testi épség veszély esetén bebocsátás nélkül is jogszerű a belépés.",
           "teendok": [
             "Élet és testi épség védelme az elsődleges prioritás!",
@@ -226,7 +324,10 @@
         "res_kivetel_bcs": {
           "tipus": "warning",
           "cim": "BELÉPÉS JOGSZERŰ – Bűncselekmény miatt (Rtv. 39. §)",
-          "jogalapok": ["Rtv. 39. §", "Rtv. 33. §"],
+          "jogalapok": [
+            "Rtv. 39. §",
+            "Rtv. 33. §"
+          ],
           "osszegzes": "Bűncselekmény megakadályozása, megszakítása, illetve terhelt elfogása/előállítása érdekében bebocsátás nélkül is beléphetsz.",
           "teendok": [
             "Taktikai felkészülés, 2:1 erőviszonyra törekvés, fedezékek és kényszerítő eszközök átgondolása.",
@@ -237,7 +338,9 @@
         "res_kivetel_hatosagi": {
           "tipus": "warning",
           "cim": "BELÉPÉS JOGSZERŰ – Külön törvényi eset (Rtv. 39. §)",
-          "jogalapok": ["Rtv. 39. §"],
+          "jogalapok": [
+            "Rtv. 39. §"
+          ],
           "osszegzes": "Rendkívüli/tisztázatlan haláleset, kötelező végrehajtási közreműködés/elővezetés vagy mozgást nyomon követő technikai eszköz kezelése esetén jogszerű.",
           "teendok": [
             "Halálesetnél: azonnali helyszínbiztosítás (Szolg. Szab. 11. §), nyomok megőrzése, szemlebizottság értesítése.",
@@ -248,7 +351,10 @@
         "res_kivetel_szabs": {
           "tipus": "warning",
           "cim": "BELÉPÉS JOGSZERŰ – Folytatott szabálysértés (Rtv. 39. §)",
-          "jogalapok": ["Rtv. 39. §", "Rtv. 33. § (2) f)"],
+          "jogalapok": [
+            "Rtv. 39. §",
+            "Rtv. 33. § (2) f)"
+          ],
           "osszegzes": "Csak akkor, ha a felszólítás ellenére folytatott szabálysértés elkövetőjének előállítása szükséges és arányos!",
           "teendok": [
             "Győződj meg róla, hogy a célzott felszólítás megtörtént és a jogsértés továbbra is tart.",
@@ -259,7 +365,10 @@
         "res_polgari": {
           "tipus": "info",
           "cim": "POLGÁRI JOGI / BÉRLETI VITA – A rendőr NEM dönt el tulajdoni kérdést!",
-          "jogalapok": ["Btk. 221. §", "Rtv. 39. §"],
+          "jogalapok": [
+            "Btk. 221. §",
+            "Rtv. 39. §"
+          ],
           "osszegzes": "A magánlaksértés (Btk. 221. §) a tényleges, zavartalan BIRTOKLÁST védi, nem a tulajdonjogot!",
           "teendok": [
             "Bérleti/tulajdoni jogvitát a rendőr nem dönthet el – irányítsd a feleket jegyzőhöz (birtokvédelem) vagy bírósághoz.",
@@ -271,7 +380,9 @@
         "res_tilos_belepes": {
           "tipus": "danger",
           "cim": "BELÉPÉS TILOS – Nincs jogalap (Rtv. 39. §)",
-          "jogalapok": ["Rtv. 39. §"],
+          "jogalapok": [
+            "Rtv. 39. §"
+          ],
           "osszegzes": "Bebocsátás, hatósági határozat és törvényi kivétel hiányában nem léphetsz be a magánlakásba.",
           "teendok": [
             "Maradj a magánlakáson kívül, szükség esetén kérj iránymutatást az ügyelettől.",
@@ -292,19 +403,40 @@
           "kerdes": "Milyen járművet vezetett az érintett?",
           "segito": "Gépi meghajtású járműnél szigorúbbak a Btk. és közigazgatási szabályok, kerékpárnál külön feltétel érvényes.",
           "opciok": [
-            { "cimke": "Gépi meghajtású jármű (szgk., tgk., motor, segédmotor)", "kovetkezo": "gepi_szonda" },
-            { "cimke": "Kerékpár", "kovetkezo": "res_kerekpar" },
-            { "cimke": "Más bódító szer / kábítószer gyanúja áll fenn", "kovetkezo": "res_bodult" }
+            {
+              "cimke": "Gépi meghajtású jármű (szgk., tgk., motor, segédmotor, motoros roller)",
+              "kovetkezo": "gepi_szonda"
+            },
+            {
+              "cimke": "Kerékpár",
+              "kovetkezo": "res_kerekpar"
+            },
+            {
+              "cimke": "Más bódító szer / kábítószer gyanúja áll fenn",
+              "kovetkezo": "res_bodult"
+            }
           ]
         },
         "gepi_szonda": {
           "kerdes": "Mi a helyzet a helyszíni méréssel / mért értékkel?",
           "segito": "Helyszíni alkoholtesztert az utolsó fogyasztás után min. 10 perccel alkalmazz. 1 mg/l légalkohol ≈ 2 g/l véralkohol.",
           "opciok": [
-            { "cimke": "Kézi szonda pozitív – még nincs hiteles mérés", "kovetkezo": "res_hiteles_kell" },
-            { "cimke": "Megtagadja / vitatja a mérést, vagy eü. akadály van / 30 percen belül nincs hiteles műszer", "kovetkezo": "res_vervetel" },
-            { "cimke": "Hiteles mérés: ≤ 0,25 mg/l légalkohol (≤ 0,50 g/l véralkohol)", "kovetkezo": "res_kozig" },
-            { "cimke": "Hiteles mérés: > 0,25 mg/l légalkohol (> 0,50 g/l véralkohol)", "kovetkezo": "res_btk" }
+            {
+              "cimke": "Kézi szonda pozitív – még nincs hiteles mérés",
+              "kovetkezo": "res_hiteles_kell"
+            },
+            {
+              "cimke": "Megtagadja / vitatja a mérést, vagy eü. akadály van / 30 percen belül nincs hiteles műszer",
+              "kovetkezo": "res_vervetel"
+            },
+            {
+              "cimke": "Hiteles mérés: ≤ 0,25 mg/l légalkohol (≤ 0,50 g/l véralkohol)",
+              "kovetkezo": "res_kozig"
+            },
+            {
+              "cimke": "Hiteles mérés: > 0,25 mg/l légalkohol (> 0,50 g/l véralkohol)",
+              "kovetkezo": "res_btk"
+            }
           ]
         }
       },
@@ -312,7 +444,10 @@
         "res_hiteles_kell": {
           "tipus": "warning",
           "cim": "HITELES LÉGALKOHOLMÉRÉS SZÜKSÉGES",
-          "jogalapok": ["Rtv. 44. § (1) c)", "Rtv. 33. § (2) c)"],
+          "jogalapok": [
+            "Rtv. 44. § (1) c)",
+            "Rtv. 33. § (2) c)"
+          ],
           "osszegzes": "A kézi alkoholteszter CSAK gyanú – előállítás jogalapja Rtv. 33. § (2) c), NEM tettenéréses elfogás!",
           "teendok": [
             "Hiteles légalkoholmérővel 1. mérés, majd 30–45 perc múlva 2. mérés elvégzése.",
@@ -325,7 +460,11 @@
         "res_vervetel": {
           "tipus": "danger",
           "cim": "ELŐÁLLÍTÁS VÉR- ÉS VIZELETMINTA-VÉTELRE",
-          "jogalapok": ["Rtv. 33. § (2) c)", "Rtv. 44. § (1) c)", "326/2011. Korm. r. 32. §"],
+          "jogalapok": [
+            "Rtv. 33. § (2) c)",
+            "Rtv. 44. § (1) c)",
+            "326/2011. Korm. r. 32. §"
+          ],
           "osszegzes": "Megtagadás, vitatás, egészségügyi akadály vagy 30 percen belüli hiteles mérés hiánya esetén mintavételre kell előállítani.",
           "teendok": [
             "Előállítás jogalapja: Rtv. 33. § (2) c) (igazolás kiállítása kötelező).",
@@ -338,7 +477,11 @@
         "res_kozig": {
           "tipus": "warning",
           "cim": "KÖZIGAZGATÁSI BÍRSÁG ÉS ELŐÉLETI PONT (0,25 mg/l-ig)",
-          "jogalapok": ["156/2009. Korm. r. 11/D. mell.", "236/2000. Korm. r. 2301 / 2302", "326/2011. Korm. r. 32. §"],
+          "jogalapok": [
+            "156/2009. Korm. r. 11/D. mell.",
+            "236/2000. Korm. r. 2301 / 2302",
+            "326/2011. Korm. r. 32. §"
+          ],
           "osszegzes": "0,25 mg/l (0,50 g/l) határértékig gépi járműnél közigazgatási bírság: ≤0,15 mg/l → 50 000 Ft (6 pont, kód: 2301); 0,16–0,25 mg/l → 156 000 Ft (8 pont, kód: 2302).",
           "teendok": [
             "Nyisd meg a Bírságolót a pontos összeg, pontkód és ellenőrzendő feltételek megtekintéséhez.",
@@ -350,7 +493,12 @@
         "res_btk": {
           "tipus": "danger",
           "cim": "BŰNCSELEKMÉNY GYANÚJA – Btk. 236. § (0,25 mg/l felett!)",
-          "jogalapok": ["Btk. 236. §", "Btk. 240. § (3)", "326/2011. Korm. r. 32. §", "Rtv. 33. § (2) b)–c)"],
+          "jogalapok": [
+            "Btk. 236. §",
+            "Btk. 240. § (3)",
+            "326/2011. Korm. r. 32. §",
+            "Rtv. 33. § (2) b)–c)"
+          ],
           "osszegzes": "0,25 mg/l légalkohol (0,50 g/l véralkohol) felett gépi meghajtású járműnél BŰNCSELEKMÉNY! Bírság NEM szabható ki.",
           "teendok": [
             "2. hiteles mérés (30–45 perc múlva) vagy vér-/vizeletminta-vétel biztosítása.",
@@ -363,7 +511,11 @@
         "res_bodult": {
           "tipus": "danger",
           "cim": "BÓDULT VEZETÉS GYANÚJA – Vér- és vizeletminta kötelező!",
-          "jogalapok": ["Btk. 237. §", "Rtv. 33. § (2) c)", "326/2011. Korm. r. 32. §"],
+          "jogalapok": [
+            "Btk. 237. §",
+            "Rtv. 33. § (2) c)",
+            "326/2011. Korm. r. 32. §"
+          ],
           "osszegzes": "Szeszes italon kívüli bódító szer gyanúja esetén előállítás vér- és vizeletminta-vételre kötelező.",
           "teendok": [
             "Előállítás Rtv. 33. § (2) c) alapján; vizeletminta hiányában kettős vérvétel (30–45 perc különbséggel).",
@@ -376,7 +528,10 @@
         "res_kerekpar": {
           "tipus": "info",
           "cim": "KERÉKPÁROS ELLENŐRZÉS – KRESZ 4. §",
-          "jogalapok": ["KRESZ 4. §", "Rtv. 44. § (1) c)"],
+          "jogalapok": [
+            "KRESZ 4. §",
+            "Rtv. 44. § (1) c)"
+          ],
           "osszegzes": "Kerékpáros baleseten kívül CSAK akkor ellenőrizhető, ha magatartása vagy tünetei alapján nincs biztonságos vezetésre képes állapotban!",
           "teendok": [
             "Tünetek/bizonytalan haladás rögzítése az intézkedés előtt.",
@@ -398,18 +553,36 @@
           "kerdes": "Az érintett láthatóan terhes nő vagy gyermekkorú (14 év alatti)?",
           "segito": "Védett körrel szemben szigorú törvényi tilalom érvényesül!",
           "opciok": [
-            { "cimke": "Nem (felnőtt / nem láthatóan terhes)", "kovetkezo": "magatartas_normal" },
-            { "cimke": "IGEN – láthatóan terhes nő vagy gyermekkorú", "kovetkezo": "res_vedett_kor" }
+            {
+              "cimke": "Nem (felnőtt / nem láthatóan terhes)",
+              "kovetkezo": "magatartas_normal"
+            },
+            {
+              "cimke": "IGEN – láthatóan terhes nő vagy gyermekkorú",
+              "kovetkezo": "res_vedett_kor"
+            }
           ]
         },
         "magatartas_normal": {
           "kerdes": "Milyen az érintett aktuális magatartása?",
           "segito": "A fokozatosság elve alapján mindig a legkisebb korlátozással járó alkalmas eszközt válaszd.",
           "opciok": [
-            { "cimke": "Együttműködő (követi az utasításokat)", "kovetkezo": "res_egyuttmukodo" },
-            { "cimke": "Passzív ellenszegülő (nem engedelmeskedik, nincs fizikai ellenállás)", "kovetkezo": "res_passziv" },
-            { "cimke": "Aktív ellenszegülő (fizikai erőkifejtéssel akadályoz)", "kovetkezo": "res_aktiv" },
-            { "cimke": "Támadó (rátámad a rendőrre vagy segítőjére)", "kovetkezo": "res_tamado" }
+            {
+              "cimke": "Együttműködő (követi az utasításokat)",
+              "kovetkezo": "res_egyuttmukodo"
+            },
+            {
+              "cimke": "Passzív ellenszegülő (nem engedelmeskedik, nincs fizikai ellenállás)",
+              "kovetkezo": "res_passziv"
+            },
+            {
+              "cimke": "Aktív ellenszegülő (fizikai erőkifejtéssel akadályoz)",
+              "kovetkezo": "res_aktiv"
+            },
+            {
+              "cimke": "Támadó (rátámad a rendőrre vagy segítőjére)",
+              "kovetkezo": "res_tamado"
+            }
           ]
         }
       },
@@ -417,7 +590,10 @@
         "res_vedett_kor": {
           "tipus": "danger",
           "cim": "VÉDETT KÖR – SZIGORÚ TILALOM!",
-          "jogalapok": ["Rtv. 61. § (1)–(2)", "Rtv. 47–48. §"],
+          "jogalapok": [
+            "Rtv. 61. § (1)–(2)",
+            "Rtv. 47–48. §"
+          ],
           "osszegzes": "Láthatóan terhes nővel és gyermekkorúval szemben – JOGOS VÉDELEM esetét kivéve – testi kényszer és bilincs kivételével kényszerítő eszköz alkalmazása TILOS! (14 év alatti iskolakerülőnél jogos védelem kivételével semmilyen kényszerítő eszköz nem alkalmazható.)",
           "teendok": [
             "Elsősorban szóbeli deeszkaláció és biztonságos távolságtartás.",
@@ -429,7 +605,10 @@
         "res_egyuttmukodo": {
           "tipus": "success",
           "cim": "SZÓBELI KOMMUNIKÁCIÓ – Kényszerítő eszköz nem indokolt",
-          "jogalapok": ["Rtv. 15. §", "Rtv. 20. §"],
+          "jogalapok": [
+            "Rtv. 15. §",
+            "Rtv. 20. §"
+          ],
           "osszegzes": "Együttműködő személlyel szemben kényszerítő eszköz alkalmazására nincs szükség.",
           "teendok": [
             "Tartsd fenn a biztonsági háromszöget és a kezek figyelését (citromsárga készültség).",
@@ -440,7 +619,10 @@
         "res_passziv": {
           "tipus": "info",
           "cim": "FELSZÓLÍTÁS → FIGYELMEZTETÉS → ENYHE TESTI KÉNYSZER",
-          "jogalapok": ["Rtv. 47. §", "Rtv. 15. §"],
+          "jogalapok": [
+            "Rtv. 47. §",
+            "Rtv. 15. §"
+          ],
           "osszegzes": "A passzív ellenszegülés (pl. nem áll fel, nem jön el) NEM hivatalos személy elleni erőszak (Btk. 310. §)!",
           "teendok": [
             "1. Felszólítás („a törvény nevében!”) → 2. Figyelmeztetés kényszerítő eszköz alkalmazására.",
@@ -452,7 +634,9 @@
         "res_aktiv": {
           "tipus": "warning",
           "cim": "TESTI KÉNYSZER, BILINCS, SZÜKSÉG ESETÉN VEGYI / SOKKOLÓ / BOT",
-          "jogalapok": ["Rtv. 47–49. §"],
+          "jogalapok": [
+            "Rtv. 47–49. §"
+          ],
           "osszegzes": "Fizikai erőkifejtéssel történő ellenszegülésnél arányos testi kényszer, személyi szabadság korlátozásánál bilincs, fokozatossággal vegyi eszköz / sokkoló / bot alkalmazható.",
           "teendok": [
             "Megelőző lépések: felszólítás → figyelmeztetés (közvetlen veszély esetén mellőzhető).",
@@ -466,7 +650,11 @@
         "res_tamado": {
           "tipus": "danger",
           "cim": "TÁMADÁS ELHÁRÍTÁSA – Vegyi, sokkoló, bot, kutya; Lőfegyver csak Rtv. 54–56. §!",
-          "jogalapok": ["Rtv. 49. §", "Rtv. 52–56. §", "Btk. 310. §"],
+          "jogalapok": [
+            "Rtv. 49. §",
+            "Rtv. 52–56. §",
+            "Btk. 310. §"
+          ],
           "osszegzes": "Közvetlen támadásnál azonnali arányos elhárítás; lőfegyver kizárólag a szigorú törvényi esetekben (Rtv. 54. §) és kívülállók veszélyeztetése nélkül (55. §)!",
           "teendok": [
             "Lőfegyver megelőző sorrend (Rtv. 56. §): 1. felhívás → 2. más eszköz → 3. figyelmeztetés → 4. figyelmeztető lövés (kivéve közvetlen életveszély).",
@@ -475,6 +663,226 @@
           ],
           "kapcsolodo_kartya": "int-12-kenyszerito-eszkozok",
           "kapcsolodo_birsag": "b273"
+        }
+      }
+    },
+    {
+      "id": "wiz-motoros-roller",
+      "cim": "Motoros roller ellenőrzés (682/2026.)",
+      "ikon": "🛴",
+      "rovid_leiras": "Kis vs. nagy teljesítményű roller besorolása, sisak, korhatár, jogsi, KGFB és alkohol (2027.01.01-től).",
+      "kezdo_lepes": "start",
+      "lepesek": {
+        "start": {
+          "kerdes": "Kizárólag állva vezethető (ülés nélküli), gépi meghajtású rollerről van szó?",
+          "segito": "KRESZ 1. sz. függelék II. r/4.: motoros roller csak a legalább kétkerekű, egy tengelyén kormányzott, a vezetőt kizárólag állva szállító gépi jármű.",
+          "opciok": [
+            {
+              "cimke": "IGEN – Ülés nélküli, állva vezethető motoros roller",
+              "kovetkezo": "sebesseg_kat"
+            },
+            {
+              "cimke": "NEM – Van rajta ülés (vagy önkiegyensúlyozó / nem kétkerekű)",
+              "kovetkezo": "res_uleses"
+            }
+          ]
+        },
+        "sebesseg_kat": {
+          "kerdes": "Sík úton önerejéből 25 km/h-nál gyorsabban haladni képes a roller?",
+          "segito": "A 682/2026. Korm. rendeletben nincs watt-határ: kizárólag a 25 km/h-s sík úti önerejű sebesség választja el a két kategóriát!",
+          "opciok": [
+            {
+              "cimke": "Legfeljebb 25 km/h → KIS teljesítményű motoros roller (54/A. §)",
+              "kovetkezo": "kis_ellenorzes"
+            },
+            {
+              "cimke": "25 km/h felett → NAGY teljesítményű motoros roller (54/B. §)",
+              "kovetkezo": "nagy_ellenorzes"
+            }
+          ]
+        },
+        "kis_ellenorzes": {
+          "kerdes": "Milyen jogsértés / ellenőrzési kérdés merült fel a kis teljesítményű rollernél?",
+          "segito": "Alap: kerékpáros szabályok, min. 14 év, 18 év alatt becsatolt sisak, max. 25 km/h (bérroller: 20 km/h), zéró tolerancia.",
+          "opciok": [
+            {
+              "cimke": "14 év alatti / 18 alatt nincs becsatolt sisak / > 25 (bérroller > 20) km/h / kerékpáros szabályszegés",
+              "kovetkezo": "res_kis_szabs"
+            },
+            {
+              "cimke": "Utast szállít (ketten mennek rajta) vagy utánfutót vontat",
+              "kovetkezo": "res_utas_vontatas"
+            },
+            {
+              "cimke": "„Motoros rollerrel behajtani tilos” (49/a. ábra) táblánál behajtott",
+              "kovetkezo": "res_behajtas_tilos"
+            },
+            {
+              "cimke": "Alkohol / bódult állapot gyanúja (Zéró tolerancia!)",
+              "kovetkezo": "res_roller_alkohol"
+            },
+            {
+              "cimke": "A roller > 25 kg ÉS > 14 km/h, de nincs érvényes KGFB-je",
+              "kovetkezo": "res_roller_kgfb"
+            }
+          ]
+        },
+        "nagy_ellenorzes": {
+          "kerdes": "Milyen jogsértés / ellenőrzési kérdés merült fel a nagy teljesítményű rollernél?",
+          "segito": "Alap: segédmotoros kerékpár szabályai, min. 16 év, kötelező jogsi (M vagy bármely nemzetközi kat.), mindenkinek becsatolt motoros bukósisak, kötelező KGFB!",
+          "opciok": [
+            {
+              "cimke": "Nincs vezetői engedélye (se M, se bármely nemzetközi kategória)",
+              "kovetkezo": "res_nagy_jogsi"
+            },
+            {
+              "cimke": "16 év alatti / nincs becsatolt motorkerékpár-sisak / járdán vagy szabálytalanul közlekedik",
+              "kovetkezo": "res_nagy_szabs"
+            },
+            {
+              "cimke": "Nincs érvényes KGFB (minden > 25 km/h rollernél kötelező!)",
+              "kovetkezo": "res_roller_kgfb"
+            },
+            {
+              "cimke": "Utast szállít vagy vontat / behajtani tilos tábla megszegése",
+              "kovetkezo": "res_utas_vontatas"
+            },
+            {
+              "cimke": "Alkohol / bódult állapot gyanúja (Zéró tolerancia!)",
+              "kovetkezo": "res_roller_alkohol"
+            }
+          ]
+        }
+      },
+      "eredmenyek": {
+        "res_uleses": {
+          "tipus": "warning",
+          "cim": "NEM MOTOROS ROLLER – Üléses jármű vizsgálata szükséges!",
+          "jogalapok": [
+            "KRESZ 1. sz. függelék II. r/4.",
+            "682/2026. (XII. 4.) Korm. r."
+          ],
+          "osszegzes": "A 682/2026. Korm. rendelet szerint motoros roller csak a kizárólag ÁLLVA szállító jármű. Üléses elektromos járműnél a segédmotoros kerékpár / robogó (vagy kerékpár/Pedelec) kategória feltételeit vizsgáld!",
+          "teendok": [
+            "Ellenőrizd a jármű adattábláját (teljesítmény, tervezési sebesség, pedálhajtás).",
+            "Segédmotoros kerékpár esetén: AM/M vagy nemzetközi jogosítvány, motorkerékpár-bukósisak és KGFB kötelező.",
+            "KGFB-kötelezettség üléses elektromos járműnél is fennállhat a Gfbt. 3. § 10. a) alapján."
+          ],
+          "kapcsolodo_kartya": "int-14-motoros-roller",
+          "kapcsolodo_birsag": "b277"
+        },
+        "res_kis_szabs": {
+          "tipus": "warning",
+          "cim": "KIS TELJESÍTMÉNYŰ ROLLER SZABÁLYSÉRTÉS (KRESZ 54/A. §)",
+          "jogalapok": [
+            "KRESZ 54/A. § (2027.01.01-től)",
+            "Szabs. tv. 224. §"
+          ],
+          "osszegzes": "Generális közlekedési szabálysértés: helyszíni bírság 6 500–65 000 Ft (fiatalkorúnál max. 32 500 Ft!), pénzbírság 6 500–200 000 Ft, 0 előéleti pont.",
+          "teendok": [
+            "Ellenőrizd az elkövetés dátumát: a KRESZ 54/A. § 2027. január 1-jén lép hatályba!",
+            "14 év alatti gyermekkorú (Szabs. tv. 16. §) szabálysértés miatt nem büntethető – biztonsági intézkedés / szülő értesítése!",
+            "Fiatalkorú (14–18 év) esetén a helyszíni bírság maximuma 32 500 Ft (Szabs. tv. 99. § (2)).",
+            "Ellenőrizd azt is, hogy nem bérelt roller-e (digitális bérrollernél max. 20 km/h – 54/A. § (5))."
+          ],
+          "kapcsolodo_kartya": "int-14-motoros-roller",
+          "kapcsolodo_birsag": "b280"
+        },
+        "res_nagy_szabs": {
+          "tipus": "warning",
+          "cim": "NAGY TELJESÍTMÉNYŰ ROLLER SZABÁLYSÉRTÉS (KRESZ 54/B. §)",
+          "jogalapok": [
+            "KRESZ 54/B. § (2027.01.01-től)",
+            "Szabs. tv. 224. §"
+          ],
+          "osszegzes": "Kétkerekű segédmotoros kerékpár szabályai irányadók (min. 16 év, minden életkorban becsatolt motorkerékpár-bukósisak). Helyszíni bírság: 6 500–65 000 Ft, 0 pont.",
+          "teendok": [
+            "Ellenőrizd az elkövetés dátumát: a KRESZ 54/B. § 2027. január 1-jén lép hatályba!",
+            "Kerékpáros sisak itt NEM elegendő – becsatolt motorkerékpár-bukósisak kötelező (54/B. § (3)).",
+            "Mindig ellenőrizd a vezetői engedélyt ÉS a kötelező KGFB-t is (> 25 km/h felett minden esetben kötelező!)."
+          ],
+          "kapcsolodo_kartya": "int-14-motoros-roller",
+          "kapcsolodo_birsag": "b281"
+        },
+        "res_nagy_jogsi": {
+          "tipus": "danger",
+          "cim": "ENGEDÉLY NÉLKÜLI VEZETÉS – Nagy teljesítményű roller (Szabs. tv. 176. §)",
+          "jogalapok": [
+            "326/2011. Korm. r. 5. § (3c), 2. mell.",
+            "KRESZ 4. § (1) a)",
+            "Szabs. tv. 176. § / Btk. 239/B. §"
+          ],
+          "osszegzes": "Nagy teljesítményű motoros roller (> 25 km/h) 2027.01.01-től csak M vagy belföldön bármely nemzetközi kategóriás vezetői engedéllyel vezethető (lejárt eü. alkalmassággal is).",
+          "teendok": [
+            "Előbb ellenőrizd a nyilvántartásban: el van-e tiltva a járművezetéstől! Ha eltiltás alatt vezet → Btk. 239/B. § (bűncselekmény, #b270)!",
+            "Ha nincs eltiltva, de nincs semmilyen megfelelő vezetői engedélye → Szabs. tv. 176. § (elzárással is büntethető, pénzbírság max. 400 000 Ft, #b003).",
+            "Ha van bármely nemzetközi kategóriás vizsgája (pl. B), még lejárt orvosi alkalmasság esetén is jogszerűen vezetheti (326/2011. 4. mell. 1.5.)!"
+          ],
+          "kapcsolodo_kartya": "int-14-motoros-roller",
+          "kapcsolodo_birsag": "b003"
+        },
+        "res_utas_vontatas": {
+          "tipus": "warning",
+          "cim": "UTASSZÁLLÍTÁS / VONTATÁS TILOS (KRESZ 54/C. §)",
+          "jogalapok": [
+            "KRESZ 54/C. § (2027.01.01-től)",
+            "Szabs. tv. 224. §"
+          ],
+          "osszegzes": "Mindkét motoros roller kategóriában szigorúan tilos utast szállítani vagy kerékpár-utánfutót/vontatmányt húzni. Helyszíni bírság: 6 500–65 000 Ft, 0 pont.",
+          "teendok": [
+            "Az utasnak azonnal le kell szállnia a rollerről a biztonságos továbbhaladás előtt.",
+            "Ellenőrizd az életkort, a sisakot és a KGFB-t is."
+          ],
+          "kapcsolodo_kartya": "int-14-motoros-roller",
+          "kapcsolodo_birsag": "b282"
+        },
+        "res_behajtas_tilos": {
+          "tipus": "warning",
+          "cim": "MOTOROS ROLLERREL BEHAJTANI TILOS (KRESZ 14. § (1) v/1))",
+          "jogalapok": [
+            "KRESZ 14. § (1) v/1) (49/a. ábra)",
+            "Szabs. tv. 224. §"
+          ],
+          "osszegzes": "A 682/2026. Korm. rendelettel bevezetett új tiltó tábla megszegése mindkét rollerkategóriában szabálysértés (6 500–65 000 Ft, 0 pont).",
+          "teendok": [
+            "Ellenőrizd a tábla láthatóságát és a kiegészítő táblákat.",
+            "2027.01.01-től alkalmazandó."
+          ],
+          "kapcsolodo_kartya": "int-14-motoros-roller",
+          "kapcsolodo_birsag": "b283"
+        },
+        "res_roller_kgfb": {
+          "tipus": "warning",
+          "cim": "KGFB HIÁNYA MOTOROS ROLLERNÉL (MÁR HATÁLYOS!)",
+          "jogalapok": [
+            "2009. évi LXII. tv. (Gfbt.) 3. § 10. a)",
+            "KRESZ 5. § (1) f)",
+            "Szabs. tv. 224. §"
+          ],
+          "osszegzes": "2024. július 16. óta HATÁLYOS: kötelező a KGFB minden > 25 km/h tervezési sebességű, valamint minden > 25 kg saját tömegű ÉS > 14 km/h sebességű rollerre! Hiánya: 6 500–65 000 Ft, 0 pont.",
+          "teendok": [
+            "Kérd el a KGFB igazolást (kötvény / biztosítói app / fedezetigazolás – a roller alvázszámára / gyári számára szól).",
+            "Ellenőrizd a roller adattábláján a saját tömeget (kg) és tervezési sebességet (km/h)."
+          ],
+          "kapcsolodo_kartya": "int-14-motoros-roller",
+          "kapcsolodo_birsag": "b277"
+        },
+        "res_roller_alkohol": {
+          "tipus": "danger",
+          "cim": "ITTAS VEZETÉS MOTOROS ROLLERREL – ZÉRÓ TOLERANCIA / BTK. 236. §!",
+          "jogalapok": [
+            "KRESZ 54/A. § (2), 4. § (1) c)",
+            "KRESZ 1. függ. II. r/4.",
+            "Btk. 236. §"
+          ],
+          "osszegzes": "A motoros roller GÉPI MEGHAJTÁSÚ JÁRMŰ, ezért kis teljesítményű rollerrel is ZÉRÓ TOLERANCIA van (nem a kerékpáros szabály vonatkozik rá!). > 0,25 mg/l légalkohol (> 0,50 g/l véralkohol) felett Btk. 236. § bűncselekmény!",
+          "teendok": [
+            "Alkalmazd a teljes ittas/bódult vezetés protokollt (kézi szonda → hiteles légalkoholmérő 2× vagy vér-/vizeletvétel).",
+            "≤ 0,25 mg/l légalkohol: szabálysértési / közigazgatási eljárás (KRESZ 4. § (1) c)).",
+            "> 0,25 mg/l légalkohol: Btk. 236. § bűncselekmény – büntetőeljárási intézkedés!"
+          ],
+          "kapcsolodo_kartya": "int-09-ittas-vezetes",
+          "kapcsolodo_birsag": "4. § (1) c)"
         }
       }
     }
